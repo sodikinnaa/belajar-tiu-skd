@@ -78,6 +78,20 @@ function video(s) {
     <a href="https://www.instagram.com/explore/tags/${enc("tiucpns")}/" target="_blank" rel="noopener">Instagram #tiucpns</a></div></div>`;
 }
 // Contoh soal serupa: utamakan soal topik sama yang sudah dikerjakan, lalu yang levelnya sama.
+// Field opsional skd = { frekuensi: sering|cukup|jarang|dasar, ringkas, istilah[{kata, arti, contoh}], hafalan[{judul, isi[]}], bentuk[], tips[] }: tab "Info SKD".
+const FREQ = { sering: "Sering muncul", cukup: "Cukup sering", jarang: "Jarang muncul", dasar: "Fondasi soal hitung" };
+const freq = f => `<span class="freq ${f}">${FREQ[f]}</span>`;
+function infoSkd(s) {
+  const k = s.skd;
+  return `<p>Peluang muncul di SKD: ${freq(k.frekuensi)}</p>
+    <div class="skd"><p>${k.ringkas}</p></div>
+    ${k.istilah && k.istilah.length ? `<div class="det"><h4>Istilah yang perlu dipahami</h4><div class="ist">${k.istilah.map(x =>
+      `<div class="ist-i"><b>${x.kata}</b><p>${x.arti}</p>${x.contoh ? `<p class="ist-c">Contoh: ${x.contoh}</p>` : ""}</div>`).join("")}</div></div>` : ""}
+    ${(k.hafalan || []).map(h => `<div class="det"><h4>${h.judul}</h4><div class="hfl">${h.isi.map(x => `<span>${x}</span>`).join("")}</div></div>`).join("")}
+    ${k.bentuk && k.bentuk.length ? `<div class="det"><h4>Bentuk yang sering keluar</h4><ul>${k.bentuk.map(x => `<li>${x}</li>`).join("")}</ul></div>` : ""}
+    ${k.tips && k.tips.length ? `<div class="det"><h4>Tips cepat</h4><ul>${k.tips.map(x => `<li>${x}</li>`).join("")}</ul></div>` : ""}
+    <p class="skd-note">Perkiraan dari pola soal latihan dan pengalaman peserta, bukan data resmi BKN.</p>`;
+}
 function serupa(s) {
   const pool = D.soal.filter(x => x.topik === s.topik && x.id !== s.id)
     .map((x, i) => ({ x, sk: (st.solved[x.id] || st.unlocked[x.id] ? 0 : 2) + (x.level === s.level ? 0 : 1), i }))
@@ -172,16 +186,16 @@ function soalLain(s) {
   return `<div class="vsum"><span><b class="ok-t">${ok} benar</b> dari ${done} dijawab · ${V.length - done} tersisa</span>
       ${done ? `<button class="btn ${varReset ? "warn" : "ghost"}" id="vreset">${varReset ? "Yakin? Klik lagi" : "Ulangi semua"}</button>` : ""}</div>
     <div class="vnav">${V.map((_, k) => `<button data-vi="${k}" class="${R[k] ? (R[k].ok ? "ok" : "no") : ""} ${k === n ? "cur" : ""}" aria-label="Soal ${k + 1}">${k + 1}</button>`).join("")}</div>
-    <div class="vq"><div class="vh"><b>Soal ${n + 1} dari ${V.length}</b>${r ? (r.ok ? `<span class="ok-t">✓ Benar</span>` : `<span class="bad-t">✗ Salah</span>`) : ""}</div>
+    <div class="vq"><div class="vh"><b>Soal ${n + 1} dari ${V.length}</b>${r ? (r.ok ? `<span class="ok-t">✓ Benar</span>` : `<span class="bad-t">✗ Salah</span>`) : ""}
+      <span class="vbtn">${r ? "" : `<button class="btn" data-cek="${n}" ${varPick[n] === undefined ? "disabled" : ""}>Cek jawaban</button>`}<button class="btn ghost" id="vprev" ${n === 0 ? "disabled" : ""} aria-label="Soal sebelumnya">← Sebelumnya</button>
+      <button class="btn ${r ? "" : "ghost"}" id="vnext" ${last ? "disabled" : ""} aria-label="Soal berikutnya">Berikutnya →</button></span></div>
       <div class="qtext">${v.teks}</div>
       <div class="opts ${isFig(s) ? "fig" : ""}">${v.opsi.map((o, k) => r
         ? `<div class="opt ${k === v.jawab ? "right" : k === r.pilih ? "wrong" : ""}"><span class="k">${HURUF[k]}</span><span>${o}</span></div>`
         : `<label class="opt ${varPick[n] === k ? "sel" : ""}"><input type="radio" name="v${n}" data-v="${n}" value="${k}" ${varPick[n] === k ? "checked" : ""}><span class="k">${HURUF[k]}</span><span>${o}</span></label>`).join("")}</div>
       ${r ? `<p style="margin:0"><b>Jawaban: ${HURUF[v.jawab]}</b>${r.ok ? "" : ` · jawaban Anda ${HURUF[r.pilih]}`}</p><div class="det"><h4>Pembahasan</h4><ol>${v.langkah.map(x => `<li>${x}</li>`).join("")}</ol></div>`
-          : `<button class="btn" data-cek="${n}" ${varPick[n] === undefined ? "disabled" : ""}>Cek jawaban</button>`}</div>
-    ${last && done === V.length ? `<div class="msg ok">Selesai! Skor Anda <b>${ok}/${V.length}</b>. ${ok === V.length ? "Sempurna." : "Klik nomor merah untuk melihat lagi soal yang salah."}</div>` : ""}
-    <div class="nav2"><button class="btn ghost" id="vprev" ${n === 0 ? "disabled" : ""}>← Sebelumnya</button>
-      <button class="btn ${r ? "" : "ghost"}" id="vnext" ${last ? "disabled" : ""}>Berikutnya →</button></div>`;
+          : ""}</div>
+    ${last && done === V.length ? `<div class="msg ok">Selesai! Skor Anda <b>${ok}/${V.length}</b>. ${ok === V.length ? "Sempurna." : "Klik nomor merah untuk melihat lagi soal yang salah."}</div>` : ""}`;
 }
 function soal(id, reset) {
   const s = byId[id]; if (!s) return notFound();
@@ -206,6 +220,8 @@ function soal(id, reset) {
         <button class="btn ${confirmUnlock ? "warn" : "ghost"}" id="unlock">${confirmUnlock ? "Yakin, buka pembahasan" : "Buka pembahasan"}</button></div>`;
   } else if (tab === "lain" && s.variasi) {
     body = soalLain(s);
+  } else if (tab === "skd" && s.skd) {
+    body = infoSkd(s);
   } else {
     body = mySubs.length ? `<div class="scroll"><table class="tbl"><tr><th>Waktu</th><th>Jawaban</th><th>Hasil</th></tr>${mySubs.map(x =>
       `<tr><td>${fmtTgl(x.at)}</td><td>${HURUF[x.pilih]}</td><td class="${x.ok ? "ok-t" : "bad-t"}">${x.ok ? "Benar" : "Salah"}</td></tr>`).join("")}</table></div>`
@@ -216,12 +232,12 @@ function soal(id, reset) {
     <h1>${s.judul}</h1>
     <div class="prob">
       <div class="card">
-        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button><button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button>${s.variasi ? `<button data-t="lain" class="${tab === "lain" ? "on" : ""}">Soal lain (${s.variasi.length})</button>` : ""}</div>
+        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button><button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button>${s.variasi ? `<button data-t="lain" class="${tab === "lain" ? "on" : ""}">Soal lain (${s.variasi.length})</button>` : ""}${s.skd ? `<button data-t="skd" class="hl ${tab === "skd" ? "on" : ""}"><span>★ Info SKD</span></button>` : ""}</div>
         ${body}
         <div class="nav2" ${tab === "lain" && s.variasi ? "hidden" : ""}>${i > 0 ? `<a class="btn ghost" href="#/soal/${sib[i - 1].id}">← Sebelumnya</a>` : "<span></span>"}${i < sib.length - 1 ? `<a class="btn ghost" href="#/soal/${sib[i + 1].id}">Berikutnya →</a>` : `<a class="btn ghost" href="#/topik/${t.id}">Kembali ke daftar</a>`}</div>
       </div>
       <aside class="side">
-        <div class="card"><div class="kv"><span>Level</span>${lvl(s.level)}</div><div class="kv"><span>Topik</span><b>${t.nama}</b></div>
+        <div class="card"><div class="kv"><span>Level</span>${lvl(s.level)}</div><div class="kv"><span>Topik</span><b>${t.nama}</b></div>${s.skd ? `<div class="kv"><span>Peluang di SKD</span>${freq(s.skd.frekuensi)}</div>` : ""}
           <div class="kv"><span>Status</span><b class="${sv ? "ok-t" : ""}">${sv ? `Selesai (+${sv.pts})` : "Belum"}</b></div>
           <div class="kv"><span>Poin jika benar</span><b>${sv ? "–" : pts}</b></div><div class="kv"><span>Percobaan salah</span><b>${at}</b></div></div>
         <div class="card"><h3>Progres topik</h3><p class="muted" style="margin:6px 0 10px">${solvedIn(t.id)}/${sib.length} soal · <span class="stars">${stars(solvedIn(t.id), sib.length)}</span></p><div class="bar"><i style="width:${solvedIn(t.id) / sib.length * 100}%"></i></div></div>
@@ -279,8 +295,10 @@ function simulasi() {
       // Porsi mengikuti kisi-kisi: Verbal 10, Numerik 15, Figural 10; kekurangan diisi dari soal lain.
       const KUOTA = { verbal: 10, numerik: 15, figural: 10 };
       let ids = [];
-      D.kelompok.forEach(k => ids.push(...shuffle(D.soal.filter(s => topikById[s.topik].kelompok === k.id).map(s => s.id)).slice(0, KUOTA[k.id] || 0)));
-      ids.push(...shuffle(D.soal.map(s => s.id).filter(id => !ids.includes(id))).slice(0, n - ids.length));
+      // Topik pemanasan (topik.simulasi === false) tidak ikut simulasi.
+      const SIM = D.soal.filter(s => topikById[s.topik].simulasi !== false);
+      D.kelompok.forEach(k => ids.push(...shuffle(SIM.filter(s => topikById[s.topik].kelompok === k.id).map(s => s.id)).slice(0, KUOTA[k.id] || 0)));
+      ids.push(...shuffle(SIM.map(s => s.id).filter(id => !ids.includes(id))).slice(0, n - ids.length));
       ids = shuffle(ids.slice(0, n));
       st.active = { ids, ans: {}, flag: {}, start: Date.now(), dur: n * 60000 }; simIdx = 0; save(); simulasi();
     };

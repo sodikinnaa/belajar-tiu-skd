@@ -54,6 +54,16 @@ main{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 64px}
 .tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:-20px -20px 18px;padding:0 12px}
 .tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:14px 12px 11px;font:700 15px "Source Sans 3",sans-serif;color:var(--soft);cursor:pointer}
 .tabs button.on{color:var(--ink);border-color:var(--blue)}
+.tabs{overflow-x:auto}.tabs button{white-space:nowrap;flex:none}
+.tabs button.hl span{background:var(--hl);color:var(--ink);padding:2px 8px;border-radius:4px}
+.freq{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:4px;white-space:nowrap}
+.freq.sering{background:var(--hl);color:var(--ink)}.freq.cukup{background:color-mix(in srgb,var(--mid) 16%,transparent);color:var(--mid)}.freq.jarang{background:var(--line);color:var(--soft)}.freq.dasar{background:var(--blueb);color:var(--blue)}
+.skd{border-left:4px solid var(--hl);background:color-mix(in srgb,var(--hl) 14%,transparent);padding:14px 16px;border-radius:0 8px 8px 0;margin:12px 0}
+.skd p{margin:0}
+.ist{display:grid;gap:10px}.ist-i{border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.ist-i b{color:var(--ink)}.ist-i p{margin:4px 0 0}.ist-c{font-size:14px;color:var(--soft)}
+.hfl{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:6px}
+.hfl span{border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}.skd-note{font-size:13px;color:var(--soft);margin-top:16px}
 .qtext{font-size:18px;line-height:1.6}
 .seq{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:12px;border:1px dashed var(--line);border-radius:8px}
 .seq .qm{display:grid;place-items:center;width:64px;height:64px;border:2px dashed var(--soft);border-radius:8px;font:800 26px Archivo,sans-serif;color:var(--soft)}
@@ -89,7 +99,8 @@ main{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 64px}
 .vnav button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
 .vnav button.no{background:var(--bad);border-color:var(--bad);color:#fff}
 .vnav button.cur{outline:3px solid var(--blue);outline-offset:1px}
-.vh{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.vh{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.vbtn{margin-left:auto;display:flex;gap:8px}.vbtn .btn{min-height:38px;padding:6px 14px;font-size:14px}
 .vq .opts{margin:12px 0}
 .mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .mini a{font-size:14px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}

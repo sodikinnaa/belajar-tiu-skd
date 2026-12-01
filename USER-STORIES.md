@@ -41,7 +41,7 @@ Sebagai peserta, saya ingin mengulang roadmap dari awal, agar bisa dipakai lagi 
 Sebagai peserta, saya ingin langsung membuka latihan soal yang sesuai dengan minggu yang sedang saya kerjakan, agar tidak perlu mencari topiknya sendiri.
 - Setiap minggu punya tombol ke topik Arena yang sesuai. Minggu 7–8 mengarah ke Simulasi dan Riwayat.
 - Tombol menampilkan progres Arena (misalnya "3/7 soal") dan skor simulasi terakhir.
-- Pemetaan: M1 Analogi · M2 Berhitung, Deret · M3 Perbandingan Kuantitatif · M4 Soal Cerita · M5 Silogisme, Analitis · M6 Figural · M7–M8 Simulasi.
+- Pemetaan: M1 Analogi · M2 Berhitung, Perkalian Dasar, Perkalian Cepat, Deret · M3 Perbandingan Kuantitatif · M4 Soal Cerita · M5 Silogisme, Analitis · M6 Figural · M7–M8 Simulasi.
 
 **US-1.5 ⬜ Menyelesaikan tugas roadmap otomatis dari Arena**
 Sebagai peserta, saya ingin tugas latihan di roadmap tercentang sendiri saat topiknya selesai di Arena, agar tidak mencatat dua kali.
@@ -56,7 +56,7 @@ Sebagai *peserta sibuk*, saya ingin memasukkan tanggal ujian, agar roadmap menye
 
 **US-2.1 ✅ Memilih topik sesuai kisi-kisi**
 Sebagai *peserta pemula*, saya ingin melihat soal dikelompokkan sesuai kisi-kisi TIU, agar saya tahu bagian mana yang sedang saya latih.
-- 3 kelompok (Verbal, Numerik, Figural) dan 9 topik.
+- 3 kelompok (Verbal, Numerik, Figural) dan 11 topik.
 - Setiap topik menampilkan jumlah soal selesai, progress bar, dan bintang 0–5.
 
 **US-2.2 ✅ Memfilter soal**
@@ -86,6 +86,35 @@ Sebagai *peserta sibuk*, saya ingin melihat level dan streak harian, agar termot
 
 **US-2.7 ⬜ Daftar soal yang sering salah**
 Sebagai *peserta mengulang*, saya ingin melihat soal yang paling sering saya jawab salah, agar bisa mengulangnya sebelum ujian.
+
+**US-2.8 ✅ Latihan "Soal lain" dengan pola yang sama**
+Sebagai *peserta pemula*, saya ingin mengerjakan banyak soal dengan pola yang sama setelah satu soal selesai, agar polanya benar-benar menempel.
+- Tab "Soal lain (20)" berisi 20 soal sepola, ditampilkan satu per layar dengan grid nomor 1–20.
+- Setiap soal dicek satu per satu. Setelah dicek, kunci dan langkah pembahasannya langsung tampil.
+- Grid nomor berwarna hijau (benar), merah (salah), dan bergaris (posisi saat ini).
+- Tombol "← Sebelumnya" dan "Berikutnya →" ada di baris judul "Soal X dari 20", di atas soal, supaya bisa pindah soal tanpa scroll ke bawah.
+- Skor tampil di atas ("3 benar dari 4 dijawab"), dan "Ulangi semua" meminta konfirmasi klik kedua.
+- Saat ini tersedia di topik Deret, Perkalian Dasar, dan Perkalian Cepat (33 soal, 660 soal lain).
+
+**US-2.9 ✅ Info peluang muncul di SKD (tab ★ Info SKD)**
+Sebagai *peserta sibuk*, saya ingin tahu seberapa sering pola sebuah soal keluar di SKD, agar bisa memprioritaskan pola yang paling sering.
+- Tab "★ Info SKD" diberi highlight kuning dan ada di semua soal.
+- Isinya: label peluang (*Sering muncul*, *Cukup sering*, *Jarang muncul*, atau *Fondasi soal hitung* untuk topik pemanasan), ringkasan, bentuk yang sering keluar beserta contohnya, dan tips cepat.
+- Label peluang juga tampil di panel samping soal.
+- Ada catatan bahwa isinya perkiraan dari pola soal latihan dan pengalaman peserta, bukan data resmi BKN.
+
+**US-2.10 ✅ Istilah dan tabel hafalan untuk pemula**
+Sebagai *peserta pemula*, saya ingin penjelasan istilah yang baru pertama saya dengar (misalnya "bilangan kubik"), agar tidak tertinggal dan tidak perlu mencari di tempat lain.
+- Bagian "Istilah yang perlu dipahami" di tab Info SKD: kartu berisi istilah, arti sederhana, dan contoh konkret. Ada 1–5 istilah per soal di semua soal.
+- Bagian tabel hafalan berbentuk grid untuk soal yang memang butuh hafalan, misalnya kuadrat 1–30, kubik 1–10, posisi huruf A–Z, bilangan prima, faktorial, pecahan ↔ persen, dan tabel kali.
+- Latar belakang: ada peserta yang baru tahu istilah "bilangan kubik" saat mengerjakan soal deret. Penjelasan istilah dibuat supaya peserta lain dengan kasus serupa terbantu.
+
+**US-2.11 ✅ Topik pemanasan Perkalian Dasar (1–10)**
+Sebagai *peserta pemula* yang lemah di hitungan dasar, saya ingin latihan perkalian 1–10 sebelum masuk trik perkalian cepat, agar punya fondasi untuk semua soal numerik.
+- Topik "Perkalian Dasar (1–10)" berada tepat sebelum Perkalian Cepat, berisi 11 soal: kali 1/2/10, 5, 3, 4, 9 (mudah), lalu 6, 7, 8, angka kembar (kuadrat 1–10), campuran, dan cari angka yang hilang (sedang).
+- Setiap soal mengajarkan satu trik, misalnya kali 4 = dobel dua kali, kali 9 = kali 10 kurang sekali, dan kali 7 = kali 5 + kali 2. Setiap soal juga punya 20 soal lain dan tabel kali di tab Info SKD.
+- Topik ini tidak ikut Simulasi (`"simulasi": false` di topik), supaya tryout tetap berisi soal setara SKD.
+- Soal dibuat oleh skrip, dan kunci jawaban ke-242 soal (soal utama, contoh, dan soal lain) sudah dicek otomatis.
 
 ---
 
@@ -117,19 +146,20 @@ Sebagai peserta, saya ingin simulasi 110 soal dalam 100 menit, agar sama persis 
 
 **US-4.1 ✅ Bank soal di file JSON, terpisah dari kode**
 Sebagai *pengelola soal*, saya ingin semua soal dan pembahasan tersimpan di `latihan-tiu/data/bank-soal.json`, agar bisa ditambah atau diperbaiki tanpa menyentuh kode aplikasi.
-- Isi JSON: `kelompok`, `topik` (dengan kata kunci video `cari`), dan `soal`.
-- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`).
+- Isi JSON: `kelompok`, `topik` (dengan kata kunci video `cari`, dan opsional `simulasi: false` untuk topik yang tidak ikut simulasi), dan `soal`.
+- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`), `contoh` dan `variasi` (`{ teks, opsi, jawab, langkah }`), dan `skd` (`{ frekuensi: sering|cukup|jarang|dasar, ringkas, istilah: [{ kata, arti, contoh }], hafalan: [{ judul, isi[] }], bentuk[], tips[] }`).
+- `scripts/validasi-soal.js` mengecek semua field di atas sebelum deploy.
 - Gambar figural ditulis sebagai kode: `[[arrow 45]]`, `[[poly 5]]`, `[[poly 4 penuh]]`, `[[dots 7]]`, `[[corner 2 penuh]]`, `[[kotak]]`, `[[seq arrow 0|arrow 45]]`, `[[pair poly 3|poly 3 penuh|poly 4]]`. Kode yang salah tampil sebagai tanda merah "[gambar? ...]".
 - Aplikasi dan roadmap harus dibuka lewat server lokal, karena browser memblokir pembacaan JSON dari `file://`. Jika dibuka dengan klik dua kali, muncul pesan penjelasan.
 
 **US-4.7 ✅ Pembahasan terstruktur**
 Sebagai *peserta mengulang*, saya ingin setiap pembahasan punya bagian yang konsisten, agar mudah diikuti.
 - Urutan: Ringkasan → Konsep → Langkah penyelesaian (bernomor) → Jebakan di opsi → Cek & tips.
-- 106 dari 109 soal sudah memakai format ini. Tiga sisanya (be-3, si-4, si-5) memakai pembahasan panjang dengan tabel.
+- 125 dari 128 soal sudah memakai format ini. Tiga sisanya (be-3, si-4, si-5) memakai pembahasan panjang dengan tabel.
 
 **US-4.2 ⬜ Bank soal minimal 200 soal**
 Sebagai peserta, saya ingin bank soal yang besar, agar simulasi tidak mengulang soal yang sama.
-- Target: minimal 20 soal per topik. Saat ini 109 soal (10–14 per topik).
+- Target: minimal 20 soal per topik. Saat ini 128 soal utama (8–14 per topik), ditambah 660 "soal lain" di topik Deret, Perkalian Dasar, dan Perkalian Cepat.
 
 **US-4.4 ✅ Referensi video trik di pembahasan**
 Sebagai peserta yang lebih mudah paham lewat video, saya ingin tautan ke video trik di TikTok, YouTube, dan Instagram dari halaman pembahasan, agar bisa melihat cara lain menjelaskan konsep yang sama.

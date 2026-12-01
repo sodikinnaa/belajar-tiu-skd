@@ -145,7 +145,7 @@ const W=[
  {n:7,t:"Tryout",d:"Simulasi & analisa",tags:["Tryout penuh","Analisa kelemahan"],tasks:["Tryout SKD lengkap #1 dengan waktu sungguhan","Rekap salah per sub-kategori, pilih 2 terlemah","Ulang materi 2 sub-kategori terlemah (latihan 30 soal)","Tryout SKD lengkap #2","Tryout SKD lengkap #3, target TIU ≥ 90"],tip:"Nilai tidak naik? Lihat apakah masalahnya akurasi (salah konsep) atau waktu (banyak kosong). Obatnya berbeda."},
  {n:8,t:"Pemantapan",d:"Strategi & mental",tags:["Manajemen waktu","Review"],tasks:["Ulang seluruh buku soal salah dari minggu 1–7","Latihan kecepatan: 35 soal TIU dalam 35 menit","Tryout SKD lengkap terakhir","Hafalkan ulang rumus dan pola kunci (deret, kecepatan, negasi)","H-1: istirahat, cek lokasi dan berkas, tidur cukup"],tip:"Minggu terakhir bukan waktu belajar materi baru. Fokus ke kecepatan dan menjaga kondisi."}];
 // Tautan tiap minggu ke Arena TIU, plus progres yang dibaca dari penyimpanan Arena (jika ada).
-const GO={1:["analogi"],2:["berhitung","kali-cepat","deret"],3:["kuantitatif"],4:["cerita"],5:["silogisme","analitis"],6:["fig-serial","fig-analogi"],7:["@sim"],8:["@sim","@riwayat"]};
+const GO={1:["analogi"],2:["berhitung","kali-dasar","kali-cepat","deret"],3:["kuantitatif"],4:["cerita"],5:["silogisme","analitis"],6:["fig-serial","fig-analogi"],7:["@sim"],8:["@sim","@riwayat"]};
 let BANK={topik:[],soal:[]};
 // Bank soal dibaca dari JSON Arena; setelah termuat, tombol tiap minggu diperbarui dengan jumlah soal.
 fetch("latihan-tiu/data/bank-soal.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{BANK=d;

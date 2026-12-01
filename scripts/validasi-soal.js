@@ -60,6 +60,14 @@ for (const s of data.soal || []) {
     (c.opsi || []).forEach((o, i) => cekFigur(id, `${label}.opsi ${"ABCDE"[i]}`, o));
   };
   if (s.contoh !== undefined) cekContoh("contoh", s.contoh);
+  if (s.skd !== undefined) {
+    const k = s.skd;
+    if (!["sering", "cukup", "jarang", "dasar"].includes(k.frekuensi)) errors.push(`${id}: skd.frekuensi harus sering/cukup/jarang/dasar`);
+    if (!k.ringkas) errors.push(`${id}: skd.ringkas kosong`);
+    for (const f of ["bentuk", "tips", "istilah", "hafalan"]) if (k[f] !== undefined && !Array.isArray(k[f])) errors.push(`${id}: skd.${f} harus berupa array`);
+    (Array.isArray(k.istilah) ? k.istilah : []).forEach((x, i) => { if (!x.kata || !x.arti) errors.push(`${id}: skd.istilah[${i}] butuh kata dan arti`); });
+    (Array.isArray(k.hafalan) ? k.hafalan : []).forEach((x, i) => { if (!x.judul || !Array.isArray(x.isi) || !x.isi.length) errors.push(`${id}: skd.hafalan[${i}] butuh judul dan isi`); });
+  }
   if (s.variasi !== undefined) {
     if (!Array.isArray(s.variasi)) errors.push(`${id}: variasi harus berupa array`);
     else s.variasi.forEach((v, i) => cekContoh(`variasi[${i}]`, v));
