@@ -90,9 +90,9 @@ Sebagai *peserta mengulang*, saya ingin melihat soal yang paling sering saya jaw
 **US-2.8 ✅ Latihan "Soal lain" dengan pola yang sama**
 Sebagai *peserta pemula*, saya ingin mengerjakan banyak soal dengan pola yang sama setelah satu soal selesai, agar polanya benar-benar menempel.
 - Tab "Soal lain (20)" berisi 20 soal sepola, ditampilkan satu per layar dengan grid nomor 1–20.
-- Setiap soal dicek satu per satu. Setelah dicek, kunci dan langkah pembahasannya langsung tampil.
+- Setiap soal dicek satu per satu. Jawaban benar menampilkan "✓ Benar" sekitar 0,8 detik, lalu otomatis pindah ke soal berikutnya yang belum dijawab. Jawaban salah tetap di tempat dan langsung menampilkan kunci serta langkah pembahasannya.
 - Grid nomor berwarna hijau (benar), merah (salah), dan bergaris (posisi saat ini).
-- Tombol "← Sebelumnya" dan "Berikutnya →" ada di baris judul "Soal X dari 20", di atas soal, supaya bisa pindah soal tanpa scroll ke bawah.
+- Tombol "Cek jawaban", "← Sebelumnya", dan "Berikutnya →" ada di satu baris di atas soal, supaya bisa pindah soal tanpa scroll ke bawah. Tidak ada tulisan "Soal X dari 20" karena posisi sudah terlihat dari kotak nomor yang bergaris di grid; baris itu hanya menampilkan ✓ Benar atau ✗ Salah setelah dicek.
 - Skor tampil di atas ("3 benar dari 4 dijawab"), dan "Ulangi semua" meminta konfirmasi klik kedua.
 - Saat ini tersedia di topik Deret, Perkalian Dasar, dan Perkalian Cepat (33 soal, 660 soal lain).
 
@@ -115,6 +115,13 @@ Sebagai *peserta pemula* yang lemah di hitungan dasar, saya ingin latihan perkal
 - Setiap soal mengajarkan satu trik, misalnya kali 4 = dobel dua kali, kali 9 = kali 10 kurang sekali, dan kali 7 = kali 5 + kali 2. Setiap soal juga punya 20 soal lain dan tabel kali di tab Info SKD.
 - Topik ini tidak ikut Simulasi (`"simulasi": false` di topik), supaya tryout tetap berisi soal setara SKD.
 - Soal dibuat oleh skrip, dan kunci jawaban ke-242 soal (soal utama, contoh, dan soal lain) sudah dicek otomatis.
+
+**US-2.12 ✅ Cara mengingat dan trik lebih cepat di pembahasan**
+Sebagai *peserta pemula*, saya ingin cara mengingat perkalian yang nempel di otak dan trik yang lebih cepat dari langkah dasar, agar tidak perlu menghitung ulang setiap kali.
+- Pembahasan punya bagian **🧠 Cara gampang mengingat** (di-highlight kuning). Isinya mengaitkan angka dengan benda sehari-hari: kali 4 = roda mobil, kali 5 = menit di jam dinding, kali 6 = kaki semut, kali 7 = hari dalam seminggu (3 minggu = 21 hari), kali 8 = kaki laba-laba, 8 × 8 = 64 kotak papan catur, dan 5-6-7-8 → 56 = 7 × 8.
+- Bagian **⚡ Trik lebih cepat** berisi patokan kali 5 dan kali 10 (misalnya 3 × 7 = 15 + 6), trik jari kali 9, dan cara mencoret pilihan dari angka terakhir hasil kali.
+- Urutannya di pembahasan: Langkah penyelesaian → Cara mengingat → Trik lebih cepat → Jebakan → Cek & tips.
+- Saat ini ada di 11 soal Perkalian Dasar (field `ingat` dan `cepat` di JSON).
 
 ---
 
@@ -147,7 +154,7 @@ Sebagai peserta, saya ingin simulasi 110 soal dalam 100 menit, agar sama persis 
 **US-4.1 ✅ Bank soal di file JSON, terpisah dari kode**
 Sebagai *pengelola soal*, saya ingin semua soal dan pembahasan tersimpan di `latihan-tiu/data/bank-soal.json`, agar bisa ditambah atau diperbaiki tanpa menyentuh kode aplikasi.
 - Isi JSON: `kelompok`, `topik` (dengan kata kunci video `cari`, dan opsional `simulasi: false` untuk topik yang tidak ikut simulasi), dan `soal`.
-- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`), `contoh` dan `variasi` (`{ teks, opsi, jawab, langkah }`), dan `skd` (`{ frekuensi: sering|cukup|jarang|dasar, ringkas, istilah: [{ kata, arti, contoh }], hafalan: [{ judul, isi[] }], bentuk[], tips[] }`).
+- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`), `contoh` dan `variasi` (`{ teks, opsi, jawab, langkah }`), `ingat` dan `cepat` (array teks), dan `skd` (`{ frekuensi: sering|cukup|jarang|dasar, ringkas, istilah: [{ kata, arti, contoh }], hafalan: [{ judul, isi[] }], bentuk[], tips[] }`).
 - `scripts/validasi-soal.js` mengecek semua field di atas sebelum deploy.
 - Gambar figural ditulis sebagai kode: `[[arrow 45]]`, `[[poly 5]]`, `[[poly 4 penuh]]`, `[[dots 7]]`, `[[corner 2 penuh]]`, `[[kotak]]`, `[[seq arrow 0|arrow 45]]`, `[[pair poly 3|poly 3 penuh|poly 4]]`. Kode yang salah tampil sebagai tanda merah "[gambar? ...]".
 - Aplikasi dan roadmap harus dibuka lewat server lokal, karena browser memblokir pembacaan JSON dari `file://`. Jika dibuka dengan klik dua kali, muncul pesan penjelasan.

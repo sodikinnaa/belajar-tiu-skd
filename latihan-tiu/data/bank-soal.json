@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "catatan": "Bank soal Arena TIU. Edit file ini untuk menambah/mengubah soal. jawab = indeks opsi (0 = A). Gambar figural memakai kode [[arrow derajat]], [[poly sisi]], [[poly sisi penuh]], [[dots jumlah]], [[corner 0-3]], [[corner 0-3 penuh]], [[kotak]], [[seq a|b|c]], [[pair a|b|c]]. Field opsional contoh = { teks, opsi, jawab, langkah } berisi contoh soal dengan pola yang sama, ditampilkan lengkap dengan pembahasannya. Field opsional variasi = array soal { teks, opsi, jawab, langkah } dengan pola sama, tampil di tab \"Soal lain\". Field opsional skd = { frekuensi: sering|cukup|jarang|dasar, ringkas, bentuk[], tips[] } berisi info peluang muncul di SKD, tampil di tab \"Info SKD\". Topik dengan \"simulasi\": false tidak ikut simulasi.",
+  "catatan": "Bank soal Arena TIU. Edit file ini untuk menambah/mengubah soal. jawab = indeks opsi (0 = A). Gambar figural memakai kode [[arrow derajat]], [[poly sisi]], [[poly sisi penuh]], [[dots jumlah]], [[corner 0-3]], [[corner 0-3 penuh]], [[kotak]], [[seq a|b|c]], [[pair a|b|c]]. Field opsional contoh = { teks, opsi, jawab, langkah } berisi contoh soal dengan pola yang sama, ditampilkan lengkap dengan pembahasannya. Field opsional variasi = array soal { teks, opsi, jawab, langkah } dengan pola sama, tampil di tab \"Soal lain\". Field opsional skd = { frekuensi: sering|cukup|jarang|dasar, ringkas, bentuk[], tips[] } berisi info peluang muncul di SKD, tampil di tab \"Info SKD\". Topik dengan \"simulasi\": false tidak ikut simulasi. Field opsional ingat[] (cara mengingat) dan cepat[] (trik lebih cepat) tampil di pembahasan.",
   "kelompok": [
     {
       "id": "verbal",
@@ -5332,6 +5332,8 @@
         "7 + 7 = 14.",
         "Jadi 2 × 7 = <b>14</b>."
       ],
+      "ingat": ["<b>Kali 2 = sepasang.</b> Bayangkan sepatu: 7 pasang sepatu = 14 sepatu.","<b>Kali 10 = jari tangan.</b> 6 orang mengangkat semua jarinya = 60 jari. Tinggal tempel 0."],
+      "cepat": ["<b>Kali 10:</b> cukup tempel angka 0 di belakang, tidak perlu dihitung.","<b>Kali 2:</b> hafalkan lompat 2 seperti lagu: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.","<b>Coret cepat:</b> hasil kali 2 selalu genap (berakhiran 0, 2, 4, 6, 8). Pilihan yang ganjil pasti salah."],
       "jebakan": "Pilihan yang selisihnya 2 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 2 × 8 = 16.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 2, atau tambahkan 2 sebanyak 7 kali.",
       "cari": "trik perkalian kali 1, 2, dan 10 mudah",
@@ -5739,6 +5741,8 @@
         "7 × 10 = 70, lalu 70 : 2 = 35.",
         "Jadi 5 × 7 = <b>35</b>."
       ],
+      "ingat": ["<b>Kali 5 = jam dinding.</b> Jarum panjang di angka 7 artinya menit ke-35. Angka 8 = menit 40, angka 9 = menit 45. Jadi 5 × angka = menit di jam.","Lain kali lihat jam, coba tebak menitnya dari angka yang ditunjuk jarum panjang."],
+      "cepat": ["<b>Angka genap:</b> bagi 2, lalu tempel 0. Contoh 5 × 8 → 8 : 2 = 4 → <b>40</b>.","<b>Angka ganjil:</b> kurangi 1, bagi 2, lalu tempel 5. Contoh 5 × 7 → (7 − 1) : 2 = 3 → <b>35</b>.","<b>Coret cepat:</b> hasil kali 5 selalu berakhiran 0 (kalau dikali angka genap) atau 5 (kalau dikali angka ganjil)."],
       "jebakan": "Pilihan yang selisihnya 5 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 5 × 8 = 40.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 5, atau tambahkan 5 sebanyak 7 kali.",
       "cari": "trik perkalian kali 5 mudah",
@@ -6145,6 +6149,8 @@
         "7 + 7 = 14, lalu 14 + 7 = 21.",
         "Jadi 3 × 7 = <b>21</b>."
       ],
+      "ingat": ["<b>Kali 3 dari kalender.</b> 3 minggu = 21 hari, jadi 3 × 7 = 21.","<b>Lompat 3 sambil ketuk jari:</b> 3, 6, 9 · 12, 15, 18 · 21, 24, 27 · 30. Ambil napas tiap tiga angka, seperti menyanyi."],
+      "cepat": ["<b>Pakai patokan 15 dan 30</b> (3 × 5 = 15, 3 × 10 = 30), lalu geser sedikit: 3 × 6 = 15 + 3 = 18 · 3 × 7 = 15 + 6 = <b>21</b> · 3 × 8 = 30 − 6 = 24 · 3 × 9 = 30 − 3 = 27.","<b>Lompat 3 seperti lagu:</b> 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. Baca keras-keras sampai berirama.","<b>Coret cepat dari angka terakhir:</b> satuan hasil kali 3 urutannya 3, 6, 9, 2, 5, 8, 1, 4, 7, 0. Jadi 3 × 7 pasti berakhiran 1."],
       "jebakan": "Pilihan yang selisihnya 3 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 3 × 8 = 24.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 3, atau tambahkan 3 sebanyak 7 kali.",
       "cari": "trik perkalian kali 3 mudah",
@@ -6548,6 +6554,8 @@
         "7 → 14 → 28.",
         "Jadi 4 × 7 = <b>28</b>."
       ],
+      "ingat": ["<b>Kali 4 = roda mobil.</b> 7 mobil = 28 roda, 6 mobil = 24 roda.","<b>4 × 7 = 28 = Februari.</b> 4 minggu tepat 28 hari, sama dengan bulan Februari."],
+      "cepat": ["<b>Pakai patokan 20 dan 40</b> (4 × 5 = 20, 4 × 10 = 40): 4 × 6 = 20 + 4 = 24 · 4 × 7 = 20 + 8 = <b>28</b> · 4 × 8 = 40 − 8 = 32 · 4 × 9 = 40 − 4 = 36.","<b>Coret cepat:</b> satuan hasil kali 4 berulang 4, 8, 2, 6, 0. Hasil kali 4 tidak pernah ganjil."],
       "jebakan": "Pilihan yang selisihnya 4 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 4 × 8 = 32.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 4, atau tambahkan 4 sebanyak 7 kali.",
       "cari": "trik perkalian kali 4 (dobel dua kali) mudah",
@@ -6950,6 +6958,8 @@
         "10 × 7 = 70, lalu 70 − 7 = 63.",
         "Jadi 9 × 7 = <b>63</b>."
       ],
+      "ingat": ["<b>Pakai jari tangan</b> (paling ramah pemula): buka 10 jari, lipat jari ke-7. Jawabannya langsung terlihat di jari: 6 di kiri, 3 di kanan → 63.","<b>Ingat satu kalimat:</b> \"kurangi satu, lalu cari pasangan jadi 9\". 9 × 7 → 6, pasangannya 3 → 63."],
+      "cepat": ["<b>Trik dua langkah:</b> angka puluhan = angka pengali dikurangi 1, angka satuan = 9 dikurangi puluhan. Contoh 9 × 7 → puluhan 7 − 1 = 6, satuan 9 − 6 = 3 → <b>63</b>.","<b>Trik jari:</b> buka 10 jari, lipat jari ke-7 dari kiri. Jari di kiri lipatan ada 6 (puluhan) dan di kanan ada 3 (satuan) → 63.","<b>Cek cepat:</b> jumlah digit hasil kali 9 selalu 9 (6 + 3 = 9)."],
       "jebakan": "Pilihan yang selisihnya 9 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 9 × 8 = 72.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 9, atau tambahkan 9 sebanyak 7 kali.",
       "cari": "trik perkalian kali 9 (kali 10 kurang sekali) mudah",
@@ -7351,6 +7361,8 @@
         "5 × 7 = 35, lalu 35 + 7 = 42.",
         "Jadi 6 × 7 = <b>42</b>."
       ],
+      "ingat": ["<b>Kali 6 = kaki semut.</b> Semut (dan serangga lain) punya 6 kaki. 7 semut = 42 kaki.","<b>Angka genap \"menggema\":</b> 6 × 2 = 12, 6 × 4 = 24, 6 × 6 = 36, 6 × 8 = 48. Angka yang dikali muncul lagi di belakang hasilnya."],
+      "cepat": ["<b>Kali angka genap:</b> tulis setengah angkanya, lalu angka itu sendiri di belakangnya. 6 × 4 → 2|4 = 24 · 6 × 6 → 3|6 = 36 · 6 × 8 → 4|8 = <b>48</b>.","<b>Pakai patokan 30 dan 60</b> (6 × 5 = 30, 6 × 10 = 60): 6 × 7 = 30 + 12 = <b>42</b> · 6 × 9 = 60 − 6 = 54.","<b>Coret cepat:</b> hasil kali 6 selalu genap."],
       "jebakan": "Pilihan yang selisihnya 6 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 6 × 8 = 48.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 6, atau tambahkan 6 sebanyak 7 kali.",
       "cari": "trik perkalian kali 6 mudah",
@@ -7758,6 +7770,8 @@
         "7 → 14 → 28 → 56.",
         "Jadi 7 × 8 = <b>56</b>."
       ],
+      "ingat": ["<b>Kali 7 = hari dalam seminggu.</b> 2 minggu = 14 hari, 4 minggu = 28 hari, 8 minggu = 56 hari.","<b>5, 6, 7, 8 → 56 = 7 × 8.</b> Ucapkan urut: \"lima-enam, tujuh kali delapan\"."],
+      "cepat": ["<b>Pakai patokan 35 dan 70</b> (7 × 5 = 35, 7 × 10 = 70): 7 × 6 = 35 + 7 = 42 · 7 × 8 = 70 − 14 = <b>56</b> · 7 × 9 = 70 − 7 = 63.","<b>Jembatan keledai 5-6-7-8:</b> 56 = 7 × 8. Angkanya urut: 5, 6, 7, 8.","<b>Coret cepat:</b> satuan hasil kali 7 urutannya 7, 4, 1, 8, 5, 2, 9, 6, 3, 0. Jadi 7 × 8 pasti berakhiran 6."],
       "jebakan": "Pilihan yang selisihnya 7 atau 8 dari jawaban muncul kalau salah baris di tabel, misalnya 7 × 9 = 63.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 8 × 7, atau tambahkan 7 sebanyak 8 kali.",
       "cari": "trik perkalian kali 7 mudah",
@@ -8162,6 +8176,8 @@
         "7 → 14 → 28 → 56.",
         "Jadi 8 × 7 = <b>56</b>."
       ],
+      "ingat": ["<b>Kali 8 = kaki laba-laba.</b> Laba-laba punya 8 kaki. 7 laba-laba = 56 kaki.","<b>5, 6, 7, 8 → 56 = 7 × 8.</b> Ucapkan urut: \"lima-enam, tujuh kali delapan\".","<b>Sehari 24 jam = 3 × 8</b>, seperti tiga shift kerja yang masing-masing 8 jam."],
+      "cepat": ["<b>Pakai patokan 40 dan 80</b> (8 × 5 = 40, 8 × 10 = 80): 8 × 6 = 40 + 8 = 48 · 8 × 7 = 40 + 16 = <b>56</b> · 8 × 8 = 80 − 16 = 64 · 8 × 9 = 80 − 8 = 72.","<b>Coret cepat:</b> satuan hasil kali 8 turun 2 terus: 8, 6, 4, 2, 0, lalu berulang. 8 × 7 ada di urutan ke-7, jadi berakhiran 6.","<b>Jembatan keledai:</b> 56 = 7 × 8 (angka urut 5, 6, 7, 8)."],
       "jebakan": "Pilihan yang selisihnya 8 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 8 × 8 = 64.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 8, atau tambahkan 8 sebanyak 7 kali.",
       "cari": "trik perkalian kali 8 (dobel tiga kali) mudah",
@@ -8567,6 +8583,8 @@
         "5 × 7 = 35 dan 2 × 7 = 14, lalu 35 + 14 = 49.",
         "Jadi 7 × 7 = 7² = <b>49</b>."
       ],
+      "ingat": ["<b>8 × 8 = 64 = papan catur.</b> Papan catur punya 8 baris × 8 kolom = 64 kotak.","<b>7 × 7 = 49 hari</b> = 7 minggu.","<b>Bayangkan persegi:</b> kuadrat itu jumlah kotak di dalam persegi. Persegi 3 × 3 ada 9 kotak, 4 × 4 ada 16 kotak."],
+      "cepat": ["<b>Dari tetangga:</b> n × n = (n − 1) × (n + 1) + 1. Contoh 7 × 7 = 6 × 8 + 1 = 48 + 1 = <b>49</b>.","<b>Selisih ganjil:</b> kuadrat naik dengan selisih 3, 5, 7, 9, 11, 13, ... Jadi 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.","<b>Coret cepat:</b> angka terakhir kuadrat hanya bisa 0, 1, 4, 5, 6, atau 9. Pilihan yang berakhiran 2, 3, 7, atau 8 pasti bukan kuadrat."],
       "jebakan": "Pilihan yang selisihnya 7 atau 7 dari jawaban muncul kalau salah baris di tabel, misalnya 7 × 8 = 56.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 7 × 7, atau tambahkan 7 sebanyak 7 kali.",
       "cari": "trik perkalian angka kembar (kuadrat 1–10) mudah",
@@ -8985,6 +9003,8 @@
         "5 × 8 = 40, lalu 40 + 8 = 48.",
         "Jadi 6 × 8 = <b>48</b>."
       ],
+      "ingat": ["<b>Pakai benda di sekitar:</b> kali 4 = roda mobil, kali 5 = menit di jam, kali 6 = kaki semut, kali 7 = hari seminggu, kali 8 = kaki laba-laba.","<b>6 × 8 = 48:</b> 8 semut punya 48 kaki (8 × 6)."],
+      "cepat": ["<b>Pilih tabel termudah:</b> 6 × 8 = 8 × 6, jadi pakai yang paling enak buatmu.","<b>Trik 6 × genap:</b> setengah dari 8 adalah 4, lalu tulis 8 di belakang → <b>48</b>.","<b>Atau patokan kali 5:</b> 5 × 8 = 40, tambah satu kali 8 lagi → 48.","<b>Coret cepat:</b> 6 × angka genap selalu berakhiran angka itu sendiri (6 × 4 = 24, 6 × 8 = 48). Jadi jawabannya pasti berakhiran 8."],
       "jebakan": "Pilihan yang selisihnya 6 atau 8 dari jawaban muncul kalau salah baris di tabel, misalnya 6 × 9 = 54.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 8 × 6, atau tambahkan 6 sebanyak 8 kali.",
       "cari": "trik perkalian campuran 1–10 mudah",
@@ -9396,6 +9416,8 @@
         "Telusuri tabel kali 7: 7 × 1 = 7, 7 × 2 = 14, 7 × 3 = 21, 7 × 4 = 28, 7 × 5 = 35, 7 × 6 = 42, 7 × 7 = 49.",
         "Yang hasilnya 42 adalah 7 × 6, jadi jawabannya <b>6</b>."
       ],
+      "ingat": ["<b>Ubah jadi cerita:</b> 7 × ... = 42 artinya \"42 hari itu berapa minggu?\" Hitung minggu: 7, 14, 21, 28, 35, 42 → 6 minggu.","<b>Perkalian punya kembaran pembagian:</b> 7 × 6 = 42 berarti 42 : 7 = 6 dan 42 : 6 = 7."],
+      "cepat": ["<b>Tebak dari angka terakhir:</b> 7 × ? = 42 berakhiran 2. Di tabel kali 7, hanya 7 × 6 = 42 yang berakhiran 2 → <b>6</b>.","<b>Pakai patokan:</b> 7 × 5 = 35. Sisanya 42 − 35 = 7, artinya kurang satu kali 7 lagi. Jadi 5 + 1 = <b>6</b>.","<b>Cek balik:</b> kalikan jawabanmu (7 × 6 = 42). Kalau sama, sudah pasti benar."],
       "jebakan": "Pilihan di sekitar jawaban (satu lebih besar atau lebih kecil) muncul kalau salah membaca tabel.",
       "tips": "Cek balik dengan cara lain: misalnya hitung 6 × 7, atau tambahkan 7 sebanyak 6 kali.",
       "cari": "trik perkalian cari angka yang hilang mudah",

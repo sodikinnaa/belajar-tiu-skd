@@ -63,6 +63,9 @@ function bahas(s) {
   let h = `<div class="bahas">${s.konsep ? "<b>Ringkasan:</b> " : ""}${s.ringkasan || ""}</div>`;
   if (s.konsep) h += `<div class="det"><h4>Konsep</h4><p>${s.konsep}</p>`;
   if (s.langkah && s.langkah.length) h += `<h4>Langkah penyelesaian</h4><ol>${s.langkah.map(x => `<li>${x}</li>`).join("")}</ol>`;
+  // Opsional: ingat[] (cara mengingat, ramah pemula) dan cepat[] (trik lebih cepat).
+  if (s.ingat && s.ingat.length) h += `<h4>🧠 Cara gampang mengingat</h4><ul class="trik ingat">${s.ingat.map(x => `<li>${x}</li>`).join("")}</ul>`;
+  if (s.cepat && s.cepat.length) h += `<h4>⚡ Trik lebih cepat</h4><ul class="trik">${s.cepat.map(x => `<li>${x}</li>`).join("")}</ul>`;
   if (s.jebakan) h += `<h4>Jebakan di opsi</h4><p>${s.jebakan}</p>`;
   if (s.tips) h += `<h4>Cek &amp; tips</h4><p>${s.tips}</p>`;
   if (s.konsep) h += `</div>`;
@@ -186,7 +189,7 @@ function soalLain(s) {
   return `<div class="vsum"><span><b class="ok-t">${ok} benar</b> dari ${done} dijawab · ${V.length - done} tersisa</span>
       ${done ? `<button class="btn ${varReset ? "warn" : "ghost"}" id="vreset">${varReset ? "Yakin? Klik lagi" : "Ulangi semua"}</button>` : ""}</div>
     <div class="vnav">${V.map((_, k) => `<button data-vi="${k}" class="${R[k] ? (R[k].ok ? "ok" : "no") : ""} ${k === n ? "cur" : ""}" aria-label="Soal ${k + 1}">${k + 1}</button>`).join("")}</div>
-    <div class="vq"><div class="vh"><b>Soal ${n + 1} dari ${V.length}</b>${r ? (r.ok ? `<span class="ok-t">✓ Benar</span>` : `<span class="bad-t">✗ Salah</span>`) : ""}
+    <div class="vq"><div class="vh">${r ? (r.ok ? `<b class="ok-t">✓ Benar</b>` : `<b class="bad-t">✗ Salah</b>`) : ""}
       <span class="vbtn">${r ? "" : `<button class="btn" data-cek="${n}" ${varPick[n] === undefined ? "disabled" : ""}>Cek jawaban</button>`}<button class="btn ghost" id="vprev" ${n === 0 ? "disabled" : ""} aria-label="Soal sebelumnya">← Sebelumnya</button>
       <button class="btn ${r ? "" : "ghost"}" id="vnext" ${last ? "disabled" : ""} aria-label="Soal berikutnya">Berikutnya →</button></span></div>
       <div class="qtext">${v.teks}</div>
@@ -248,9 +251,17 @@ function soal(id, reset) {
   app.querySelectorAll("input[data-v]").forEach(r => r.onchange = () => { varPick[r.dataset.v] = +r.value; soal(id); });
   app.querySelectorAll("button[data-cek]").forEach(b => b.onclick = () => {
     const n = +b.dataset.cek, v = s.variasi[n], p = varPick[n];
-    (st.variasi[s.id] = st.variasi[s.id] || {})[n] = { pilih: p, ok: p === v.jawab };
+    const R = st.variasi[s.id] = st.variasi[s.id] || {};
+    R[n] = { pilih: p, ok: p === v.jawab };
     if (!st.days.includes(today())) st.days.push(today());
     save(); soal(id);
+    // Jawaban benar: tampilkan "✓ Benar" sebentar, lalu lompat ke soal berikutnya yang belum dijawab.
+    // Jawaban salah tetap di tempat agar pembahasannya bisa dibaca.
+    if (!R[n].ok) return;
+    const order = [...Array(s.variasi.length).keys()], nx = order.slice(n + 1).concat(order.slice(0, n)).find(k => !R[k]);
+    if (nx === undefined) return;
+    const hash = location.hash;
+    setTimeout(() => { if (location.hash === hash && tab === "lain" && varIdx === n) goVar(nx); }, 800);
   });
   const vr = document.getElementById("vreset");
   if (vr) vr.onclick = () => { if (!varReset) { varReset = true; return soal(id); } delete st.variasi[s.id]; varPick = {}; varReset = false; varIdx = 0; save(); soal(id); };

@@ -60,6 +60,7 @@ for (const s of data.soal || []) {
     (c.opsi || []).forEach((o, i) => cekFigur(id, `${label}.opsi ${"ABCDE"[i]}`, o));
   };
   if (s.contoh !== undefined) cekContoh("contoh", s.contoh);
+  for (const f of ["ingat", "cepat"]) if (s[f] !== undefined && (!Array.isArray(s[f]) || s[f].some(x => typeof x !== "string" || !x))) errors.push(`${id}: ${f} harus berupa array teks`);
   if (s.skd !== undefined) {
     const k = s.skd;
     if (!["sering", "cukup", "jarang", "dasar"].includes(k.frekuensi)) errors.push(`${id}: skd.frekuensi harus sering/cukup/jarang/dasar`);
