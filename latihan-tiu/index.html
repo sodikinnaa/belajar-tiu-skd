@@ -9,6 +9,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0b1028);--card:light-dark(#fff,#121a3f);--ink:light-dark(#111633,#eef0ff);--soft:light-dark(#5a6080,#a3a9cf);--line:light-dark(#e1e4f0,#252e63);--blue:light-dark(#1f3fd1,#7d93ff);--blueb:light-dark(#e8ecff,#1a2560);--hl:light-dark(#ffe94d,#6b5f00);--ok:light-dark(#0f8a5f,#4fd69c);--okb:light-dark(#e3f6ee,#10392b);--bad:light-dark(#d23c22,#ff7a5c);--badb:light-dark(#fde9e4,#46190f);--mid:light-dark(#b26a00,#ffb547)}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
 a{color:var(--blue)}
 h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
@@ -80,6 +81,16 @@ main{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 64px}
 .vrow a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
 .vrow a:hover{border-color:var(--blue)}
 .ex .opts{margin:12px 0}
+.exc{background:var(--bg);padding:16px}
+.vsum{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.vq{border-top:1px solid var(--line);padding:18px 0 4px}
+.vnav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:12px 0 16px}
+.vnav button{aspect-ratio:1;max-height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:700 14px "Source Sans 3",sans-serif;cursor:pointer;padding:0}
+.vnav button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.vnav button.no{background:var(--bad);border-color:var(--bad);color:#fff}
+.vnav button.cur{outline:3px solid var(--blue);outline-offset:1px}
+.vh{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.vq .opts{margin:12px 0}
 .mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .mini a{font-size:14px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
 .mini a:hover{border-color:var(--blue)}

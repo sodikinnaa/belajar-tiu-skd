@@ -24,7 +24,7 @@ fetch("data/bank-soal.json", { cache: "no-store" }).then(r => { if (!r.ok) throw
 });
 
 function start(D) {
-D.soal.forEach(s => { s.teks = fig(s.teks); s.opsi = s.opsi.map(fig); });
+D.soal.forEach(s => { s.teks = fig(s.teks); s.opsi = s.opsi.map(fig); [s.contoh, ...(s.variasi || [])].forEach(c => { if (c) { c.teks = fig(c.teks); c.opsi = c.opsi.map(fig); } }); });
 const KEY = "arena-tiu-v1";
 const POIN = { mudah: 10, sedang: 20, sulit: 30 };
 const LEVEL = [[0, "Pemula"], [100, "Perunggu"], [250, "Perak"], [450, "Emas"], [650, "Platinum"]];
@@ -33,7 +33,7 @@ const byId = Object.fromEntries(D.soal.map(s => [s.id, s]));
 const topikById = Object.fromEntries(D.topik.map(t => [t.id, t]));
 
 // ---------- state ----------
-const fresh = () => ({ solved: {}, attempts: {}, unlocked: {}, subs: [], days: [], tryouts: [], active: null });
+const fresh = () => ({ solved: {}, attempts: {}, unlocked: {}, subs: [], days: [], tryouts: [], active: null, variasi: {} });
 let st;
 try { st = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { st = fresh(); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -82,6 +82,15 @@ function serupa(s) {
   const pool = D.soal.filter(x => x.topik === s.topik && x.id !== s.id)
     .map((x, i) => ({ x, sk: (st.solved[x.id] || st.unlocked[x.id] ? 0 : 2) + (x.level === s.level ? 0 : 1), i }))
     .sort((a, b) => a.sk - b.sk || a.i - b.i).map(o => o.x);
+  const lain = pool.length ? `<p class="muted" style="margin:14px 0 0">Latihan lain di topik ini:</p><div class="mini">${pool.slice(0, 6).map(x =>
+      `<a href="#/soal/${x.id}">${st.solved[x.id] ? "✓ " : ""}${x.judul}</a>`).join("")}</div>` : "";
+  // Contoh khusus dengan pola yang sama persis (dari JSON), ditampilkan lengkap dengan pembahasannya.
+  const c = s.contoh;
+  if (c) return `<div class="sub ex"><h3>Contoh soal serupa</h3><p class="muted" style="margin:0 0 12px">Polanya sama dengan soal ini. Coba jawab dulu sebelum membaca pembahasannya.</p>
+    <div class="card exc"><div class="qtext">${c.teks}</div>
+      <div class="opts ${isFig(s) ? "fig" : ""}">${c.opsi.map((o, k) => `<div class="opt ${k === c.jawab ? "right" : ""}"><span class="k">${HURUF[k]}</span><span>${o}</span></div>`).join("")}</div>
+      <p style="margin:0"><b>Jawaban: ${HURUF[c.jawab]}</b></p>
+      <div class="det"><h4>Pembahasan</h4><ol>${c.langkah.map(x => `<li>${x}</li>`).join("")}</ol></div></div>${lain}</div>`;
   if (!pool.length) return "";
   const e = pool[0], open = st.solved[e.id] || st.unlocked[e.id];
   return `<div class="sub ex"><h3>Contoh soal serupa</h3>
@@ -155,10 +164,28 @@ function topik(id) {
 }
 
 // ---------- halaman soal ----------
-let tab = "soal", pilih = null, hasil = null, confirmUnlock = false;
+let tab = "soal", pilih = null, hasil = null, confirmUnlock = false, varPick = {}, varReset = false, varIdx = 0;
+// Tab "Soal lain": satu soal per layar, pindah dengan tombol atau nomor soal.
+function soalLain(s) {
+  const V = s.variasi, R = st.variasi[s.id] || {}, done = Object.keys(R).length, ok = Object.values(R).filter(r => r.ok).length;
+  const n = Math.min(varIdx, V.length - 1), v = V[n], r = R[n], last = n === V.length - 1;
+  return `<div class="vsum"><span><b class="ok-t">${ok} benar</b> dari ${done} dijawab · ${V.length - done} tersisa</span>
+      ${done ? `<button class="btn ${varReset ? "warn" : "ghost"}" id="vreset">${varReset ? "Yakin? Klik lagi" : "Ulangi semua"}</button>` : ""}</div>
+    <div class="vnav">${V.map((_, k) => `<button data-vi="${k}" class="${R[k] ? (R[k].ok ? "ok" : "no") : ""} ${k === n ? "cur" : ""}" aria-label="Soal ${k + 1}">${k + 1}</button>`).join("")}</div>
+    <div class="vq"><div class="vh"><b>Soal ${n + 1} dari ${V.length}</b>${r ? (r.ok ? `<span class="ok-t">✓ Benar</span>` : `<span class="bad-t">✗ Salah</span>`) : ""}</div>
+      <div class="qtext">${v.teks}</div>
+      <div class="opts ${isFig(s) ? "fig" : ""}">${v.opsi.map((o, k) => r
+        ? `<div class="opt ${k === v.jawab ? "right" : k === r.pilih ? "wrong" : ""}"><span class="k">${HURUF[k]}</span><span>${o}</span></div>`
+        : `<label class="opt ${varPick[n] === k ? "sel" : ""}"><input type="radio" name="v${n}" data-v="${n}" value="${k}" ${varPick[n] === k ? "checked" : ""}><span class="k">${HURUF[k]}</span><span>${o}</span></label>`).join("")}</div>
+      ${r ? `<p style="margin:0"><b>Jawaban: ${HURUF[v.jawab]}</b>${r.ok ? "" : ` · jawaban Anda ${HURUF[r.pilih]}`}</p><div class="det"><h4>Pembahasan</h4><ol>${v.langkah.map(x => `<li>${x}</li>`).join("")}</ol></div>`
+          : `<button class="btn" data-cek="${n}" ${varPick[n] === undefined ? "disabled" : ""}>Cek jawaban</button>`}</div>
+    ${last && done === V.length ? `<div class="msg ok">Selesai! Skor Anda <b>${ok}/${V.length}</b>. ${ok === V.length ? "Sempurna." : "Klik nomor merah untuk melihat lagi soal yang salah."}</div>` : ""}
+    <div class="nav2"><button class="btn ghost" id="vprev" ${n === 0 ? "disabled" : ""}>← Sebelumnya</button>
+      <button class="btn ${r ? "" : "ghost"}" id="vnext" ${last ? "disabled" : ""}>Berikutnya →</button></div>`;
+}
 function soal(id, reset) {
   const s = byId[id]; if (!s) return notFound();
-  if (reset) { tab = "soal"; pilih = null; hasil = null; confirmUnlock = false; }
+  if (reset) { tab = "soal"; pilih = null; hasil = null; confirmUnlock = false; varPick = {}; varReset = false; varIdx = 0; }
   const t = topikById[s.topik], sib = soalTopik(s.topik), i = sib.indexOf(s);
   const sv = st.solved[s.id], at = st.attempts[s.id] || 0;
   const canSee = sv || st.unlocked[s.id];
@@ -177,6 +204,8 @@ function soal(id, reset) {
     body = canSee ? `<p><b>Jawaban: ${HURUF[s.jawab]}</b></p>${bahas(s)}${video(s)}${serupa(s)}`
       : `<div class="lock"><h3>Pembahasan terkunci</h3><p class="muted">Terbuka otomatis setelah jawaban Anda benar.<br>Membukanya sekarang membuat poin soal ini menjadi 0.</p>
         <button class="btn ${confirmUnlock ? "warn" : "ghost"}" id="unlock">${confirmUnlock ? "Yakin, buka pembahasan" : "Buka pembahasan"}</button></div>`;
+  } else if (tab === "lain" && s.variasi) {
+    body = soalLain(s);
   } else {
     body = mySubs.length ? `<div class="scroll"><table class="tbl"><tr><th>Waktu</th><th>Jawaban</th><th>Hasil</th></tr>${mySubs.map(x =>
       `<tr><td>${fmtTgl(x.at)}</td><td>${HURUF[x.pilih]}</td><td class="${x.ok ? "ok-t" : "bad-t"}">${x.ok ? "Benar" : "Salah"}</td></tr>`).join("")}</table></div>`
@@ -187,9 +216,9 @@ function soal(id, reset) {
     <h1>${s.judul}</h1>
     <div class="prob">
       <div class="card">
-        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button><button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button></div>
+        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button><button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button>${s.variasi ? `<button data-t="lain" class="${tab === "lain" ? "on" : ""}">Soal lain (${s.variasi.length})</button>` : ""}</div>
         ${body}
-        <div class="nav2">${i > 0 ? `<a class="btn ghost" href="#/soal/${sib[i - 1].id}">← Sebelumnya</a>` : "<span></span>"}${i < sib.length - 1 ? `<a class="btn ghost" href="#/soal/${sib[i + 1].id}">Berikutnya →</a>` : `<a class="btn ghost" href="#/topik/${t.id}">Kembali ke daftar</a>`}</div>
+        <div class="nav2" ${tab === "lain" && s.variasi ? "hidden" : ""}>${i > 0 ? `<a class="btn ghost" href="#/soal/${sib[i - 1].id}">← Sebelumnya</a>` : "<span></span>"}${i < sib.length - 1 ? `<a class="btn ghost" href="#/soal/${sib[i + 1].id}">Berikutnya →</a>` : `<a class="btn ghost" href="#/topik/${t.id}">Kembali ke daftar</a>`}</div>
       </div>
       <aside class="side">
         <div class="card"><div class="kv"><span>Level</span>${lvl(s.level)}</div><div class="kv"><span>Topik</span><b>${t.nama}</b></div>
@@ -199,6 +228,21 @@ function soal(id, reset) {
       </aside>
     </div>`;
   app.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { tab = b.dataset.t; soal(id); });
+  // Tab "Soal lain": pilih jawaban, cek per soal, reset semua.
+  app.querySelectorAll("input[data-v]").forEach(r => r.onchange = () => { varPick[r.dataset.v] = +r.value; soal(id); });
+  app.querySelectorAll("button[data-cek]").forEach(b => b.onclick = () => {
+    const n = +b.dataset.cek, v = s.variasi[n], p = varPick[n];
+    (st.variasi[s.id] = st.variasi[s.id] || {})[n] = { pilih: p, ok: p === v.jawab };
+    if (!st.days.includes(today())) st.days.push(today());
+    save(); soal(id);
+  });
+  const vr = document.getElementById("vreset");
+  if (vr) vr.onclick = () => { if (!varReset) { varReset = true; return soal(id); } delete st.variasi[s.id]; varPick = {}; varReset = false; varIdx = 0; save(); soal(id); };
+  const goVar = k => { varIdx = k; varReset = false; soal(id); const c = app.querySelector(".prob .card"); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: "start" }); };
+  app.querySelectorAll("button[data-vi]").forEach(b => b.onclick = () => goVar(+b.dataset.vi));
+  const vp = document.getElementById("vprev"), vn = document.getElementById("vnext");
+  if (vp) vp.onclick = () => goVar(varIdx - 1);
+  if (vn) vn.onclick = () => goVar(varIdx + 1);
   app.querySelectorAll("input[name=o]").forEach(r => r.onchange = () => { pilih = +r.value; hasil = null; soal(id); });
   const k = document.getElementById("kirim");
   if (k) k.onclick = () => {

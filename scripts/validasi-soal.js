@@ -51,6 +51,19 @@ for (const s of data.soal || []) {
   for (const v of s.video || []) if (!/^https:\/\//.test(v.url || "")) errors.push(`${id}: url video harus https`);
   cekFigur(id, "teks", s.teks);
   (s.opsi || []).forEach((o, i) => cekFigur(id, `opsi ${"ABCDE"[i]}`, o));
+  const cekContoh = (label, c) => {
+    if (!c.teks) errors.push(`${id}: ${label}.teks kosong`);
+    if (!Array.isArray(c.opsi) || c.opsi.length < 2 || c.opsi.length > 5) errors.push(`${id}: ${label}.opsi harus 2–5 pilihan`);
+    else if (!Number.isInteger(c.jawab) || c.jawab < 0 || c.jawab >= c.opsi.length) errors.push(`${id}: ${label}.jawab=${c.jawab} di luar rentang opsi`);
+    if (!Array.isArray(c.langkah) || !c.langkah.length) errors.push(`${id}: ${label}.langkah harus berupa array berisi langkah`);
+    cekFigur(id, `${label}.teks`, c.teks);
+    (c.opsi || []).forEach((o, i) => cekFigur(id, `${label}.opsi ${"ABCDE"[i]}`, o));
+  };
+  if (s.contoh !== undefined) cekContoh("contoh", s.contoh);
+  if (s.variasi !== undefined) {
+    if (!Array.isArray(s.variasi)) errors.push(`${id}: variasi harus berupa array`);
+    else s.variasi.forEach((v, i) => cekContoh(`variasi[${i}]`, v));
+  }
 }
 
 const per = {};
