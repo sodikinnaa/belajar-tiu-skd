@@ -1,0 +1,2563 @@
+{
+  "versi": 1,
+  "catatan": "Bank soal Arena TIU. Edit file ini untuk menambah/mengubah soal. jawab = indeks opsi (0 = A). Gambar figural memakai kode [[arrow derajat]], [[poly sisi]], [[poly sisi penuh]], [[dots jumlah]], [[corner 0-3]], [[corner 0-3 penuh]], [[kotak]], [[seq a|b|c]], [[pair a|b|c]].",
+  "kelompok": [
+    {
+      "id": "verbal",
+      "nama": "Verbal",
+      "desc": "Analogi, silogisme, dan penalaran analitis"
+    },
+    {
+      "id": "numerik",
+      "nama": "Numerik",
+      "desc": "Berhitung, deret, perbandingan kuantitatif, soal cerita"
+    },
+    {
+      "id": "figural",
+      "nama": "Figural",
+      "desc": "Serial, analogi, dan ketidaksamaan gambar"
+    }
+  ],
+  "topik": [
+    {
+      "id": "analogi",
+      "nama": "Analogi Kata",
+      "kelompok": "verbal",
+      "desc": "Temukan hubungan antar pasangan kata.",
+      "cari": "trik analogi kata TIU CPNS"
+    },
+    {
+      "id": "silogisme",
+      "nama": "Silogisme & Logika",
+      "kelompok": "verbal",
+      "desc": "Tarik kesimpulan yang pasti dari premis.",
+      "cari": "trik silogisme TIU CPNS"
+    },
+    {
+      "id": "analitis",
+      "nama": "Penalaran Analitis",
+      "kelompok": "verbal",
+      "desc": "Susunan, urutan, dan jadwal bersyarat.",
+      "cari": "trik penalaran analitis TIU CPNS"
+    },
+    {
+      "id": "berhitung",
+      "nama": "Berhitung Cepat",
+      "kelompok": "numerik",
+      "desc": "Pecahan, persen, akar, dan pangkat.",
+      "cari": "trik hitung cepat TIU CPNS"
+    },
+    {
+      "id": "deret",
+      "nama": "Deret Angka & Huruf",
+      "kelompok": "numerik",
+      "desc": "Lanjutkan pola bilangan dan huruf.",
+      "cari": "trik deret angka TIU CPNS"
+    },
+    {
+      "id": "kuantitatif",
+      "nama": "Perbandingan Kuantitatif",
+      "kelompok": "numerik",
+      "desc": "Bandingkan nilai X dan Y.",
+      "cari": "trik perbandingan kuantitatif TIU CPNS"
+    },
+    {
+      "id": "cerita",
+      "nama": "Soal Cerita",
+      "kelompok": "numerik",
+      "desc": "Kecepatan, kerja, untung-rugi, umur.",
+      "cari": "trik soal cerita TIU CPNS"
+    },
+    {
+      "id": "fig-serial",
+      "nama": "Serial Gambar",
+      "kelompok": "figural",
+      "desc": "Lanjutkan urutan gambar.",
+      "cari": "trik serial gambar figural TIU CPNS"
+    },
+    {
+      "id": "fig-analogi",
+      "nama": "Analogi & Ketidaksamaan",
+      "kelompok": "figural",
+      "desc": "Pola hubungan dan gambar yang berbeda.",
+      "cari": "trik analogi gambar figural TIU CPNS"
+    }
+  ],
+  "soal": [
+    {
+      "id": "an-1",
+      "topik": "analogi",
+      "level": "mudah",
+      "judul": "Alat dan fungsinya",
+      "teks": "PENA : MENULIS = ...",
+      "opsi": [
+        "Pisau : Tajam",
+        "Meja : Kayu",
+        "Kaki : Sepatu",
+        "Gunting : Memotong",
+        "Air : Minum"
+      ],
+      "jawab": 3,
+      "ringkasan": "Hubungannya <b>alat : fungsi</b> (pena dipakai untuk menulis). Yang sama: gunting dipakai untuk memotong. \"Pisau : Tajam\" adalah sifat, bukan fungsi.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Pena adalah <b>alat untuk</b> menulis.\"",
+        "Pisau alat untuk tajam? ✗ (tajam adalah sifat) · Meja alat untuk kayu? ✗ (kayu adalah bahan) · Kaki alat untuk sepatu? ✗",
+        "Gunting alat untuk memotong? ✓ · Air alat untuk minum? ✗ (air yang diminum, bukan alatnya).",
+        "Jawaban: <b>Gunting : Memotong</b>."
+      ],
+      "jebakan": "\"Pisau : Tajam\" terasa mirip karena pisau juga alat potong, tetapi pasangannya sifat, bukan fungsi."
+    },
+    {
+      "id": "an-2",
+      "topik": "analogi",
+      "level": "mudah",
+      "judul": "Profesi dan tempat kerja",
+      "teks": "DOKTER : RUMAH SAKIT = GURU : ...",
+      "opsi": [
+        "Murid",
+        "Sekolah",
+        "Buku",
+        "Pelajaran",
+        "Kapur"
+      ],
+      "jawab": 1,
+      "ringkasan": "Hubungannya <b>profesi : tempat bekerja</b>. Guru bekerja di sekolah.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Dokter <b>bekerja di</b> rumah sakit.\"",
+        "\"Guru bekerja di ...\" → <b>sekolah</b>.",
+        "Murid = orang yang diajar, buku dan kapur = alat, pelajaran = yang diajarkan. Semuanya bukan tempat."
+      ],
+      "jebakan": "Murid sangat erat dengan guru, tetapi hubungannya bukan tempat kerja."
+    },
+    {
+      "id": "an-3",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Yang menghilangkan",
+      "teks": "AIR : HAUS = MAKANAN : ...",
+      "opsi": [
+        "Kenyang",
+        "Lapar",
+        "Nasi",
+        "Piring",
+        "Gizi"
+      ],
+      "jawab": 1,
+      "ringkasan": "Air <b>menghilangkan</b> haus, maka makanan menghilangkan lapar. \"Kenyang\" adalah hasilnya, bukan yang dihilangkan. Ini jebakan yang umum.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Air <b>menghilangkan</b> haus.\"",
+        "\"Makanan menghilangkan ...\" → <b>lapar</b>.",
+        "Kenyang = keadaan sesudah makan (hasil). Nasi = jenis makanan, piring = wadah, gizi = kandungan."
+      ],
+      "jebakan": "\"Kenyang\" adalah jebakan paling umum. Kalimatnya menjadi \"makanan menghilangkan kenyang\", jelas tidak masuk akal.",
+      "tips": "Uji kebalikannya: \"haus hilang karena air\" → \"lapar hilang karena makanan\" ✓."
+    },
+    {
+      "id": "an-4",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Urutan pasangan",
+      "teks": "KAKI : SEPATU = ... : ...",
+      "opsi": [
+        "Kepala : Topi",
+        "Tangan : Jari",
+        "Leher : Kepala",
+        "Baju : Badan",
+        "Mata : Melihat"
+      ],
+      "jawab": 0,
+      "ringkasan": "Polanya <b>anggota tubuh : benda yang dipakai di situ</b>, dengan urutan tubuh dulu. \"Baju : Badan\" urutannya terbalik, jadi salah.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu. Perhatikan juga <b>urutan</b> pasangannya.",
+      "langkah": [
+        "Kalimat: \"Sepatu dipakai di kaki\", dengan urutan [bagian tubuh] : [benda yang dipakai].",
+        "Kepala : Topi → topi dipakai di kepala ✓, urutannya sama.",
+        "Tangan : Jari = bagian dari tangan ✗ · Leher : Kepala ✗ · Mata : Melihat = fungsi ✗.",
+        "Baju : Badan → hubungannya benar, tetapi urutannya [benda] : [tubuh], terbalik ✗."
+      ],
+      "jebakan": "Opsi dengan hubungan benar tapi urutan terbalik sering muncul. Selalu cek posisi kiri-kanan."
+    },
+    {
+      "id": "si-1",
+      "topik": "silogisme",
+      "level": "mudah",
+      "judul": "Modus ponens",
+      "teks": "Jika hujan turun, jalan menjadi basah.<br>Hari ini hujan turun.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Hari ini jalan basah",
+        "Hari ini jalan tidak basah",
+        "Jalan basah karena disiram",
+        "Besok hujan turun",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 0,
+      "ringkasan": "Pola <b>p → q, p, maka q</b> (modus ponens). Hujan turun (p) maka jalan basah (q).",
+      "konsep": "Modus ponens: <b>p → q</b>, <b>p</b> benar, maka <b>q</b> benar.",
+      "langkah": [
+        "p = hujan turun, q = jalan basah.",
+        "Premis 2 menyatakan p terjadi.",
+        "Maka q pasti terjadi: <b>jalan basah</b>."
+      ],
+      "jebakan": "\"Jalan basah karena disiram\" memakai informasi yang tidak ada di premis."
+    },
+    {
+      "id": "si-2",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Semua dan sebagian",
+      "teks": "Semua peserta yang lulus SKD mengikuti SKB.<br>Sebagian peserta dari Bandung lulus SKD.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Semua peserta dari Bandung mengikuti SKB",
+        "Sebagian peserta dari Bandung tidak lulus SKD",
+        "Sebagian peserta dari Bandung mengikuti SKB",
+        "Semua peserta yang mengikuti SKB berasal dari Bandung",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Sebagian peserta Bandung masuk himpunan \"lulus SKD\", dan semua anggota himpunan itu ikut SKB. Jadi <b>sebagian</b> peserta Bandung ikut SKB. Opsi \"sebagian tidak lulus\" tidak bisa dipastikan dari premis.",
+      "konsep": "Silogisme: gambar setiap pernyataan sebagai lingkaran (diagram Venn). Kesimpulan harus <b>pasti benar</b> di semua gambar yang mungkin, dan tidak boleh memakai informasi dari luar premis.",
+      "langkah": [
+        "Premis 1: lingkaran \"lulus SKD\" berada <b>di dalam</b> lingkaran \"ikut SKB\".",
+        "Premis 2: lingkaran \"peserta Bandung\" beririsan dengan \"lulus SKD\".",
+        "Irisan itu otomatis berada di dalam \"ikut SKB\" → <b>sebagian peserta Bandung ikut SKB</b>."
+      ],
+      "jebakan": "\"Sebagian tidak lulus\" tidak pasti, karena \"sebagian lulus\" tidak menjamin ada yang tidak lulus. Opsi D membalik arah premis 1."
+    },
+    {
+      "id": "si-3",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Modus tollens",
+      "teks": "Jika Rina rajin belajar, ia lulus ujian.<br>Rina tidak lulus ujian.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Rina rajin belajar",
+        "Rina tidak rajin belajar",
+        "Rina akan lulus ujian berikutnya",
+        "Ujiannya terlalu sulit",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Pola <b>p → q, ~q, maka ~p</b> (modus tollens). Tidak lulus (~q) berarti tidak rajin belajar (~p).",
+      "konsep": "Modus tollens: <b>p → q</b>, <b>q tidak terjadi</b>, maka <b>p tidak terjadi</b>.",
+      "langkah": [
+        "p = Rina rajin belajar, q = Rina lulus.",
+        "Diketahui Rina tidak lulus (~q).",
+        "Seandainya Rina rajin, ia pasti lulus. Kenyataannya tidak lulus, jadi Rina <b>tidak rajin belajar</b>."
+      ],
+      "jebakan": "\"Ujiannya terlalu sulit\" adalah alasan dari luar premis."
+    },
+    {
+      "id": "si-4",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Ingkaran \"semua\"",
+      "teks": "Ingkaran dari pernyataan \"Semua peserta membawa KTP\" adalah ...",
+      "opsi": [
+        "Semua peserta tidak membawa KTP",
+        "Tidak ada peserta yang membawa KTP",
+        "Ada peserta yang tidak membawa KTP",
+        "Sebagian peserta membawa KTP",
+        "Peserta tidak perlu membawa KTP"
+      ],
+      "jawab": 2,
+      "ringkasan": "<b>Ingkaran</b> adalah pernyataan yang <b>selalu berlawanan nilai</b>: jika yang satu benar, yang lain pasti salah, dan sebaliknya.<br><br><b>Kapan \"Semua peserta membawa KTP\" salah?</b> Cukup <b>satu</b> peserta lupa KTP. Jadi ingkarannya: <b>\"Ada peserta yang tidak membawa KTP\"</b> (C).<br><br><b>Uji dengan 10 peserta:</b><table class=\"tbl\" style=\"margin:8px 0\"><tr><th>Keadaan</th><th>Pernyataan awal</th><th>C</th><th>A</th></tr><tr><td>10 bawa KTP</td><td>Benar</td><td>Salah</td><td>Salah</td></tr><tr><td>9 bawa, 1 tidak</td><td>Salah</td><td>Benar</td><td class=\"bad-t\">Salah</td></tr><tr><td>Tidak ada yang bawa</td><td>Salah</td><td>Benar</td><td>Benar</td></tr></table>C selalu berlawanan dengan pernyataan awal. A tidak: pada baris kedua keduanya sama-sama salah, jadi A bukan ingkaran.<br><br><b>Kenapa opsi lain salah:</b><br>A dan B (\"semua tidak\" / \"tidak ada\"): terlalu ekstrem. Itu lawan kebalikan total, bukan ingkaran.<br>D (\"sebagian membawa\"): bisa benar bersamaan dengan pernyataan awal, jadi tidak berlawanan.<br>E: tidak membahas siapa yang membawa KTP.<br><br><b>Rumus cepat:</b> \"semua\" ↔ \"ada yang tidak\"; \"ada/sebagian\" ↔ \"tidak ada / semua tidak\". Ganti kuantornya, lalu ingkarkan predikatnya.",
+      "cari": "ingkaran kalimat berkuantor semua TIU"
+    },
+    {
+      "id": "si-5",
+      "topik": "silogisme",
+      "level": "sulit",
+      "judul": "Silogisme berantai",
+      "teks": "Jika harga BBM naik, ongkos angkut naik.<br>Jika ongkos angkut naik, harga sayur naik.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Jika harga sayur naik, harga BBM naik",
+        "Jika harga BBM tidak naik, harga sayur tidak naik",
+        "Jika harga BBM naik, harga sayur naik",
+        "Harga sayur selalu naik",
+        "Jika ongkos angkut tidak naik, harga BBM naik"
+      ],
+      "jawab": 2,
+      "ringkasan": "<b>Bayangkan efek domino:</b> BBM naik → ongkos angkut naik → harga sayur naik. Domino pertama jatuh, domino terakhir pasti ikut jatuh.<br><br><b>Pakai simbol:</b> p = BBM naik, q = ongkos naik, r = sayur naik.<br>Premis 1: p → q. Premis 2: q → r. Q ada di ujung premis 1 dan di awal premis 2, jadi q menjadi penghubung lalu dicoret.<br>Kesimpulan: <b>p → r</b> = \"Jika harga BBM naik, harga sayur naik\" (C).<br><br><b>Kenapa opsi lain salah:</b><br>A (sayur naik → BBM naik) membalik arah panah. Sayur bisa naik karena gagal panen walaupun BBM tidak naik.<br>B (BBM tidak naik → sayur tidak naik) hanya menambahkan \"tidak\". Sayur tetap bisa naik karena gagal panen.<br>D (sayur selalu naik) tidak pasti. Premis hanya bilang \"jika\" BBM naik.<br>E (ongkos tidak naik → BBM naik) keliru. Yang benar justru: jika ongkos tidak naik, BBM <b>tidak</b> naik.<br><br><b>Rumus kunci dari p → q:</b><table class=\"tbl\" style=\"margin:8px 0\"><tr><th>Bentuk</th><th>Rumus</th><th>Setara dengan p → q?</th></tr><tr><td>Konvers</td><td>q → p</td><td class=\"bad-t\">Tidak</td></tr><tr><td>Invers</td><td>~p → ~q</td><td class=\"bad-t\">Tidak</td></tr><tr><td>Kontraposisi</td><td>~q → ~p</td><td class=\"ok-t\">Ya</td></tr></table>Jadi kesimpulan yang juga benar (kontraposisi dari C): \"Jika harga sayur tidak naik, harga BBM tidak naik\". Bentuk ini sering muncul sebagai jawaban di soal SKD.",
+      "cari": "silogisme kontraposisi konvers invers TIU"
+    },
+    {
+      "id": "ana-1",
+      "topik": "analitis",
+      "level": "mudah",
+      "judul": "Urutan tinggi badan",
+      "teks": "Dina lebih tinggi dari Eko. Fani lebih pendek dari Eko. Gita lebih tinggi dari Dina.<br>Siapa yang paling pendek?",
+      "opsi": [
+        "Dina",
+        "Eko",
+        "Fani",
+        "Gita",
+        "Tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Susun: <b>Gita &gt; Dina &gt; Eko &gt; Fani</b>. Paling pendek: Fani.",
+      "konsep": "Urutan: tulis semua hubungan dengan tanda \"&gt;\" ke arah yang sama, lalu sambungkan.",
+      "langkah": [
+        "Dina &gt; Eko. Fani &lt; Eko → Eko &gt; Fani. Gita &gt; Dina.",
+        "Sambungkan: Gita &gt; Dina &gt; Eko &gt; Fani.",
+        "Paling pendek: <b>Fani</b>."
+      ]
+    },
+    {
+      "id": "ana-2",
+      "topik": "analitis",
+      "level": "sedang",
+      "judul": "Duduk berjajar",
+      "teks": "Lima orang A, B, C, D, dan E duduk berjajar dari kiri ke kanan. A duduk paling kiri. C duduk tepat di tengah. B duduk tepat di sebelah kanan C. E tidak duduk di sebelah A.<br>Siapa yang duduk paling kanan?",
+      "opsi": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "jawab": 4,
+      "ringkasan": "Kursi 1–5: A = 1, C = 3, B = 4. Sisa D dan E di kursi 2 dan 5. E tidak di sebelah A, jadi E bukan di kursi 2. Maka <b>E = 5</b> (paling kanan), D = 2.",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan.",
+      "langkah": [
+        "Buat 5 kotak: 1 2 3 4 5.",
+        "Pasti: A = 1, C = 3 (tengah), B = 4 (tepat kanan C).",
+        "Sisa kotak 2 dan 5 untuk D dan E.",
+        "E tidak boleh di kotak 2 (sebelah A) → E = 5, D = 2.",
+        "Urutan: A D C B E. Paling kanan: <b>E</b>."
+      ]
+    },
+    {
+      "id": "ana-3",
+      "topik": "analitis",
+      "level": "sulit",
+      "judul": "Jadwal rapat",
+      "teks": "Empat divisi (Keuangan, SDM, IT, Umum) rapat Senin–Kamis, satu divisi per hari. Umum rapat hari Kamis. IT tidak rapat hari Senin maupun Selasa. SDM rapat tepat sehari setelah Keuangan.<br>SDM rapat pada hari ...",
+      "opsi": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Umum = Kamis. IT bukan Senin/Selasa dan Kamis sudah terisi, jadi IT = Rabu. Sisa Senin dan Selasa untuk Keuangan lalu SDM: <b>Keuangan Senin, SDM Selasa</b>.",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan.",
+      "langkah": [
+        "Tabel: Senin | Selasa | Rabu | Kamis.",
+        "Pasti: Umum = Kamis.",
+        "IT bukan Senin/Selasa dan Kamis sudah terisi → IT = Rabu.",
+        "Sisa Senin dan Selasa untuk Keuangan dan SDM, dengan SDM tepat sehari setelah Keuangan → Keuangan Senin, <b>SDM Selasa</b>."
+      ]
+    },
+    {
+      "id": "be-1",
+      "topik": "berhitung",
+      "level": "mudah",
+      "judul": "Persen cepat",
+      "teks": "12,5% × 480 = ...",
+      "opsi": [
+        "48",
+        "60",
+        "64",
+        "72",
+        "96"
+      ],
+      "jawab": 1,
+      "ringkasan": "12,5% = <b>1/8</b>. 480 : 8 = 60. Hafalkan pecahan istimewa: 1/8 = 12,5%, 1/4 = 25%, 3/8 = 37,5%.",
+      "konsep": "Persen \"istimewa\" lebih cepat dihitung sebagai pecahan.",
+      "langkah": [
+        "12,5% = 12,5/100 = <b>1/8</b>.",
+        "480 × 1/8 = 480 : 8 = <b>60</b>."
+      ],
+      "jebakan": "48 adalah 10% dari 480, bukan 12,5%.",
+      "tips": "Cara lain: 10% = 48, 2,5% = 12, jumlahnya 60 ✓. Hafalkan: 12,5% = 1/8 · 25% = 1/4 · 37,5% = 3/8 · 62,5% = 5/8 · 75% = 3/4 · 87,5% = 7/8 · 20% = 1/5 · 33⅓% = 1/3."
+    },
+    {
+      "id": "be-2",
+      "topik": "berhitung",
+      "level": "mudah",
+      "judul": "Sifat pangkat",
+      "teks": "(2⁵ × 2³) : 2⁶ = ...",
+      "opsi": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "jawab": 1,
+      "ringkasan": "Kali → pangkat dijumlah, bagi → pangkat dikurang: 2^(5+3−6) = <b>2² = 4</b>.",
+      "konsep": "Sifat pangkat dengan bilangan pokok sama: a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup> dan a<sup>m</sup> : a<sup>n</sup> = a<sup>m−n</sup>.",
+      "langkah": [
+        "2⁵ × 2³ = 2<sup>5+3</sup> = 2⁸.",
+        "2⁸ : 2⁶ = 2<sup>8−6</sup> = 2².",
+        "2² = <b>4</b>."
+      ],
+      "jebakan": "Jangan mengalikan pangkatnya (5 × 3). Pangkat dikalikan hanya pada bentuk (a<sup>m</sup>)<sup>n</sup>.",
+      "tips": "Cek manual: 32 × 8 = 256, lalu 256 : 64 = 4 ✓."
+    },
+    {
+      "id": "be-3",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Akar dan kuadrat",
+      "teks": "√1.225 + 3² = ...",
+      "opsi": [
+        "41",
+        "43",
+        "44",
+        "46",
+        "48"
+      ],
+      "jawab": 2,
+      "ringkasan": "<b>Langkah 1: √1.225</b><br>Trik untuk angka berakhiran <b>25</b>: buang 25, sisa <b>12</b>. Cari dua bilangan berurutan yang hasil kalinya 12: <b>3 × 4</b>. Ambil yang kecil (3), lalu tempel 5 di belakangnya → <b>35</b>.<br>Cek: 35 × 35 = 1.225 ✓<br><br><b>Langkah 2: 3²</b><br>3² = 3 × 3 = <b>9</b> (bukan 3 × 2 = 6).<br><br><b>Langkah 3: jumlahkan</b><br>35 + 9 = <b>44</b>.<br><br><b>Jebakan di opsi:</b> 41 = 35 + 6 (salah membaca 3² sebagai 3 × 2). 43 = 34 + 9 (salah menebak akar menjadi 34).<br><br><b>Cara umum untuk akar 4 digit</b>, contoh √2.304:<table class=\"tbl\" style=\"margin:8px 0\"><tr><th>Angka satuan kuadrat</th><th>Angka satuan akarnya</th></tr><tr><td>0</td><td>0</td></tr><tr><td>1</td><td>1 atau 9</td></tr><tr><td>4</td><td>2 atau 8</td></tr><tr><td>5</td><td>5</td></tr><tr><td>6</td><td>4 atau 6</td></tr><tr><td>9</td><td>3 atau 7</td></tr></table>1) Satuannya 4 → akar berakhiran 2 atau 8.<br>2) Dua digit depan: 23. Karena 4² = 16 ≤ 23 &lt; 25 = 5², puluhan akarnya <b>4</b>.<br>3) Pilih 42 atau 48: hitung 4 × 5 = 20. Karena 23 &gt; 20, ambil yang besar → <b>48</b>. Cek: 48² = 2.304 ✓",
+      "cari": "trik akar kuadrat angka berakhiran 25"
+    },
+    {
+      "id": "be-4",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Pecahan campur desimal",
+      "teks": "0,25 + 3/8 − 0,125 = ...",
+      "opsi": [
+        "1/4",
+        "3/8",
+        "1/2",
+        "5/8",
+        "3/4"
+      ],
+      "jawab": 2,
+      "ringkasan": "Ubah semua ke perdelapan: 2/8 + 3/8 − 1/8 = <b>4/8 = 1/2</b>.",
+      "konsep": "Desimal dan pecahan tidak bisa langsung dijumlahkan. <b>Samakan bentuknya dulu</b>: ubah semua ke pecahan dengan penyebut yang sama (di sini perdelapan, karena ada 3/8).",
+      "langkah": [
+        "Ubah 0,25 ke pecahan: 0,25 = 25/100 = 1/4. Supaya penyebutnya 8, kalikan atas-bawah dengan 2: <b>1/4 = 2/8</b>.",
+        "3/8 sudah perdelapan, jadi <b>tetap 3/8</b>.",
+        "Ubah 0,125 ke pecahan: 0,125 = 125/1000 = <b>1/8</b> (125 × 8 = 1000).",
+        "Hitung pembilangnya saja, penyebut tetap 8: 2/8 + 3/8 − 1/8 = (2 + 3 − 1)/8 = <b>4/8</b>.",
+        "Sederhanakan: 4/8 = <b>1/2</b> (pembilang dan penyebut dibagi 4). Jawaban C."
+      ],
+      "jebakan": "D (5/8) muncul kalau lupa mengurangi 1/8 (2/8 + 3/8 saja). E (3/4 = 6/8) muncul kalau tanda minus dibaca plus (2 + 3 + 1). B (3/8) muncul kalau 0,25 terlewat.",
+      "tips": "Cara desimal: 3/8 = 0,375, jadi 0,25 + 0,375 − 0,125 = 0,5 = 1/2 ✓. Hafalkan: 1/8 = 0,125 · 3/8 = 0,375 · 5/8 = 0,625 · 7/8 = 0,875."
+    },
+    {
+      "id": "be-5",
+      "topik": "berhitung",
+      "level": "sulit",
+      "judul": "Trik mendekati seribu",
+      "teks": "999 × 25 = ...",
+      "opsi": [
+        "24.925",
+        "24.975",
+        "24.995",
+        "25.025",
+        "24.750"
+      ],
+      "jawab": 1,
+      "ringkasan": "999 × 25 = (1.000 − 1) × 25 = 25.000 − 25 = <b>24.975</b>.",
+      "konsep": "Angka yang dekat bilangan bulat (999, 98, 1.001) dipecah jadi \"bulat ± sedikit\" agar mudah dikali.",
+      "langkah": [
+        "999 = 1.000 − 1.",
+        "(1.000 − 1) × 25 = 1.000 × 25 − 1 × 25.",
+        "= 25.000 − 25 = <b>24.975</b>."
+      ],
+      "jebakan": "24.925 muncul kalau mengurangi 75, dan 25.025 kalau menambah 25 (999 dianggap 1.001).",
+      "tips": "Contoh lain: 98 × 15 = (100 − 2) × 15 = 1.500 − 30 = 1.470.",
+      "cari": "trik perkalian angka mendekati 1000"
+    },
+    {
+      "id": "de-1",
+      "topik": "deret",
+      "level": "mudah",
+      "judul": "Aritmatika",
+      "teks": "3, 7, 11, 15, ...",
+      "opsi": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "jawab": 2,
+      "ringkasan": "Selisih tetap <b>+4</b>. 15 + 4 = 19.",
+      "konsep": "Langkah pertama untuk deret apa pun: <b>hitung selisih antar suku</b>.",
+      "langkah": [
+        "7 − 3 = 4, 11 − 7 = 4, 15 − 11 = 4.",
+        "Selisih tetap +4 (deret aritmatika).",
+        "15 + 4 = <b>19</b>."
+      ]
+    },
+    {
+      "id": "de-2",
+      "topik": "deret",
+      "level": "mudah",
+      "judul": "Bilangan kuadrat",
+      "teks": "1, 4, 9, 16, 25, ...",
+      "opsi": [
+        "30",
+        "34",
+        "36",
+        "42",
+        "49"
+      ],
+      "jawab": 2,
+      "ringkasan": "Kuadrat berurutan: 1², 2², ..., 5², maka berikutnya <b>6² = 36</b>.",
+      "konsep": "Kenali bilangan kuadrat (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...).",
+      "langkah": [
+        "1 = 1², 4 = 2², 9 = 3², 16 = 4², 25 = 5².",
+        "Berikutnya 6² = <b>36</b>."
+      ],
+      "tips": "Cara lain: selisihnya 3, 5, 7, 9 (ganjil naik), berikutnya +11 → 25 + 11 = 36 ✓."
+    },
+    {
+      "id": "de-3",
+      "topik": "deret",
+      "level": "mudah",
+      "judul": "Fibonacci",
+      "teks": "1, 1, 2, 3, 5, 8, 13, ...",
+      "opsi": [
+        "18",
+        "20",
+        "21",
+        "26",
+        "34"
+      ],
+      "jawab": 2,
+      "ringkasan": "Setiap suku = jumlah dua suku sebelumnya: <b>8 + 13 = 21</b>.",
+      "konsep": "Deret Fibonacci: setiap suku = jumlah dua suku sebelumnya.",
+      "langkah": [
+        "1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13.",
+        "Berikutnya 8 + 13 = <b>21</b>."
+      ],
+      "tips": "Tanda Fibonacci: angka naik perlahan lalu makin cepat, dan selisihnya adalah deret itu sendiri."
+    },
+    {
+      "id": "de-4",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Kali dua tambah satu",
+      "teks": "2, 5, 11, 23, 47, ...",
+      "opsi": [
+        "95",
+        "94",
+        "96",
+        "93",
+        "98"
+      ],
+      "jawab": 0,
+      "ringkasan": "Selisihnya 3, 6, 12, 24 (dobel), atau polanya <b>×2 + 1</b>. 47 × 2 + 1 = 95.",
+      "konsep": "Jika selisihnya ikut berlipat, coba pola \"kali lalu tambah\".",
+      "langkah": [
+        "Selisih: 3, 6, 12, 24, yang selalu ×2. Selisih berikutnya 48.",
+        "47 + 48 = <b>95</b>."
+      ],
+      "tips": "Pola setara: ×2 + 1 → 2 × 2 + 1 = 5, 5 × 2 + 1 = 11, ..., 47 × 2 + 1 = 95 ✓."
+    },
+    {
+      "id": "de-5",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Deret bertingkat",
+      "teks": "4, 5, 8, 13, 20, ...",
+      "opsi": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "jawab": 2,
+      "ringkasan": "Selisih: 1, 3, 5, 7 (bilangan ganjil). Berikutnya +9: <b>20 + 9 = 29</b>.",
+      "konsep": "Deret bertingkat: selisihnya sendiri membentuk pola.",
+      "langkah": [
+        "Selisih: 5 − 4 = 1, 8 − 5 = 3, 13 − 8 = 5, 20 − 13 = 7.",
+        "Selisihnya ganjil naik (+2), berikutnya <b>9</b>.",
+        "20 + 9 = <b>29</b>."
+      ]
+    },
+    {
+      "id": "de-6",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Deret lompat",
+      "teks": "2, 10, 4, 20, 8, 40, ...",
+      "opsi": [
+        "16",
+        "80",
+        "12",
+        "48",
+        "60"
+      ],
+      "jawab": 0,
+      "ringkasan": "Pisahkan suku ganjil dan genap. Ganjil: 2, 4, 8 (×2). Genap: 10, 20, 40 (×2). Suku ke-7 adalah suku ganjil: <b>8 × 2 = 16</b>.",
+      "konsep": "Deret lompat (selang-seling): angkanya naik-turun tidak teratur. Pisahkan suku posisi ganjil dan genap.",
+      "langkah": [
+        "Posisi ganjil (1, 3, 5): 2, 4, 8 → ×2.",
+        "Posisi genap (2, 4, 6): 10, 20, 40 → ×2.",
+        "Suku yang ditanya adalah suku ke-7 (ganjil): 8 × 2 = <b>16</b>."
+      ],
+      "jebakan": "80 adalah lanjutan deret genap, padahal yang ditanya suku ganjil. Hitung dulu posisi suku yang ditanya.",
+      "cari": "deret lompat TIU CPNS"
+    },
+    {
+      "id": "de-7",
+      "topik": "deret",
+      "level": "sulit",
+      "judul": "Deret huruf",
+      "teks": "A, C, F, J, O, ...",
+      "opsi": [
+        "S",
+        "T",
+        "U",
+        "V",
+        "W"
+      ],
+      "jawab": 2,
+      "ringkasan": "Ubah ke angka: 1, 3, 6, 10, 15. Selisih +2, +3, +4, +5, berikutnya +6 → 21 = <b>U</b>.",
+      "konsep": "Deret huruf: ubah huruf ke nomor urutnya di alfabet, lalu cari pola angkanya.",
+      "langkah": [
+        "A = 1, C = 3, F = 6, J = 10, O = 15.",
+        "Selisih: +2, +3, +4, +5 → berikutnya <b>+6</b>.",
+        "15 + 6 = 21 → huruf ke-21 = <b>U</b>."
+      ],
+      "tips": "Hafalkan patokan <b>E J O T Y</b> = 5, 10, 15, 20, 25. Huruf ke-21 = satu setelah T = U.",
+      "cari": "trik deret huruf TIU CPNS"
+    },
+    {
+      "id": "pk-1",
+      "topik": "kuantitatif",
+      "level": "mudah",
+      "judul": "Persen dua bilangan",
+      "teks": "X = 25% dari 160<br>Y = 40% dari 100",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "ringkasan": "X = 160 : 4 = 40. Y = 40. Jadi <b>X = Y</b>.",
+      "konsep": "Hitung X dan Y masing-masing, lalu bandingkan. Pilih \"tidak dapat ditentukan\" hanya jika hasilnya bisa berubah tergantung nilai variabel.",
+      "langkah": [
+        "X = 25% × 160 = 160 : 4 = 40.",
+        "Y = 40% × 100 = 40.",
+        "40 = 40 → <b>X = Y</b>."
+      ]
+    },
+    {
+      "id": "pk-2",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Membandingkan pecahan",
+      "teks": "X = 3/7<br>Y = 4/9",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Kali silang: 3 × 9 = 27 dan 4 × 7 = 28. Karena 27 &lt; 28, <b>X &lt; Y</b>.",
+      "konsep": "Membandingkan dua pecahan: <b>kali silang</b>. Untuk a/b dan c/d, bandingkan a × d (milik pecahan kiri) dengan c × b (milik pecahan kanan).",
+      "langkah": [
+        "3 × 9 = 27 → milik X.",
+        "4 × 7 = 28 → milik Y.",
+        "27 &lt; 28 → <b>X &lt; Y</b>."
+      ],
+      "tips": "Cek desimal: 3/7 ≈ 0,429 dan 4/9 ≈ 0,444 ✓."
+    },
+    {
+      "id": "pk-3",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Akar dua kemungkinan",
+      "teks": "x² = 16<br>X = x<br>Y = 4",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 3,
+      "ringkasan": "x bisa <b>4 atau −4</b>. Jika 4 maka X = Y, jika −4 maka X &lt; Y. Karena hasilnya bisa berbeda, hubungan tidak dapat ditentukan.",
+      "konsep": "Persamaan kuadrat bisa punya dua jawaban: positif dan negatif.",
+      "langkah": [
+        "x² = 16 → x = 4 atau x = −4, karena (−4)² juga 16.",
+        "Jika x = 4: X = Y.",
+        "Jika x = −4: X &lt; Y.",
+        "Dua kemungkinan berbeda → <b>tidak dapat ditentukan</b>."
+      ],
+      "jebakan": "Banyak orang lupa akar negatif lalu memilih X = Y.",
+      "cari": "perbandingan kuantitatif tidak dapat ditentukan TIU"
+    },
+    {
+      "id": "pk-4",
+      "topik": "kuantitatif",
+      "level": "sulit",
+      "judul": "Naik lalu turun",
+      "teks": "Harga sebuah barang naik 20%, lalu turun 20% dari harga barunya.<br>X = harga akhir<br>Y = harga awal",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Misal harga awal 100. Naik 20% → 120. Turun 20% dari 120 → 96. Jadi <b>X &lt; Y</b>. Kenaikan dan penurunan dengan persen sama tidak saling menghapus.",
+      "konsep": "Untuk soal persen naik-turun, misalkan nilai awal 100.",
+      "langkah": [
+        "Harga awal Y = 100.",
+        "Naik 20% → 120.",
+        "Turun 20% <b>dari 120</b> → 120 − 24 = 96.",
+        "X = 96 &lt; 100 → <b>X &lt; Y</b>."
+      ],
+      "jebakan": "Naik 20% lalu turun 20% <b>tidak</b> kembali ke harga awal, karena 20% kedua dihitung dari angka yang lebih besar.",
+      "tips": "Rumus cepat: 1,2 × 0,8 = 0,96."
+    },
+    {
+      "id": "ce-1",
+      "topik": "cerita",
+      "level": "mudah",
+      "judul": "Jarak tempuh",
+      "teks": "Sebuah mobil melaju dengan kecepatan 60 km/jam selama 2,5 jam. Jarak yang ditempuh adalah ... km.",
+      "opsi": [
+        "120",
+        "125",
+        "140",
+        "150",
+        "160"
+      ],
+      "jawab": 3,
+      "ringkasan": "Jarak = kecepatan × waktu = 60 × 2,5 = <b>150 km</b>.",
+      "konsep": "Rumus gerak: Jarak = kecepatan × waktu (J = v × t).",
+      "langkah": [
+        "v = 60 km/jam, t = 2,5 jam.",
+        "60 × 2 = 120 dan 60 × 0,5 = 30.",
+        "120 + 30 = <b>150 km</b>."
+      ],
+      "tips": "Segitiga rumus: J di atas, v dan t di bawah. v = J/t, t = J/v."
+    },
+    {
+      "id": "ce-2",
+      "topik": "cerita",
+      "level": "mudah",
+      "judul": "Persentase untung",
+      "teks": "Barang dibeli seharga Rp80.000 dan dijual Rp100.000. Persentase keuntungannya adalah ...",
+      "opsi": [
+        "20%",
+        "25%",
+        "30%",
+        "15%",
+        "80%"
+      ],
+      "jawab": 1,
+      "ringkasan": "Untung = 20.000. Persentase dihitung dari <b>harga beli</b>: 20.000 / 80.000 = 25%.",
+      "konsep": "Persentase untung atau rugi <b>selalu dibagi harga beli</b> (modal).",
+      "langkah": [
+        "Untung = 100.000 − 80.000 = 20.000.",
+        "% untung = 20.000 / 80.000 × 100%.",
+        "= 1/4 × 100% = <b>25%</b>."
+      ],
+      "jebakan": "20% muncul kalau membagi dengan harga jual (20.000/100.000)."
+    },
+    {
+      "id": "ce-3",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Kerja bersama",
+      "teks": "Andi menyelesaikan sebuah pekerjaan dalam 6 jam, Budi dalam 12 jam. Jika bekerja bersama, pekerjaan selesai dalam ... jam.",
+      "opsi": [
+        "3",
+        "6",
+        "9",
+        "5",
+        "4"
+      ],
+      "jawab": 4,
+      "ringkasan": "Per jam: 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 pekerjaan. Jadi selesai dalam <b>4 jam</b>.",
+      "konsep": "Kerja bersama: jumlahkan kecepatan kerja per jam, yaitu 1/waktu.",
+      "langkah": [
+        "Andi per jam: 1/6 pekerjaan. Budi per jam: 1/12 pekerjaan.",
+        "Bersama per jam: 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4.",
+        "Satu pekerjaan penuh: 1 : 1/4 = <b>4 jam</b>."
+      ],
+      "jebakan": "9 jam adalah rata-rata (6 + 12)/2. Bekerja bersama pasti <b>lebih cepat</b> dari orang tercepat (6 jam).",
+      "tips": "Rumus cepat dua orang: (a × b)/(a + b) = 72/18 = 4 ✓.",
+      "cari": "trik soal kerja bersama TIU"
+    },
+    {
+      "id": "ce-4",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Berpapasan",
+      "teks": "Kota A dan B berjarak 210 km. Pukul 07.00 mobil berangkat dari A ke B dengan kecepatan 40 km/jam, dan motor berangkat dari B ke A dengan kecepatan 30 km/jam. Mereka berpapasan pukul ...",
+      "opsi": [
+        "09.00",
+        "09.30",
+        "10.00",
+        "10.30",
+        "11.00"
+      ],
+      "jawab": 2,
+      "ringkasan": "Saling mendekat → kecepatan dijumlah: 70 km/jam. Waktu = 210 / 70 = 3 jam. 07.00 + 3 jam = <b>10.00</b>.",
+      "konsep": "Berpapasan (arah berlawanan): kecepatan <b>dijumlahkan</b>.",
+      "langkah": [
+        "Kecepatan mendekat = 40 + 30 = 70 km/jam.",
+        "Waktu = jarak : kecepatan = 210 : 70 = 3 jam.",
+        "07.00 + 3 jam = <b>10.00</b>."
+      ],
+      "tips": "Cek: dalam 3 jam mobil menempuh 120 km dan motor 90 km. 120 + 90 = 210 ✓.",
+      "cari": "trik soal berpapasan kecepatan TIU"
+    },
+    {
+      "id": "ce-5",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Diskon bertingkat",
+      "teks": "Harga sepatu Rp200.000 mendapat diskon 20% + 10%. Harga yang harus dibayar adalah ...",
+      "opsi": [
+        "Rp140.000",
+        "Rp144.000",
+        "Rp150.000",
+        "Rp156.000",
+        "Rp160.000"
+      ],
+      "jawab": 1,
+      "ringkasan": "Diskon bertingkat <b>bukan 30%</b>. 200.000 × 0,8 = 160.000, lalu × 0,9 = 144.000.",
+      "konsep": "Diskon bertingkat dihitung berurutan, diskon kedua dari harga setelah diskon pertama.",
+      "langkah": [
+        "Setelah diskon 20%: 200.000 × 0,8 = 160.000.",
+        "Setelah diskon 10%: 160.000 × 0,9 = <b>144.000</b>."
+      ],
+      "jebakan": "Rp140.000 muncul kalau diskon dijumlahkan menjadi 30%.",
+      "tips": "Rumus cepat: 200.000 × 0,8 × 0,9 = 200.000 × 0,72 = 144.000.",
+      "cari": "trik diskon bertingkat TIU"
+    },
+    {
+      "id": "ce-6",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Rata-rata siswa baru",
+      "teks": "Rata-rata nilai 5 siswa adalah 70. Setelah satu siswa baru bergabung, rata-ratanya menjadi 72. Nilai siswa baru adalah ...",
+      "opsi": [
+        "72",
+        "78",
+        "80",
+        "82",
+        "84"
+      ],
+      "jawab": 3,
+      "ringkasan": "Total awal 5 × 70 = 350. Total baru 6 × 72 = 432. Nilai siswa baru = 432 − 350 = <b>82</b>.",
+      "konsep": "Rata-rata → ubah ke total: total = rata-rata × banyak data.",
+      "langkah": [
+        "Total 5 siswa: 5 × 70 = 350.",
+        "Total 6 siswa: 6 × 72 = 432.",
+        "Nilai siswa baru = 432 − 350 = <b>82</b>."
+      ],
+      "tips": "Cara cepat: rata-rata 6 orang naik 2, jadi siswa baru harus 6 × 2 = 12 di atas rata-rata lama: 70 + 12 = 82 ✓."
+    },
+    {
+      "id": "ce-7",
+      "topik": "cerita",
+      "level": "sulit",
+      "judul": "Umur ayah dan anak",
+      "teks": "Umur ayah sekarang 3 kali umur anaknya. 10 tahun lagi, umur ayah menjadi 2 kali umur anaknya. Umur anak sekarang adalah ... tahun.",
+      "opsi": [
+        "8",
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "jawab": 1,
+      "ringkasan": "Misal anak = a, ayah = 3a. 3a + 10 = 2(a + 10) → 3a + 10 = 2a + 20 → <b>a = 10</b>. Cek: ayah 30, 10 tahun lagi 40 dan 20 ✓.",
+      "konsep": "Soal umur: buat persamaan, atau uji opsi satu per satu.",
+      "langkah": [
+        "Misal umur anak = a, ayah = 3a.",
+        "10 tahun lagi: 3a + 10 = 2 × (a + 10).",
+        "3a + 10 = 2a + 20 → a = <b>10</b>."
+      ],
+      "tips": "Uji opsi: anak 10 → ayah 30. 10 tahun lagi 20 dan 40, dan 40 = 2 × 20 ✓."
+    },
+    {
+      "id": "fs-1",
+      "topik": "fig-serial",
+      "level": "mudah",
+      "judul": "Panah berputar",
+      "teks": "Gambar berikutnya adalah ...[[seq arrow 0|arrow 45|arrow 90|arrow 135]]",
+      "opsi": [
+        "[[arrow 225]]",
+        "[[arrow 180]]",
+        "[[arrow 90]]",
+        "[[arrow 0]]",
+        "[[arrow 270]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Panah berputar <b>45° searah jarum jam</b> setiap langkah: 0°, 45°, 90°, 135°, maka berikutnya 180° (menunjuk ke bawah).",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Arah panah: atas (0°) → kanan-atas (45°) → kanan (90°) → kanan-bawah (135°).",
+        "Setiap langkah berputar <b>+45° searah jarum jam</b>.",
+        "Berikutnya 180° → panah <b>menunjuk ke bawah</b>."
+      ],
+      "tips": "Bayangkan jarum jam yang maju satu setengah jam setiap langkah."
+    },
+    {
+      "id": "fs-2",
+      "topik": "fig-serial",
+      "level": "mudah",
+      "judul": "Jumlah sisi",
+      "teks": "Gambar berikutnya adalah ...[[seq poly 3|poly 4|poly 5|poly 6]]",
+      "opsi": [
+        "[[poly 5]]",
+        "[[poly 8]]",
+        "[[poly 7]]",
+        "[[poly 6 penuh]]",
+        "[[poly 4]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Jumlah sisi bertambah satu: 3, 4, 5, 6, maka berikutnya <b>7 sisi</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Hitung sisi: 3, 4, 5, 6.",
+        "Pola +1 → berikutnya <b>7 sisi</b>.",
+        "Isian semuanya garis → pilih segi tujuh garis."
+      ],
+      "jebakan": "Segi enam penuh hanya mengubah isian, dan jumlah sisinya tidak bertambah."
+    },
+    {
+      "id": "fs-3",
+      "topik": "fig-serial",
+      "level": "sedang",
+      "judul": "Putaran berselang",
+      "teks": "Gambar berikutnya adalah ...[[seq arrow 0|arrow 45|arrow 135|arrow 180|arrow 270]]",
+      "opsi": [
+        "[[arrow 315]]",
+        "[[arrow 225]]",
+        "[[arrow 0]]",
+        "[[arrow 90]]",
+        "[[arrow 270]]"
+      ],
+      "jawab": 0,
+      "ringkasan": "Putarannya berselang <b>+45°, +90°, +45°, +90°</b>. Setelah 270° giliran +45° → 315° (menunjuk kiri atas).",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Arah: 0°, 45°, 135°, 180°, 270°.",
+        "Selisih putaran: +45, +90, +45, +90.",
+        "Berikutnya <b>+45°</b>: 270° + 45° = 315° → panah menunjuk <b>kiri-atas</b>."
+      ]
+    },
+    {
+      "id": "fa-1",
+      "topik": "fig-analogi",
+      "level": "mudah",
+      "judul": "Garis jadi penuh",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair poly 3|poly 3 penuh|poly 4]]",
+      "opsi": [
+        "[[poly 4]]",
+        "[[poly 3 penuh]]",
+        "[[poly 4 penuh]]",
+        "[[poly 5 penuh]]",
+        "[[poly 6]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Hubungannya: bentuk yang sama berubah dari <b>garis tepi menjadi terisi penuh</b>. Segi empat garis → segi empat terisi.",
+      "konsep": "Analogi gambar: cari perubahan dari gambar 1 ke gambar 2, lalu terapkan perubahan yang <b>sama persis</b> ke gambar 3.",
+      "langkah": [
+        "Gambar 1 → 2: bentuk tetap (segitiga), hanya isian berubah dari garis menjadi <b>penuh</b>.",
+        "Terapkan ke segi empat garis → <b>segi empat penuh</b>."
+      ],
+      "jebakan": "Segitiga penuh mengambil bentuk gambar kedua, bukan menerapkan perubahannya."
+    },
+    {
+      "id": "fa-2",
+      "topik": "fig-analogi",
+      "level": "mudah",
+      "judul": "Yang berbeda sendiri",
+      "teks": "Gambar mana yang <b>berbeda</b> dari yang lain?",
+      "opsi": [
+        "[[poly 3 penuh]]",
+        "[[poly 4 penuh]]",
+        "[[poly 5 penuh]]",
+        "[[poly 6]]",
+        "[[poly 8 penuh]]"
+      ],
+      "jawab": 3,
+      "ringkasan": "Empat gambar terisi penuh, hanya <b>segi enam</b> yang berupa garis tepi.",
+      "konsep": "Ketidaksamaan: cari satu ciri yang dimiliki empat gambar tetapi tidak dimiliki satu gambar.",
+      "langkah": [
+        "Ciri jumlah sisi: semuanya berbeda, jadi bukan ini kuncinya.",
+        "Ciri isian: empat penuh, satu garis.",
+        "Yang berbeda: <b>segi enam garis</b>."
+      ]
+    },
+    {
+      "id": "fa-3",
+      "topik": "fig-analogi",
+      "level": "sedang",
+      "judul": "Ganjil di antara genap",
+      "teks": "Gambar mana yang <b>berbeda</b> dari yang lain?",
+      "opsi": [
+        "[[dots 2]]",
+        "[[dots 4]]",
+        "[[dots 7]]",
+        "[[dots 6]]",
+        "[[dots 8]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Hitung titiknya: 2, 4, 7, 6, 8. Semua genap kecuali <b>7</b>. Di soal figural, coba hitung jumlah elemen bila bentuknya terlihat mirip.",
+      "konsep": "Ketidaksamaan: jika bentuknya sama, coba hitung jumlah elemen.",
+      "langkah": [
+        "Jumlah titik: 2, 4, 7, 6, 8.",
+        "Semua genap kecuali 7.",
+        "Yang berbeda: <b>7 titik</b>."
+      ]
+    },
+    {
+      "id": "an-5",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Tempat buatan",
+      "teks": "IKAN : AKUARIUM = BURUNG : ...",
+      "opsi": [
+        "Sarang",
+        "Sangkar",
+        "Pohon",
+        "Udara",
+        "Sayap"
+      ],
+      "jawab": 1,
+      "ringkasan": "Akuarium adalah <b>tempat buatan manusia</b> untuk memelihara ikan. Padanannya untuk burung adalah <b>sangkar</b>. Sarang dibuat sendiri oleh burung, jadi hubungannya berbeda.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Ikan dipelihara manusia di akuarium\" (tempat buatan).",
+        "\"Burung dipelihara manusia di ...\" → <b>sangkar</b>.",
+        "Sarang dibuat burung sendiri (alami). Pohon dan udara = habitat alami. Sayap = bagian tubuh."
+      ],
+      "jebakan": "Sarang memang \"rumah burung\", tetapi akuarium bukan rumah alami ikan."
+    },
+    {
+      "id": "an-6",
+      "topik": "analogi",
+      "level": "mudah",
+      "judul": "Lawan kata",
+      "teks": "GELAP : TERANG = ... : ...",
+      "opsi": [
+        "Tinggi : Jangkung",
+        "Panas : Dingin",
+        "Besar : Raksasa",
+        "Cepat : Kilat",
+        "Hujan : Basah"
+      ],
+      "jawab": 1,
+      "ringkasan": "Gelap dan terang adalah <b>lawan kata</b>. Yang juga berlawanan: panas dan dingin. Opsi lain berupa persamaan kata, tingkatan, atau sebab-akibat.",
+      "konsep": "Analogi lawan kata (antonim): cari pasangan yang juga berlawanan.",
+      "langkah": [
+        "Gelap ↔ terang adalah lawan kata.",
+        "Tinggi : Jangkung = persamaan kata ✗ · Besar : Raksasa = tingkatan ✗ · Cepat : Kilat = perumpamaan ✗ · Hujan : Basah = sebab-akibat ✗.",
+        "Panas ↔ dingin = lawan kata ✓."
+      ]
+    },
+    {
+      "id": "an-7",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Bahan dan hasil olahan",
+      "teks": "PADI : BERAS = ... : ...",
+      "opsi": [
+        "Kayu : Hutan",
+        "Susu : Sapi",
+        "Kedelai : Tempe",
+        "Nasi : Beras",
+        "Gula : Manis"
+      ],
+      "jawab": 2,
+      "ringkasan": "Padi <b>diolah menjadi</b> beras. Kedelai diolah menjadi tempe. \"Nasi : Beras\" urutannya terbalik (beras yang diolah menjadi nasi).",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Padi <b>diolah menjadi</b> beras.\"",
+        "Kedelai diolah menjadi tempe ✓.",
+        "Kayu : Hutan = benda : asalnya ✗ · Susu : Sapi = hasil : penghasil ✗ · Gula : Manis = sifat ✗.",
+        "Nasi : Beras → yang benar \"beras diolah menjadi nasi\", jadi urutannya terbalik ✗."
+      ]
+    },
+    {
+      "id": "an-8",
+      "topik": "analogi",
+      "level": "mudah",
+      "judul": "Pengemudi dan kendaraan",
+      "teks": "SOPIR : MOBIL = NAHKODA : ...",
+      "opsi": [
+        "Laut",
+        "Pelabuhan",
+        "Kapal",
+        "Jangkar",
+        "Pelaut"
+      ],
+      "jawab": 2,
+      "ringkasan": "Sopir <b>mengemudikan</b> mobil, nahkoda mengemudikan <b>kapal</b>. Laut dan pelabuhan adalah tempat, bukan kendaraan.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Sopir <b>mengemudikan</b> mobil.\"",
+        "\"Nahkoda mengemudikan ...\" → <b>kapal</b>.",
+        "Laut dan pelabuhan = tempat, jangkar = peralatan kapal, pelaut = awak kapal."
+      ]
+    },
+    {
+      "id": "an-9",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Kumpulan isi",
+      "teks": "KAMUS : KATA = ATLAS : ...",
+      "opsi": [
+        "Buku",
+        "Peta",
+        "Dunia",
+        "Negara",
+        "Bumi"
+      ],
+      "jawab": 1,
+      "ringkasan": "Kamus adalah <b>kumpulan</b> kata, atlas adalah kumpulan <b>peta</b>.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Kamus adalah <b>kumpulan</b> kata.\"",
+        "\"Atlas adalah kumpulan ...\" → <b>peta</b>.",
+        "Buku = bentuk fisiknya. Dunia, negara, bumi = yang digambarkan oleh peta, bukan isi atlas langsung."
+      ],
+      "jebakan": "\"Dunia\" terasa cocok karena atlas sering berisi peta dunia, tetapi kata pasangannya harus setara dengan \"kata\" (satuan isi)."
+    },
+    {
+      "id": "an-10",
+      "topik": "analogi",
+      "level": "sulit",
+      "judul": "Keputusan profesi",
+      "teks": "HAKIM : VONIS = DOKTER : ...",
+      "opsi": [
+        "Pasien",
+        "Obat",
+        "Diagnosis",
+        "Rumah sakit",
+        "Stetoskop"
+      ],
+      "jawab": 2,
+      "ringkasan": "Vonis adalah <b>keputusan yang ditetapkan</b> hakim setelah memeriksa perkara. Padanannya bagi dokter adalah <b>diagnosis</b>, yaitu penetapan penyakit setelah memeriksa pasien. Pasien adalah orang yang dilayani, obat dan stetoskop adalah alat atau sarana.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Hakim <b>menetapkan</b> vonis setelah memeriksa perkara.\"",
+        "\"Dokter menetapkan ... setelah memeriksa pasien\" → <b>diagnosis</b>.",
+        "Obat adalah tindakan sesudah diagnosis. Pasien = orang yang diperiksa. Rumah sakit = tempat. Stetoskop = alat."
+      ],
+      "jebakan": "\"Obat\" menggoda karena dokter memberikannya, tetapi padanan vonis adalah keputusan hasil pemeriksaan."
+    },
+    {
+      "id": "an-11",
+      "topik": "analogi",
+      "level": "sedang",
+      "judul": "Alat ukur",
+      "teks": "JAM : WAKTU = ... : ...",
+      "opsi": [
+        "Penggaris : Garis",
+        "Timbangan : Pasar",
+        "Kompas : Utara",
+        "Termometer : Suhu",
+        "Meteran : Kain"
+      ],
+      "jawab": 3,
+      "ringkasan": "Jam adalah <b>alat untuk mengukur</b> waktu. Termometer mengukur suhu. Penggaris memang alat ukur, tetapi yang diukur adalah panjang, bukan garis. Kompas menunjukkan arah, dan \"utara\" hanya salah satu nilainya.",
+      "konsep": "Analogi: ubah pasangan pertama menjadi <b>kalimat penghubung</b>, lalu uji kalimat yang sama persis ke setiap opsi. Yang cocok hanya satu.",
+      "langkah": [
+        "Kalimat: \"Jam adalah alat untuk <b>mengukur</b> waktu.\"",
+        "Termometer adalah alat untuk mengukur suhu ✓.",
+        "Penggaris mengukur panjang, bukan garis ✗ · Timbangan : Pasar = alat : tempat ✗ · Kompas menunjukkan arah, dan utara hanya salah satu nilainya ✗ · Meteran : Kain = alat : benda yang diukur ✗."
+      ],
+      "jebakan": "\"Penggaris : Garis\" menjebak karena penggaris dipakai menggambar garis."
+    },
+    {
+      "id": "an-12",
+      "topik": "analogi",
+      "level": "sulit",
+      "judul": "Perajin dan bahannya",
+      "teks": "... : BATU = PANDAI BESI : ...",
+      "opsi": [
+        "Pemahat : Besi",
+        "Tukang : Logam",
+        "Pemahat : Palu",
+        "Kuli : Baja",
+        "Arsitek : Bangunan"
+      ],
+      "jawab": 0,
+      "ringkasan": "Isi pasangan menyilang: pemahat <b>mengolah</b> batu, dan pandai besi mengolah besi. Jadi kotak kosong pertama \"Pemahat\" dan kedua \"Besi\". Cara cepat: uji tiap opsi dengan kalimat \"X mengolah batu\" dan \"pandai besi mengolah Y\".",
+      "konsep": "Analogi dengan dua kotak kosong: A : BATU = PANDAI BESI : B. A setara dengan PANDAI BESI (perajin), dan B setara dengan BATU (bahan).",
+      "langkah": [
+        "Uji tiap opsi dengan dua kalimat: \"A mengolah batu\" dan \"pandai besi mengolah B\".",
+        "Pemahat mengolah batu ✓ dan pandai besi mengolah besi ✓ → <b>Pemahat : Besi</b>.",
+        "Pemahat : Palu → palu adalah alat, bukan bahan ✗ · Kuli tidak mengolah batu ✗ · Arsitek merancang, bukan mengolah ✗."
+      ]
+    },
+    {
+      "id": "si-6",
+      "topik": "silogisme",
+      "level": "mudah",
+      "judul": "Anggota himpunan",
+      "teks": "Semua pegawai wajib mengikuti apel pagi.<br>Doni adalah pegawai.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Doni tidak wajib mengikuti apel pagi",
+        "Doni wajib mengikuti apel pagi",
+        "Sebagian pegawai wajib mengikuti apel pagi",
+        "Doni bukan pegawai",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Doni termasuk himpunan \"pegawai\", dan <b>semua</b> pegawai wajib apel. Jadi Doni wajib apel pagi.",
+      "konsep": "Silogisme: gambar setiap pernyataan sebagai lingkaran (diagram Venn). Kesimpulan harus <b>pasti benar</b> di semua gambar yang mungkin, dan tidak boleh memakai informasi dari luar premis.",
+      "langkah": [
+        "Lingkaran \"pegawai\" berada di dalam lingkaran \"wajib apel\".",
+        "Doni adalah titik di dalam lingkaran pegawai.",
+        "Maka Doni juga berada di dalam \"wajib apel\" → <b>Doni wajib apel pagi</b>."
+      ],
+      "jebakan": "Opsi \"sebagian pegawai wajib apel\" tidak memakai premis kedua (tentang Doni) dan lebih lemah dari premis \"semua\"."
+    },
+    {
+      "id": "si-7",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Tidak ada",
+      "teks": "Tidak ada kucing yang bisa terbang.<br>Semua anggora adalah kucing.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Sebagian anggora bisa terbang",
+        "Semua yang tidak bisa terbang adalah anggora",
+        "Tidak ada anggora yang bisa terbang",
+        "Semua kucing adalah anggora",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Anggora berada di dalam himpunan kucing, dan himpunan kucing sama sekali tidak beririsan dengan \"bisa terbang\". Maka <b>tidak ada anggora yang bisa terbang</b>. Opsi B dan D membalik arah hubungan.",
+      "konsep": "Silogisme: gambar setiap pernyataan sebagai lingkaran (diagram Venn). Kesimpulan harus <b>pasti benar</b> di semua gambar yang mungkin, dan tidak boleh memakai informasi dari luar premis.",
+      "langkah": [
+        "Lingkaran \"kucing\" dan \"bisa terbang\" terpisah total (tidak ada irisan).",
+        "Lingkaran \"anggora\" berada di dalam lingkaran \"kucing\".",
+        "Karena anggora di dalam kucing, anggora juga terpisah dari \"bisa terbang\" → <b>tidak ada anggora yang bisa terbang</b>."
+      ],
+      "jebakan": "\"Semua yang tidak bisa terbang adalah anggora\" membalik arah. Anjing juga tidak bisa terbang. \"Semua kucing adalah anggora\" juga membalik premis 2."
+    },
+    {
+      "id": "si-8",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Ingkaran \"jika–maka\"",
+      "teks": "Ingkaran dari \"Jika hari libur, maka kantor tutup\" adalah ...",
+      "opsi": [
+        "Jika bukan hari libur, maka kantor buka",
+        "Hari libur dan kantor tidak tutup",
+        "Jika kantor tutup, maka hari libur",
+        "Bukan hari libur dan kantor tutup",
+        "Hari libur atau kantor tutup"
+      ],
+      "jawab": 1,
+      "ringkasan": "Ingkaran <b>p → q</b> adalah <b>p ∧ ~q</b> (p <b>dan</b> tidak q). Logikanya: janji \"jika libur maka tutup\" hanya dilanggar kalau <b>hari libur tetapi kantor tidak tutup</b>. Ingkaran \"jika–maka\" tidak pernah berbentuk \"jika–maka\" lagi.",
+      "konsep": "Ingkaran <b>p → q</b> adalah <b>p dan ~q</b>. Ingkaran \"jika–maka\" selalu memakai kata \"dan\".",
+      "langkah": [
+        "Tanyakan: kapan janji \"jika libur maka tutup\" dilanggar?",
+        "Hanya jika hari libur <b>tetapi</b> kantor tidak tutup.",
+        "Itulah ingkarannya: <b>hari libur dan kantor tidak tutup</b>.",
+        "A = invers, C = konvers. D dan E tidak melanggar janji."
+      ],
+      "jebakan": "Ingkaran \"jika–maka\" tidak pernah berbentuk \"jika–maka\" lagi. Coret semua opsi yang diawali \"jika\".",
+      "tips": "Tabel: p → q setara dengan ~q → ~p dan ~p ∨ q. Ingkarannya: p ∧ ~q.",
+      "cari": "ingkaran implikasi jika maka TIU"
+    },
+    {
+      "id": "si-9",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Ingkaran \"ada\"",
+      "teks": "Ingkaran dari \"Ada siswa yang terlambat\" adalah ...",
+      "opsi": [
+        "Ada siswa yang tidak terlambat",
+        "Semua siswa terlambat",
+        "Semua siswa tidak terlambat",
+        "Sebagian siswa tidak terlambat",
+        "Tidak semua siswa terlambat"
+      ],
+      "jawab": 2,
+      "ringkasan": "Ingkaran <b>\"ada p\"</b> adalah <b>\"semua tidak p\"</b>. \"Ada siswa terlambat\" salah hanya jika <b>tidak satu pun</b> terlambat, yaitu semua siswa tidak terlambat. Opsi A dan D bisa benar bersamaan dengan pernyataan awal, jadi bukan ingkaran.",
+      "konsep": "Ingkaran \"ada p\" adalah \"semua tidak p\" (= tidak ada yang p).",
+      "langkah": [
+        "\"Ada siswa terlambat\" benar jika minimal satu siswa terlambat.",
+        "Pernyataan itu salah hanya jika <b>nol</b> siswa terlambat.",
+        "Nol yang terlambat = <b>semua siswa tidak terlambat</b>."
+      ],
+      "jebakan": "A, D, dan E bisa benar bersamaan dengan pernyataan awal (misal 3 terlambat dan 7 tidak), jadi bukan ingkaran.",
+      "cari": "ingkaran kalimat berkuantor ada TIU"
+    },
+    {
+      "id": "si-10",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Pernyataan setara",
+      "teks": "Pernyataan yang setara dengan \"Jika lulus SKD, maka ikut SKB\" adalah ...",
+      "opsi": [
+        "Jika ikut SKB, maka lulus SKD",
+        "Jika tidak lulus SKD, maka tidak ikut SKB",
+        "Lulus SKD dan tidak ikut SKB",
+        "Tidak lulus SKD atau tidak ikut SKB",
+        "Jika tidak ikut SKB, maka tidak lulus SKD"
+      ],
+      "jawab": 4,
+      "ringkasan": "Yang setara dengan p → q adalah <b>kontraposisi ~q → ~p</b>: tukar posisi, lalu beri \"tidak\" pada keduanya. A adalah konvers, B adalah invers (keduanya tidak setara), C adalah ingkaran. Bentuk setara lain yang juga benar: \"Tidak lulus SKD <b>atau ikut</b> SKB\" (~p ∨ q), tetapi D salah karena memakai \"tidak ikut\".",
+      "konsep": "Pernyataan yang setara dengan p → q adalah kontraposisinya: <b>~q → ~p</b> (tukar posisi, lalu ingkarkan keduanya).",
+      "langkah": [
+        "p = lulus SKD, q = ikut SKB.",
+        "Tukar: q → p. Ingkarkan keduanya: ~q → ~p.",
+        "\"Jika tidak ikut SKB, maka tidak lulus SKD\" ✓.",
+        "Logikanya: orang yang lulus pasti ikut SKB, jadi orang yang tidak ikut SKB pasti tidak lulus."
+      ],
+      "jebakan": "A = konvers, B = invers (keduanya tidak setara). C = ingkaran. D bukan bentuk setara karena memakai \"tidak ikut\".",
+      "cari": "kontraposisi implikasi TIU CPNS"
+    },
+    {
+      "id": "si-11",
+      "topik": "silogisme",
+      "level": "sulit",
+      "judul": "Rantai dan tollens",
+      "teks": "Jika Sari belajar, ia paham materi.<br>Jika Sari paham materi, ia lulus.<br>Sari tidak lulus.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Sari belajar",
+        "Sari paham materi",
+        "Sari lulus",
+        "Sari tidak belajar",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 3,
+      "ringkasan": "Gabungkan dulu: belajar → paham → lulus, jadi <b>belajar → lulus</b>. Lalu pakai modus tollens: tidak lulus, maka <b>tidak belajar</b>. Dari rantai yang sama juga bisa disimpulkan Sari tidak paham materi.",
+      "konsep": "Gabungkan dulu rantainya, lalu pakai modus tollens.",
+      "langkah": [
+        "Rantai: belajar → paham → lulus, jadi <b>belajar → lulus</b>.",
+        "Fakta: Sari tidak lulus.",
+        "Modus tollens: tidak lulus → <b>tidak belajar</b>."
+      ],
+      "tips": "Dari rantai yang sama, Sari juga pasti tidak paham materi."
+    },
+    {
+      "id": "si-12",
+      "topik": "silogisme",
+      "level": "sulit",
+      "judul": "Sebagian di tengah",
+      "teks": "Semua dokter adalah lulusan universitas.<br>Sebagian lulusan universitas adalah pengusaha.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Sebagian dokter adalah pengusaha",
+        "Semua pengusaha adalah dokter",
+        "Tidak ada dokter yang pengusaha",
+        "Semua lulusan universitas adalah dokter",
+        "Tidak dapat ditarik kesimpulan yang pasti"
+      ],
+      "jawab": 4,
+      "ringkasan": "Gambar diagram Venn: lingkaran dokter ada di dalam lingkaran lulusan universitas. Pengusaha hanya beririsan dengan <b>sebagian</b> lulusan universitas, dan irisan itu <b>bisa</b> mengenai dokter atau <b>bisa juga tidak</b>. Karena dua kemungkinan sama-sama mungkin, tidak ada kesimpulan pasti. Jebakan: \"sebagian\" di premis kedua tidak bisa diteruskan.",
+      "konsep": "Silogisme: gambar setiap pernyataan sebagai lingkaran (diagram Venn). Kesimpulan harus <b>pasti benar</b> di semua gambar yang mungkin, dan tidak boleh memakai informasi dari luar premis.",
+      "langkah": [
+        "Gambar 1: lingkaran \"pengusaha\" hanya mengenai bagian lulusan universitas di luar dokter → tidak ada dokter yang pengusaha.",
+        "Gambar 2: lingkaran \"pengusaha\" juga mengenai lingkaran dokter → ada dokter yang pengusaha.",
+        "Dua gambar sama-sama sah tetapi hasilnya bertentangan → <b>tidak ada kesimpulan pasti</b>."
+      ],
+      "jebakan": "\"Sebagian dokter adalah pengusaha\" terasa logis, tetapi hanya mungkin, bukan pasti.",
+      "tips": "Rumus: dari \"semua A adalah B\" dan \"sebagian B adalah C\", hubungan A dan C tidak dapat disimpulkan.",
+      "cari": "silogisme diagram venn TIU CPNS"
+    },
+    {
+      "id": "si-13",
+      "topik": "silogisme",
+      "level": "sedang",
+      "judul": "Pilihan \"atau\"",
+      "teks": "Andi pergi ke kantor naik bus atau kereta.<br>Hari ini Andi tidak naik bus.<br>Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "Andi naik bus",
+        "Andi tidak ke kantor",
+        "Andi naik kereta",
+        "Andi naik bus dan kereta",
+        "Tidak dapat ditarik kesimpulan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Pola <b>p ∨ q, ~p, maka q</b> (silogisme disjungtif). Dari dua pilihan, satu dicoret, jadi yang tersisa pasti benar: Andi naik kereta.",
+      "konsep": "Silogisme disjungtif: <b>p atau q</b>, <b>bukan p</b>, maka <b>q</b>.",
+      "langkah": [
+        "Pilihan: bus atau kereta.",
+        "Bus dicoret (tidak naik bus).",
+        "Yang tersisa: <b>naik kereta</b>."
+      ],
+      "jebakan": "Sebaliknya tidak berlaku: jika diketahui Andi naik bus, kita tidak bisa menyimpulkan ia tidak naik kereta."
+    },
+    {
+      "id": "ana-4",
+      "topik": "analitis",
+      "level": "mudah",
+      "judul": "Urutan umur",
+      "teks": "Rudi lebih tua dari Sinta. Sinta lebih tua dari Tono. Umi lebih muda dari Tono.<br>Siapa yang paling tua?",
+      "opsi": [
+        "Sinta",
+        "Tono",
+        "Umi",
+        "Rudi",
+        "Tidak dapat ditentukan"
+      ],
+      "jawab": 3,
+      "ringkasan": "Susun dari tua ke muda: <b>Rudi &gt; Sinta &gt; Tono &gt; Umi</b>. Paling tua: Rudi.",
+      "konsep": "Urutan: samakan arah tanda, lalu sambungkan.",
+      "langkah": [
+        "Rudi &gt; Sinta, Sinta &gt; Tono, Umi &lt; Tono → Tono &gt; Umi.",
+        "Sambungkan: Rudi &gt; Sinta &gt; Tono &gt; Umi.",
+        "Paling tua: <b>Rudi</b>."
+      ]
+    },
+    {
+      "id": "ana-5",
+      "topik": "analitis",
+      "level": "sedang",
+      "judul": "Peringkat nilai",
+      "teks": "Nilai P lebih tinggi dari Q. Nilai R lebih rendah dari Q tetapi lebih tinggi dari S. Nilai T lebih tinggi dari P.<br>Siapa yang nilainya tertinggi ketiga?",
+      "opsi": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T"
+      ],
+      "jawab": 1,
+      "ringkasan": "Susun dari tinggi ke rendah: <b>T &gt; P &gt; Q &gt; R &gt; S</b>. Urutan ketiga adalah Q.",
+      "konsep": "Urutan: samakan arah tanda, lalu sambungkan.",
+      "langkah": [
+        "P &gt; Q. Q &gt; R &gt; S. T &gt; P.",
+        "Sambungkan: T &gt; P &gt; Q &gt; R &gt; S.",
+        "Urutan ketiga: <b>Q</b>."
+      ],
+      "jebakan": "Hati-hati dengan kata \"lebih rendah dari Q tetapi lebih tinggi dari S\": R berada di antara Q dan S."
+    },
+    {
+      "id": "ana-6",
+      "topik": "analitis",
+      "level": "sedang",
+      "judul": "Tumpukan buku",
+      "teks": "Lima buku A, B, C, D, dan E ditumpuk. C paling bawah. A tepat di atas C. E paling atas. D tidak tepat di bawah E.<br>Buku pada posisi ke-4 dari bawah adalah ...",
+      "opsi": [
+        "D",
+        "E",
+        "B",
+        "A",
+        "C"
+      ],
+      "jawab": 2,
+      "ringkasan": "Posisi 1–5 dari bawah: C = 1, A = 2, E = 5. Sisa B dan D di posisi 3 dan 4. Posisi 4 tepat di bawah E, dan D tidak boleh di sana, jadi D = 3 dan <b>B = 4</b>.",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan.",
+      "langkah": [
+        "Kotak 1–5 dari bawah ke atas.",
+        "Pasti: C = 1, A = 2, E = 5.",
+        "Sisa kotak 3 dan 4 untuk B dan D.",
+        "Kotak 4 tepat di bawah E, dan D dilarang di sana → D = 3, <b>B = 4</b>."
+      ]
+    },
+    {
+      "id": "ana-7",
+      "topik": "analitis",
+      "level": "sulit",
+      "judul": "Meja bundar",
+      "teks": "Enam orang A, B, C, D, E, dan F duduk mengelilingi meja bundar dengan jarak sama. A berhadapan dengan D. B duduk tepat di antara A dan C. E tidak bersebelahan dengan A.<br>Siapa yang berhadapan dengan B?",
+      "opsi": [
+        "F",
+        "C",
+        "D",
+        "E",
+        "A"
+      ],
+      "jawab": 3,
+      "ringkasan": "Beri nomor kursi 1–6 melingkar. A = 1, D = 4 (berhadapan). B di sebelah A, misalnya B = 2, maka C = 3. Sisa kursi 5 dan 6 untuk E dan F. Kursi 6 bersebelahan dengan A, jadi E = 5, F = 6. Kursi di hadapan B (2) adalah 5, yaitu <b>E</b>. Jika B ditaruh di sisi lain A (kursi 6), hasilnya tetap E karena susunannya hanya dicerminkan.",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan. Untuk meja bundar, beri nomor kursi melingkar dan kunci satu orang di kursi 1.",
+      "langkah": [
+        "A = kursi 1. Berhadapan dengan A adalah kursi 4 → D = 4.",
+        "B tepat di antara A dan C: ambil B = 2, C = 3.",
+        "Sisa kursi 5 dan 6 untuk E dan F. Kursi 6 bersebelahan dengan A → E = 5, F = 6.",
+        "Berhadapan dengan B (kursi 2) adalah kursi 5 → <b>E</b>."
+      ],
+      "tips": "Jika B diletakkan di kursi 6 (sisi lain A), susunannya hanya dicerminkan dan jawabannya tetap E.",
+      "cari": "trik duduk melingkar TIU CPNS"
+    },
+    {
+      "id": "ana-8",
+      "topik": "analitis",
+      "level": "sulit",
+      "judul": "Jadwal piket",
+      "teks": "Ani, Budi, Cici, Dedi, dan Eka piket Senin–Jumat, masing-masing satu hari. Budi piket hari Rabu. Ani piket tepat sehari sebelum Budi. Cici tidak piket hari Senin. Eka piket lebih awal dari Dedi. Dedi tidak piket hari Jumat.<br>Siapa yang piket hari Kamis?",
+      "opsi": [
+        "Ani",
+        "Cici",
+        "Dedi",
+        "Eka",
+        "Budi"
+      ],
+      "jawab": 2,
+      "ringkasan": "Budi = Rabu, Ani = Selasa. Sisa Senin, Kamis, Jumat untuk Cici, Dedi, Eka. Dedi bukan Jumat. Jika Dedi Senin, Eka tidak bisa lebih awal, jadi <b>Dedi = Kamis</b>. Eka harus lebih awal dari Kamis, jadi Eka = Senin, dan Cici = Jumat (sesuai syarat bukan Senin).",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan.",
+      "langkah": [
+        "Tabel Senin–Jumat. Pasti: Budi = Rabu, Ani = Selasa.",
+        "Sisa Senin, Kamis, Jumat untuk Cici, Dedi, Eka.",
+        "Dedi bukan Jumat. Jika Dedi Senin, Eka tidak bisa lebih awal → <b>Dedi = Kamis</b>.",
+        "Eka lebih awal dari Dedi → Eka = Senin. Cici = Jumat (memenuhi syarat bukan Senin)."
+      ]
+    },
+    {
+      "id": "ana-9",
+      "topik": "analitis",
+      "level": "mudah",
+      "judul": "Arah rumah",
+      "teks": "Rumah P berada di sebelah timur rumah Q. Rumah R berada di sebelah barat rumah Q. Rumah S berada di sebelah timur rumah P.<br>Rumah yang paling barat adalah ...",
+      "opsi": [
+        "S",
+        "R",
+        "Q",
+        "P",
+        "Tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "Susun dari barat ke timur: <b>R – Q – P – S</b>. Paling barat: R.",
+      "konsep": "Arah: gambar garis barat ←→ timur, letakkan satu rumah sebagai patokan.",
+      "langkah": [
+        "Patokan Q.",
+        "P di timur Q: Q – P. R di barat Q: R – Q – P.",
+        "S di timur P: R – Q – P – S.",
+        "Paling barat: <b>R</b>."
+      ]
+    },
+    {
+      "id": "ana-10",
+      "topik": "analitis",
+      "level": "sedang",
+      "judul": "Urutan finis",
+      "teks": "Lima pelari finis berurutan. Kiki finis sebelum Lala tetapi setelah Mira. Nina finis terakhir. Oki finis tepat setelah Lala.<br>Siapa yang finis di urutan ketiga?",
+      "opsi": [
+        "Kiki",
+        "Mira",
+        "Oki",
+        "Lala",
+        "Nina"
+      ],
+      "jawab": 3,
+      "ringkasan": "Mira → Kiki → Lala, dan Oki tepat setelah Lala: Mira, Kiki, Lala, Oki. Nina terakhir. Urutan lengkap: Mira, Kiki, <b>Lala</b>, Oki, Nina.",
+      "konsep": "Penalaran analitis: buat kotak atau tabel posisi, isi dulu syarat yang <b>pasti</b>, baru syarat larangan.",
+      "langkah": [
+        "Rantai: Mira → Kiki → Lala.",
+        "Oki tepat setelah Lala: Mira → Kiki → Lala → Oki.",
+        "Nina terakhir: Mira, Kiki, Lala, Oki, Nina.",
+        "Urutan ketiga: <b>Lala</b>."
+      ]
+    },
+    {
+      "id": "ana-11",
+      "topik": "analitis",
+      "level": "sulit",
+      "judul": "Pemilihan bersyarat",
+      "teks": "Dari X, Y, Z, dan W dipilih tepat dua orang. Jika X dipilih, Y juga dipilih. Z tidak boleh dipilih bersama Y.<br>Jika Z dipilih, siapa orang lain yang dipilih?",
+      "opsi": [
+        "X",
+        "Y",
+        "W",
+        "X atau W",
+        "Tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Z dipilih → Y tidak boleh dipilih. Kontraposisi \"jika X maka Y\": Y tidak dipilih → <b>X tidak dipilih</b>. Tinggal W.",
+      "konsep": "Soal syarat \"jika–maka\": pakai kontraposisi untuk mencoret pilihan.",
+      "langkah": [
+        "Z dipilih → Y tidak boleh dipilih.",
+        "Syarat \"jika X maka Y\" berkontraposisi \"jika Y tidak, maka X tidak\" → X tidak dipilih.",
+        "Harus tepat dua orang: Z dan <b>W</b>."
+      ]
+    },
+    {
+      "id": "be-6",
+      "topik": "berhitung",
+      "level": "mudah",
+      "judul": "Persen istimewa",
+      "teks": "37,5% × 64 = ...",
+      "opsi": [
+        "20",
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "jawab": 2,
+      "ringkasan": "37,5% = <b>3/8</b>. 64 : 8 = 8, lalu 8 × 3 = 24.",
+      "konsep": "37,5% adalah persen istimewa = 3/8.",
+      "langkah": [
+        "37,5% = <b>3/8</b>.",
+        "64 : 8 = 8.",
+        "8 × 3 = <b>24</b>."
+      ],
+      "tips": "Cek: 10% = 6,4 → 30% = 19,2; 7,5% = 4,8; total 24 ✓."
+    },
+    {
+      "id": "be-7",
+      "topik": "berhitung",
+      "level": "mudah",
+      "judul": "Trik 125",
+      "teks": "125 × 48 = ...",
+      "opsi": [
+        "5.800",
+        "6.000",
+        "6.250",
+        "5.600",
+        "6.400"
+      ],
+      "jawab": 1,
+      "ringkasan": "125 × 8 = 1.000. Pecah 48 = 8 × 6, jadi 125 × 48 = 1.000 × 6 = <b>6.000</b>.",
+      "konsep": "Perkalian dengan 5, 25, dan 125 lebih mudah lewat pembagian: ×5 = ×10 : 2 · ×25 = ×100 : 4 · ×125 = ×1000 : 8.",
+      "langkah": [
+        "125 × 48 = 48 × 1.000 : 8.",
+        "48 : 8 = 6.",
+        "6 × 1.000 = <b>6.000</b>."
+      ],
+      "tips": "Cek: 125 × 8 = 1.000, dan 48 = 8 × 6, jadi 1.000 × 6 ✓."
+    },
+    {
+      "id": "be-8",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Penjumlahan pecahan",
+      "teks": "2/3 + 3/4 − 5/6 = ...",
+      "opsi": [
+        "5/12",
+        "1/2",
+        "2/3",
+        "7/12",
+        "3/4"
+      ],
+      "jawab": 3,
+      "ringkasan": "Samakan penyebut menjadi 12: 8/12 + 9/12 − 10/12 = <b>7/12</b>.",
+      "konsep": "Menjumlah atau mengurang pecahan harus menyamakan penyebut dengan KPK.",
+      "langkah": [
+        "KPK dari 3, 4, dan 6 adalah <b>12</b>.",
+        "2/3 = 8/12 · 3/4 = 9/12 · 5/6 = 10/12.",
+        "8 + 9 − 10 = 7 → <b>7/12</b>."
+      ],
+      "jebakan": "Jangan menjumlah pembilang dan penyebut langsung (2 + 3 − 5)/(3 + 4 − 6). Itu salah konsep.",
+      "tips": "Cek desimal: 0,667 + 0,75 − 0,833 ≈ 0,583 = 7/12 ✓."
+    },
+    {
+      "id": "be-9",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Akar pangkat tiga",
+      "teks": "∛3.375 = ...",
+      "opsi": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "jawab": 2,
+      "ringkasan": "Satuan 5 → akar pangkat tiganya berakhiran 5. Angka depan 3 (dari 3.375) ada di antara 1³ = 1 dan 2³ = 8, jadi puluhannya 1. Hasilnya <b>15</b>. Cek: 15³ = 3.375 ✓",
+      "konsep": "Akar pangkat tiga: angka satuan hasil pangkat tiga menentukan satuan akarnya (0↔0, 1↔1, 2↔8, 3↔7, 4↔4, 5↔5, 6↔6, 7↔3, 8↔2, 9↔9).",
+      "langkah": [
+        "Abaikan tiga digit terakhir (375). Satuannya 5 → akar berakhiran <b>5</b>.",
+        "Sisa digit depan: <b>3</b>. Cari pangkat tiga terbesar yang ≤ 3: 1³ = 1 (2³ = 8 terlalu besar) → puluhan <b>1</b>.",
+        "Gabungkan: <b>15</b>."
+      ],
+      "tips": "15³ = 15 × 15 × 15 = 225 × 15 = 3.375 ✓. Hafalkan 1³ sampai 10³: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1.000.",
+      "cari": "trik akar pangkat tiga cepat"
+    },
+    {
+      "id": "be-10",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Desimal",
+      "teks": "0,15 × 0,4 : 0,02 = ...",
+      "opsi": [
+        "0,3",
+        "3",
+        "30",
+        "0,03",
+        "1,2"
+      ],
+      "jawab": 1,
+      "ringkasan": "0,15 × 0,4 = 0,06. Lalu 0,06 : 0,02 = <b>3</b>. Trik: kalikan pembilang dan penyebut dengan 100 → 6 : 2 = 3.",
+      "konsep": "Perkalian desimal: kalikan seperti bilangan bulat, lalu jumlah angka di belakang koma = jumlah digit desimal kedua bilangan. Pembagian desimal: geser koma keduanya sama banyak.",
+      "langkah": [
+        "0,15 × 0,4: 15 × 4 = 60. Ada 2 + 1 = 3 digit desimal → <b>0,060 = 0,06</b>.",
+        "0,06 : 0,02: geser koma 2 langkah pada keduanya → 6 : 2.",
+        "6 : 2 = <b>3</b>."
+      ],
+      "jebakan": "0,3 dan 30 muncul kalau pergeseran komanya salah satu langkah."
+    },
+    {
+      "id": "be-11",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Selisih kuadrat",
+      "teks": "48² − 52² = ...",
+      "opsi": [
+        "−400",
+        "400",
+        "−200",
+        "−104",
+        "104"
+      ],
+      "jawab": 0,
+      "ringkasan": "Pakai a² − b² = (a − b)(a + b) = (48 − 52)(48 + 52) = −4 × 100 = <b>−400</b>. Tidak perlu menghitung kuadratnya satu per satu.",
+      "konsep": "Rumus selisih kuadrat: a² − b² = (a − b)(a + b).",
+      "langkah": [
+        "a = 48, b = 52.",
+        "(48 − 52) = −4 dan (48 + 52) = 100.",
+        "−4 × 100 = <b>−400</b>."
+      ],
+      "jebakan": "Hasilnya negatif karena bilangan yang dikurangi lebih besar. Opsi 400 lupa tanda minus.",
+      "tips": "Cek: 48² = 2.304, 52² = 2.704, selisihnya −400 ✓.",
+      "cari": "trik selisih kuadrat a²−b²"
+    },
+    {
+      "id": "be-12",
+      "topik": "berhitung",
+      "level": "sedang",
+      "judul": "Persen bertingkat",
+      "teks": "25% dari 40% dari 600 = ...",
+      "opsi": [
+        "40",
+        "50",
+        "60",
+        "80",
+        "100"
+      ],
+      "jawab": 2,
+      "ringkasan": "40% dari 600 = 240. Lalu 25% dari 240 = <b>60</b>. Atau langsung: 1/4 × 2/5 × 600 = 60.",
+      "konsep": "\"Persen dari persen\" berarti dikalikan berurutan, dan urutannya bebas.",
+      "langkah": [
+        "40% dari 600 = 0,4 × 600 = 240.",
+        "25% dari 240 = 240 : 4 = <b>60</b>."
+      ],
+      "jebakan": "Jangan menjumlah persennya (25% + 40% = 65%).",
+      "tips": "Cara pecahan: 1/4 × 2/5 × 600 = 600/10 = 60 ✓."
+    },
+    {
+      "id": "be-13",
+      "topik": "berhitung",
+      "level": "sulit",
+      "judul": "Faktorkan dulu",
+      "teks": "101 × 99 − 99² = ...",
+      "opsi": [
+        "99",
+        "198",
+        "200",
+        "202",
+        "1"
+      ],
+      "jawab": 1,
+      "ringkasan": "Keluarkan faktor 99: 99 × (101 − 99) = 99 × 2 = <b>198</b>.",
+      "konsep": "Cari faktor yang sama lalu keluarkan (faktorisasi): ab − ac = a(b − c).",
+      "langkah": [
+        "Tulis 99² sebagai 99 × 99.",
+        "101 × 99 − 99 × 99 = 99 × (101 − 99).",
+        "= 99 × 2 = <b>198</b>."
+      ],
+      "tips": "Cek: 101 × 99 = 9.999 dan 99² = 9.801. Selisihnya 198 ✓."
+    },
+    {
+      "id": "de-8",
+      "topik": "deret",
+      "level": "mudah",
+      "judul": "Dibagi tiga",
+      "teks": "81, 27, 9, 3, ...",
+      "opsi": [
+        "0",
+        "1",
+        "1/3",
+        "2",
+        "3/2"
+      ],
+      "jawab": 1,
+      "ringkasan": "Setiap suku <b>dibagi 3</b>. 3 : 3 = 1.",
+      "konsep": "Jika angka mengecil dengan cepat, coba pembagian.",
+      "langkah": [
+        "81 : 3 = 27, 27 : 3 = 9, 9 : 3 = 3.",
+        "3 : 3 = <b>1</b>."
+      ]
+    },
+    {
+      "id": "de-9",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Bilangan prima",
+      "teks": "2, 3, 5, 7, 11, 13, ...",
+      "opsi": [
+        "15",
+        "16",
+        "17",
+        "19",
+        "21"
+      ],
+      "jawab": 2,
+      "ringkasan": "Ini deret <b>bilangan prima</b>. Setelah 13: 14, 15, 16 bukan prima, maka berikutnya <b>17</b>.",
+      "konsep": "Bilangan prima hanya habis dibagi 1 dan dirinya sendiri.",
+      "langkah": [
+        "Deret ini adalah bilangan prima berurutan.",
+        "Setelah 13: 14 (2 × 7), 15 (3 × 5), 16 (2 × 8) bukan prima.",
+        "17 prima → <b>17</b>."
+      ],
+      "jebakan": "15 dan 21 ganjil tetapi bukan prima.",
+      "tips": "Hafalkan prima sampai 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47."
+    },
+    {
+      "id": "de-10",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Selisih bertambah",
+      "teks": "100, 95, 85, 70, 50, ...",
+      "opsi": [
+        "20",
+        "25",
+        "30",
+        "35",
+        "15"
+      ],
+      "jawab": 1,
+      "ringkasan": "Selisih: −5, −10, −15, −20. Berikutnya −25: 50 − 25 = <b>25</b>.",
+      "konsep": "Selisih yang bertambah teratur.",
+      "langkah": [
+        "Selisih: −5, −10, −15, −20 (kelipatan 5).",
+        "Berikutnya −25.",
+        "50 − 25 = <b>25</b>."
+      ]
+    },
+    {
+      "id": "de-11",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Pengali naik",
+      "teks": "1, 2, 6, 24, 120, ...",
+      "opsi": [
+        "240",
+        "360",
+        "600",
+        "720",
+        "840"
+      ],
+      "jawab": 3,
+      "ringkasan": "Pengalinya ×2, ×3, ×4, ×5. Berikutnya ×6: 120 × 6 = <b>720</b> (deret faktorial).",
+      "konsep": "Jika rasio (pengali) ikut naik, deretnya faktorial.",
+      "langkah": [
+        "2 : 1 = 2, 6 : 2 = 3, 24 : 6 = 4, 120 : 24 = 5.",
+        "Pengali berikutnya <b>6</b>.",
+        "120 × 6 = <b>720</b>."
+      ]
+    },
+    {
+      "id": "de-12",
+      "topik": "deret",
+      "level": "sulit",
+      "judul": "Selisih kuadrat",
+      "teks": "3, 4, 8, 17, 33, ...",
+      "opsi": [
+        "49",
+        "50",
+        "58",
+        "65",
+        "66"
+      ],
+      "jawab": 2,
+      "ringkasan": "Selisih: 1, 4, 9, 16, yaitu bilangan <b>kuadrat</b> 1², 2², 3², 4². Berikutnya 5² = 25: 33 + 25 = <b>58</b>.",
+      "konsep": "Selisih bisa berupa bilangan kuadrat.",
+      "langkah": [
+        "Selisih: 1, 4, 9, 16.",
+        "Itu 1², 2², 3², 4², jadi berikutnya 5² = 25.",
+        "33 + 25 = <b>58</b>."
+      ]
+    },
+    {
+      "id": "de-13",
+      "topik": "deret",
+      "level": "sulit",
+      "judul": "Dua deret tersembunyi",
+      "teks": "5, 7, 10, 14, 15, 21, 20, ...",
+      "opsi": [
+        "28",
+        "25",
+        "27",
+        "30",
+        "35"
+      ],
+      "jawab": 0,
+      "ringkasan": "Pisahkan posisi ganjil dan genap. Ganjil: 5, 10, 15, 20 (+5). Genap: 7, 14, 21 (+7). Suku ke-8 adalah posisi genap: 21 + 7 = <b>28</b>.",
+      "konsep": "Deret panjang yang naik-turun biasanya deret lompat.",
+      "langkah": [
+        "Posisi ganjil: 5, 10, 15, 20 → +5.",
+        "Posisi genap: 7, 14, 21 → +7.",
+        "Suku ke-8 adalah posisi genap: 21 + 7 = <b>28</b>."
+      ],
+      "jebakan": "25 adalah lanjutan deret ganjil."
+    },
+    {
+      "id": "de-14",
+      "topik": "deret",
+      "level": "sedang",
+      "judul": "Huruf loncat tiga",
+      "teks": "B, E, H, K, N, ...",
+      "opsi": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T"
+      ],
+      "jawab": 1,
+      "ringkasan": "Ubah ke angka: B = 2, E = 5, H = 8, K = 11, N = 14. Pola +3, maka 17 = <b>Q</b>. Hafalkan posisi huruf kunci: E = 5, J = 10, O = 15, T = 20, Y = 25.",
+      "konsep": "Deret huruf: ubah ke angka.",
+      "langkah": [
+        "B = 2, E = 5, H = 8, K = 11, N = 14.",
+        "Pola +3.",
+        "14 + 3 = 17 → <b>Q</b>."
+      ],
+      "tips": "Patokan: O = 15, jadi 17 = O + 2 = Q."
+    },
+    {
+      "id": "pk-5",
+      "topik": "kuantitatif",
+      "level": "mudah",
+      "judul": "Desimal dikuadratkan",
+      "teks": "X = 0,5 × 0,5<br>Y = 0,5",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "X = 0,25. Bilangan antara 0 dan 1 jika dikuadratkan menjadi <b>lebih kecil</b>. Jadi X &lt; Y.",
+      "konsep": "Bilangan antara 0 dan 1 makin kecil jika dikuadratkan.",
+      "langkah": [
+        "X = 0,5 × 0,5 = 0,25.",
+        "Y = 0,5.",
+        "0,25 &lt; 0,5 → <b>X &lt; Y</b>."
+      ]
+    },
+    {
+      "id": "pk-6",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Pangkat ditukar",
+      "teks": "X = 2⁵<br>Y = 5²",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 0,
+      "ringkasan": "X = 32, Y = 25. Jadi <b>X &gt; Y</b>.",
+      "konsep": "Hitung X dan Y masing-masing, lalu bandingkan. Pilih \"tidak dapat ditentukan\" hanya jika hasilnya bisa berubah tergantung nilai variabel.",
+      "langkah": [
+        "X = 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+        "Y = 5² = 25.",
+        "32 &gt; 25 → <b>X &gt; Y</b>."
+      ],
+      "jebakan": "Angkanya sama (2 dan 5), tetapi posisinya ditukar, jadi hasilnya berbeda."
+    },
+    {
+      "id": "pk-7",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Variabel positif",
+      "teks": "p &gt; 0<br>X = p<br>Y = p²",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 3,
+      "ringkasan": "Coba beberapa nilai: p = 1/2 → X = 0,5 &gt; Y = 0,25. p = 1 → X = Y. p = 2 → X = 2 &lt; Y = 4. Hasilnya berubah-ubah, jadi <b>tidak dapat ditentukan</b>. Selalu uji nilai pecahan, 1, dan bilangan besar.",
+      "konsep": "Jika ada variabel, uji beberapa nilai: pecahan (0 &lt; p &lt; 1), tepat 1, dan bilangan besar.",
+      "langkah": [
+        "p = ½: X = 0,5, Y = 0,25 → X &gt; Y.",
+        "p = 1: X = 1, Y = 1 → X = Y.",
+        "p = 2: X = 2, Y = 4 → X &lt; Y.",
+        "Hasil berubah-ubah → <b>tidak dapat ditentukan</b>."
+      ],
+      "jebakan": "Kalau hanya mencoba p = 2, Anda akan memilih X &lt; Y."
+    },
+    {
+      "id": "pk-8",
+      "topik": "kuantitatif",
+      "level": "sulit",
+      "judul": "Persegi vs lingkaran",
+      "teks": "X = keliling persegi dengan sisi 7 cm<br>Y = keliling lingkaran dengan diameter 9 cm",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "X = 4 × 7 = 28 cm. Y = π × d = 22/7 × 9 ≈ 28,3 cm. Jadi <b>X &lt; Y</b>. Hati-hati, selisihnya tipis.",
+      "konsep": "Keliling persegi = 4 × sisi. Keliling lingkaran = π × diameter.",
+      "langkah": [
+        "X = 4 × 7 = 28 cm.",
+        "Y = 22/7 × 9 = 198/7 ≈ 28,29 cm.",
+        "28 &lt; 28,29 → <b>X &lt; Y</b>."
+      ],
+      "jebakan": "Jangan membulatkan π menjadi 3, karena hasilnya 27 dan jawabannya terbalik."
+    },
+    {
+      "id": "pk-9",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Persamaan linear",
+      "teks": "3x + 5 = 20<br>X = x<br>Y = 5",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "ringkasan": "3x = 15, jadi x = 5. <b>X = Y</b>.",
+      "konsep": "Hitung X dan Y masing-masing, lalu bandingkan. Pilih \"tidak dapat ditentukan\" hanya jika hasilnya bisa berubah tergantung nilai variabel.",
+      "langkah": [
+        "3x + 5 = 20 → 3x = 15.",
+        "x = 15 : 3 = 5.",
+        "X = 5 = Y → <b>X = Y</b>."
+      ]
+    },
+    {
+      "id": "pk-10",
+      "topik": "kuantitatif",
+      "level": "sedang",
+      "judul": "Rata-rata",
+      "teks": "X = rata-rata dari 12, 15, 18<br>Y = rata-rata dari 10, 14, 24",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 1,
+      "ringkasan": "X = 45 / 3 = 15. Y = 48 / 3 = 16. Jadi <b>X &lt; Y</b>. Trik: cukup bandingkan jumlahnya (45 dan 48) karena banyak datanya sama.",
+      "konsep": "Rata-rata = jumlah data : banyak data. Jika banyak datanya sama, cukup bandingkan jumlahnya.",
+      "langkah": [
+        "Jumlah X: 12 + 15 + 18 = 45.",
+        "Jumlah Y: 10 + 14 + 24 = 48.",
+        "45 &lt; 48 → <b>X &lt; Y</b> (X = 15, Y = 16)."
+      ]
+    },
+    {
+      "id": "pk-11",
+      "topik": "kuantitatif",
+      "level": "sulit",
+      "judul": "Urutan persen",
+      "teks": "X = 20% dari 30% dari 500<br>Y = 30% dari 20% dari 500",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "ringkasan": "Perkalian bersifat <b>komutatif</b>: 0,2 × 0,3 × 500 = 0,3 × 0,2 × 500 = 30. Jadi X = Y tanpa perlu menghitung.",
+      "konsep": "Perkalian bersifat komutatif (urutan bebas).",
+      "langkah": [
+        "X = 0,2 × 0,3 × 500.",
+        "Y = 0,3 × 0,2 × 500.",
+        "Faktornya sama persis → <b>X = Y</b> (sama-sama 30)."
+      ]
+    },
+    {
+      "id": "pk-12",
+      "topik": "kuantitatif",
+      "level": "sulit",
+      "judul": "Hasil kali maksimum",
+      "teks": "a dan b bilangan bulat positif dengan a + b = 10<br>X = a × b<br>Y = 25",
+      "opsi": [
+        "X > Y",
+        "X < Y",
+        "X = Y",
+        "Hubungan X dan Y tidak dapat ditentukan"
+      ],
+      "jawab": 3,
+      "ringkasan": "Hasil kali terbesar saat a = b = 5, yaitu 25 (X = Y). Untuk pasangan lain, misalnya 4 dan 6, hasilnya 24 (X &lt; Y). Karena bisa sama atau lebih kecil, hubungannya <b>tidak dapat ditentukan</b>.",
+      "konsep": "Untuk jumlah tetap, hasil kali terbesar terjadi saat kedua bilangan sama.",
+      "langkah": [
+        "Daftar pasangan a + b = 10: 1×9 = 9 · 2×8 = 16 · 3×7 = 21 · 4×6 = 24 · 5×5 = 25.",
+        "X bisa 25 (sama dengan Y) atau kurang dari 25.",
+        "Bisa X = Y atau X &lt; Y → <b>tidak dapat ditentukan</b>."
+      ],
+      "jebakan": "Memilih X &lt; Y karena lupa kasus a = b = 5."
+    },
+    {
+      "id": "ce-8",
+      "topik": "cerita",
+      "level": "mudah",
+      "judul": "Perbandingan uang",
+      "teks": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jumlah uang mereka Rp400.000. Uang Ani adalah ...",
+      "opsi": [
+        "Rp120.000",
+        "Rp150.000",
+        "Rp160.000",
+        "Rp200.000",
+        "Rp250.000"
+      ],
+      "jawab": 1,
+      "ringkasan": "Total bagian 3 + 5 = 8. Uang Ani = 3/8 × 400.000 = <b>Rp150.000</b>.",
+      "konsep": "Perbandingan: bagian dibagi total bagian, lalu dikali total nilai.",
+      "langkah": [
+        "Total bagian = 3 + 5 = 8.",
+        "1 bagian = 400.000 : 8 = 50.000.",
+        "Ani = 3 × 50.000 = <b>Rp150.000</b>."
+      ],
+      "tips": "Cek: Budi = 250.000, jumlahnya 400.000 ✓."
+    },
+    {
+      "id": "ce-9",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Berbalik nilai",
+      "teks": "6 pekerja dapat membangun sebuah rumah dalam 20 hari. Jika dikerjakan 8 pekerja, rumah selesai dalam ... hari.",
+      "opsi": [
+        "12",
+        "14",
+        "15",
+        "16",
+        "18"
+      ],
+      "jawab": 2,
+      "ringkasan": "Pekerja makin banyak → hari makin sedikit (<b>berbalik nilai</b>). Total kerja = 6 × 20 = 120 hari-orang. Dengan 8 pekerja: 120 / 8 = <b>15 hari</b>.",
+      "konsep": "Berbalik nilai: satu besaran naik, besaran lain turun. Hasil kalinya tetap.",
+      "langkah": [
+        "Total kerja = 6 pekerja × 20 hari = 120 hari-orang.",
+        "Dengan 8 pekerja: 120 : 8 = <b>15 hari</b>."
+      ],
+      "jebakan": "26,7 hari (20 × 8/6) muncul kalau dihitung sebagai senilai."
+    },
+    {
+      "id": "ce-10",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Menyusul",
+      "teks": "Pukul 08.00 Adi bersepeda dengan kecepatan 15 km/jam. Pukul 09.00 Bayu menyusul dari tempat yang sama dengan motor berkecepatan 45 km/jam. Bayu menyusul Adi pukul ...",
+      "opsi": [
+        "09.15",
+        "09.30",
+        "09.45",
+        "10.00",
+        "10.30"
+      ],
+      "jawab": 1,
+      "ringkasan": "Saat Bayu berangkat, Adi sudah unggul 15 km. Selisih kecepatan 45 − 15 = 30 km/jam. Waktu menyusul = 15 / 30 = ½ jam. 09.00 + 30 menit = <b>09.30</b>. Menyusul memakai <b>selisih</b> kecepatan, berpapasan memakai <b>jumlah</b> kecepatan.",
+      "konsep": "Menyusul (searah): kecepatan <b>dikurangkan</b>.",
+      "langkah": [
+        "Pukul 09.00 Adi sudah menempuh 15 km × 1 jam = 15 km.",
+        "Selisih kecepatan = 45 − 15 = 30 km/jam.",
+        "Waktu menyusul = 15 : 30 = ½ jam = 30 menit.",
+        "09.00 + 30 menit = <b>09.30</b>."
+      ],
+      "tips": "Cek: pukul 09.30 Adi sudah 22,5 km (1,5 jam × 15) dan Bayu 22,5 km (0,5 jam × 45) ✓.",
+      "cari": "trik soal menyusul kecepatan TIU"
+    },
+    {
+      "id": "ce-11",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Bunga tunggal",
+      "teks": "Tabungan Rp2.000.000 mendapat bunga tunggal 6% per tahun. Jumlah tabungan setelah 8 bulan adalah ...",
+      "opsi": [
+        "Rp2.080.000",
+        "Rp2.120.000",
+        "Rp2.060.000",
+        "Rp2.096.000",
+        "Rp2.160.000"
+      ],
+      "jawab": 0,
+      "ringkasan": "Bunga = 2.000.000 × 6% × 8/12 = 120.000 × 2/3 = 80.000. Total = <b>Rp2.080.000</b>. Ingat: bunga per tahun dikalikan (bulan / 12).",
+      "konsep": "Bunga tunggal = modal × persen per tahun × (bulan/12).",
+      "langkah": [
+        "Bunga setahun = 6% × 2.000.000 = 120.000.",
+        "8 bulan = 8/12 = 2/3 tahun → 120.000 × 2/3 = 80.000.",
+        "Total = 2.000.000 + 80.000 = <b>Rp2.080.000</b>."
+      ],
+      "jebakan": "Rp2.120.000 muncul kalau memakai bunga satu tahun penuh."
+    },
+    {
+      "id": "ce-12",
+      "topik": "cerita",
+      "level": "sulit",
+      "judul": "Pengenceran",
+      "teks": "20 liter larutan gula berkadar 10% ditambah 5 liter air. Kadar gula sekarang adalah ...",
+      "opsi": [
+        "5%",
+        "7,5%",
+        "8%",
+        "10%",
+        "12,5%"
+      ],
+      "jawab": 2,
+      "ringkasan": "Gula = 10% × 20 = 2 liter, dan jumlahnya <b>tetap</b> karena yang ditambah hanya air. Volume baru 25 liter. Kadar = 2 / 25 = <b>8%</b>.",
+      "konsep": "Pada pengenceran, jumlah zat terlarut (gula) tetap; hanya volumenya bertambah.",
+      "langkah": [
+        "Gula = 10% × 20 L = 2 L.",
+        "Volume baru = 20 + 5 = 25 L.",
+        "Kadar = 2 : 25 = 0,08 = <b>8%</b>."
+      ],
+      "jebakan": "7,5% muncul kalau mengurangi 2,5% begitu saja."
+    },
+    {
+      "id": "ce-13",
+      "topik": "cerita",
+      "level": "sedang",
+      "judul": "Mencari harga beli",
+      "teks": "Sebuah barang dijual Rp90.000 dan pedagang rugi 10%. Harga belinya adalah ...",
+      "opsi": [
+        "Rp81.000",
+        "Rp90.000",
+        "Rp99.000",
+        "Rp100.000",
+        "Rp110.000"
+      ],
+      "jawab": 3,
+      "ringkasan": "Rugi 10% berarti harga jual = 90% dari harga beli. Harga beli = 90.000 / 0,9 = <b>Rp100.000</b>. Jebakan: Rp99.000 didapat dari 90.000 + 10% × 90.000, padahal persen rugi dihitung dari harga beli.",
+      "konsep": "Harga jual = (100% ± persen) × harga beli. Rugi 10% → jual = 90% beli.",
+      "langkah": [
+        "90% × beli = 90.000.",
+        "Beli = 90.000 : 0,9 = <b>100.000</b>."
+      ],
+      "jebakan": "Rp99.000 muncul kalau 10% dihitung dari harga jual (90.000 + 9.000).",
+      "tips": "Cek: 100.000 − 10% = 90.000 ✓."
+    },
+    {
+      "id": "ce-14",
+      "topik": "cerita",
+      "level": "sulit",
+      "judul": "Isi dan kuras",
+      "teks": "Keran A dapat mengisi penuh kolam dalam 3 jam. Keran B dapat mengosongkan kolam penuh dalam 6 jam. Jika kedua keran dibuka bersamaan pada kolam kosong, kolam penuh dalam ... jam.",
+      "opsi": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "jawab": 3,
+      "ringkasan": "Per jam: A mengisi 1/3, B membuang 1/6. Bersih = 1/3 − 1/6 = 1/6 kolam per jam. Penuh dalam <b>6 jam</b>. Keran pembuang dikurangkan, bukan dijumlahkan.",
+      "konsep": "Keran pengisi bernilai positif, keran pembuang bernilai negatif.",
+      "langkah": [
+        "A per jam: +1/3 kolam. B per jam: −1/6 kolam.",
+        "Bersih per jam: 1/3 − 1/6 = 2/6 − 1/6 = 1/6 kolam.",
+        "Kolam penuh dalam <b>6 jam</b>."
+      ],
+      "jebakan": "2 jam muncul kalau keran B dijumlahkan (1/3 + 1/6 = 1/2).",
+      "cari": "soal keran mengisi dan mengosongkan kolam"
+    },
+    {
+      "id": "fs-4",
+      "topik": "fig-serial",
+      "level": "mudah",
+      "judul": "Titik keliling",
+      "teks": "Gambar berikutnya adalah ...[[seq corner 0|corner 1|corner 2|corner 3]]",
+      "opsi": [
+        "[[corner 1]]",
+        "[[corner 0]]",
+        "[[corner 2]]",
+        "[[corner 3]]",
+        "[[kotak]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Titik berpindah ke sudut berikutnya <b>searah jarum jam</b>: kiri-atas → kanan-atas → kanan-bawah → kiri-bawah → kembali ke <b>kiri-atas</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Posisi titik: kiri-atas → kanan-atas → kanan-bawah → kiri-bawah.",
+        "Titik berjalan <b>searah jarum jam</b> mengelilingi sudut.",
+        "Berikutnya kembali ke <b>kiri-atas</b>."
+      ]
+    },
+    {
+      "id": "fs-5",
+      "topik": "fig-serial",
+      "level": "mudah",
+      "judul": "Titik bertambah",
+      "teks": "Gambar berikutnya adalah ...[[seq dots 1|dots 2|dots 3|dots 4]]",
+      "opsi": [
+        "[[dots 6]]",
+        "[[dots 4]]",
+        "[[dots 5]]",
+        "[[dots 3]]",
+        "[[dots 7]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Jumlah titik bertambah satu: 1, 2, 3, 4, maka berikutnya <b>5 titik</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Hitung titik: 1, 2, 3, 4.",
+        "Pola +1 → berikutnya <b>5 titik</b>."
+      ]
+    },
+    {
+      "id": "fs-6",
+      "topik": "fig-serial",
+      "level": "sedang",
+      "judul": "Dua aturan sekaligus",
+      "teks": "Gambar berikutnya adalah ...[[seq poly 3|poly 4 penuh|poly 5|poly 6 penuh]]",
+      "opsi": [
+        "[[poly 7 penuh]]",
+        "[[poly 6]]",
+        "[[poly 8 penuh]]",
+        "[[poly 5 penuh]]",
+        "[[poly 7]]"
+      ],
+      "jawab": 4,
+      "ringkasan": "Ada dua aturan: jumlah sisi <b>bertambah satu</b> (3, 4, 5, 6 → 7), dan isian <b>berselang</b> (garis, penuh, garis, penuh → garis). Jawabannya segi tujuh garis. Segi tujuh penuh adalah jebakan yang hanya memenuhi satu aturan.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Ciri 1, jumlah sisi: 3, 4, 5, 6 → berikutnya 7.",
+        "Ciri 2, isian: garis, penuh, garis, penuh → berikutnya <b>garis</b>.",
+        "Gabungkan: <b>segi tujuh garis</b>."
+      ],
+      "jebakan": "Segi tujuh penuh hanya memenuhi ciri pertama. Pada soal dua aturan, pastikan opsi memenuhi keduanya."
+    },
+    {
+      "id": "fs-7",
+      "topik": "fig-serial",
+      "level": "sedang",
+      "judul": "Putar berlawanan",
+      "teks": "Gambar berikutnya adalah ...[[seq arrow 0|arrow 270|arrow 180|arrow 90]]",
+      "opsi": [
+        "[[arrow 90]]",
+        "[[arrow 180]]",
+        "[[arrow 0]]",
+        "[[arrow 270]]",
+        "[[arrow 45]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Panah berputar <b>90° berlawanan arah jarum jam</b>: atas → kiri → bawah → kanan → kembali ke <b>atas</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Arah panah: atas → kiri → bawah → kanan.",
+        "Berputar <b>90° berlawanan arah jarum jam</b>.",
+        "Berikutnya kembali ke <b>atas</b>."
+      ]
+    },
+    {
+      "id": "fs-8",
+      "topik": "fig-serial",
+      "level": "sedang",
+      "judul": "Titik dan warna",
+      "teks": "Gambar berikutnya adalah ...[[seq corner 0|corner 1 penuh|corner 2|corner 3 penuh]]",
+      "opsi": [
+        "[[corner 0 penuh]]",
+        "[[corner 0]]",
+        "[[corner 1]]",
+        "[[corner 3]]",
+        "[[corner 2 penuh]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Aturan 1: titik bergerak searah jarum jam, jadi berikutnya kembali ke kiri-atas. Aturan 2: persegi berselang kosong dan penuh, jadi berikutnya <b>kosong</b>. Jawabannya kiri-atas dengan persegi kosong.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Ciri 1, posisi titik: kiri-atas, kanan-atas, kanan-bawah, kiri-bawah → berikutnya <b>kiri-atas</b>.",
+        "Ciri 2, persegi: kosong, penuh, kosong, penuh → berikutnya <b>kosong</b>.",
+        "Gabungkan: titik kiri-atas dengan persegi kosong."
+      ],
+      "jebakan": "Titik kiri-atas dengan persegi penuh hanya memenuhi ciri pertama."
+    },
+    {
+      "id": "fs-9",
+      "topik": "fig-serial",
+      "level": "mudah",
+      "judul": "Ganjil naik",
+      "teks": "Gambar berikutnya adalah ...[[seq dots 1|dots 3|dots 5|dots 7]]",
+      "opsi": [
+        "[[dots 8]]",
+        "[[dots 9]]",
+        "[[dots 6]]",
+        "[[dots 7]]",
+        "[[dots 5]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Jumlah titik bertambah 2: 1, 3, 5, 7, maka berikutnya <b>9</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Hitung titik: 1, 3, 5, 7.",
+        "Pola +2 (bilangan ganjil) → berikutnya <b>9 titik</b>."
+      ]
+    },
+    {
+      "id": "fs-10",
+      "topik": "fig-serial",
+      "level": "sulit",
+      "judul": "Putaran makin besar",
+      "teks": "Gambar berikutnya adalah ...[[seq arrow 0|arrow 45|arrow 135|arrow 270]]",
+      "opsi": [
+        "[[arrow 0]]",
+        "[[arrow 180]]",
+        "[[arrow 315]]",
+        "[[arrow 90]]",
+        "[[arrow 225]]"
+      ],
+      "jawab": 3,
+      "ringkasan": "Besar putaran searah jarum jam bertambah: +45°, +90°, +135°, berikutnya <b>+180°</b>. 270° + 180° = 450° = 360° + 90°, jadi panah menunjuk ke <b>kanan</b>.",
+      "konsep": "Figural: amati satu ciri per langkah: arah/rotasi, jumlah (sisi, titik), isian (kosong/penuh), dan posisi.",
+      "langkah": [
+        "Arah: 0°, 45°, 135°, 270°.",
+        "Selisih: +45°, +90°, +135° → selisihnya bertambah 45° setiap langkah.",
+        "Berikutnya <b>+180°</b>: 270° + 180° = 450°. Kurangi satu putaran penuh: 450° − 360° = 90° → panah menunjuk <b>kanan</b>."
+      ]
+    },
+    {
+      "id": "fa-4",
+      "topik": "fig-analogi",
+      "level": "mudah",
+      "judul": "Tambah satu sisi",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair poly 3|poly 4|poly 5]]",
+      "opsi": [
+        "[[poly 6]]",
+        "[[poly 5 penuh]]",
+        "[[poly 7]]",
+        "[[poly 4]]",
+        "[[poly 6 penuh]]"
+      ],
+      "jawab": 0,
+      "ringkasan": "Dari gambar pertama ke kedua, jumlah sisi <b>bertambah satu</b> dan isiannya tetap garis. Segi lima menjadi <b>segi enam garis</b>.",
+      "konsep": "Analogi gambar: terapkan perubahan gambar 1 → 2 ke gambar 3.",
+      "langkah": [
+        "Segitiga → segi empat: sisi <b>+1</b>, isian tetap garis.",
+        "Segi lima + 1 sisi = <b>segi enam garis</b>."
+      ],
+      "jebakan": "Segi enam penuh menambah perubahan isian yang tidak ada di contoh."
+    },
+    {
+      "id": "fa-5",
+      "topik": "fig-analogi",
+      "level": "sedang",
+      "judul": "Putar 90°",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair arrow 0|arrow 90|arrow 45]]",
+      "opsi": [
+        "[[arrow 90]]",
+        "[[arrow 135]]",
+        "[[arrow 315]]",
+        "[[arrow 180]]",
+        "[[arrow 225]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Panah pertama diputar <b>90° searah jarum jam</b> (atas → kanan). Panah 45° (kanan-atas) diputar 90° menjadi <b>135° (kanan-bawah)</b>.",
+      "konsep": "Analogi gambar: terapkan perubahan gambar 1 → 2 ke gambar 3.",
+      "langkah": [
+        "Atas → kanan: diputar <b>90° searah jarum jam</b>.",
+        "Kanan-atas (45°) + 90° = 135° → <b>kanan-bawah</b>."
+      ]
+    },
+    {
+      "id": "fa-6",
+      "topik": "fig-analogi",
+      "level": "sedang",
+      "judul": "Sudut berseberangan",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair corner 0|corner 2|corner 1]]",
+      "opsi": [
+        "[[corner 0]]",
+        "[[corner 1]]",
+        "[[corner 2]]",
+        "[[corner 3]]",
+        "[[corner 1 penuh]]"
+      ],
+      "jawab": 3,
+      "ringkasan": "Titik pindah ke <b>sudut seberangnya</b> (diagonal): kiri-atas → kanan-bawah. Maka kanan-atas → <b>kiri-bawah</b>.",
+      "konsep": "Analogi gambar: terapkan perubahan gambar 1 → 2 ke gambar 3.",
+      "langkah": [
+        "Kiri-atas → kanan-bawah: titik pindah ke <b>sudut seberang</b> (diagonal).",
+        "Seberang kanan-atas adalah <b>kiri-bawah</b>."
+      ],
+      "jebakan": "Kanan-bawah hanya menyalin gambar kedua."
+    },
+    {
+      "id": "fa-7",
+      "topik": "fig-analogi",
+      "level": "mudah",
+      "judul": "Arah yang berbeda",
+      "teks": "Gambar mana yang <b>berbeda</b> dari yang lain?",
+      "opsi": [
+        "[[arrow 0]]",
+        "[[arrow 90]]",
+        "[[arrow 45]]",
+        "[[arrow 180]]",
+        "[[arrow 270]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Empat panah menunjuk lurus ke atas, kanan, bawah, atau kiri. Hanya <b>panah 45°</b> yang menunjuk miring.",
+      "konsep": "Ketidaksamaan: cari ciri yang dimiliki empat gambar.",
+      "langkah": [
+        "Arah: atas, kanan, bawah, kiri → semuanya lurus (kelipatan 90°).",
+        "Satu panah menunjuk miring (45°).",
+        "Yang berbeda: <b>panah miring</b>."
+      ]
+    },
+    {
+      "id": "fa-8",
+      "topik": "fig-analogi",
+      "level": "sedang",
+      "judul": "Sisi ganjil",
+      "teks": "Gambar mana yang <b>berbeda</b> dari yang lain?",
+      "opsi": [
+        "[[poly 4]]",
+        "[[poly 6]]",
+        "[[poly 8]]",
+        "[[poly 5]]",
+        "[[poly 10]]"
+      ],
+      "jawab": 3,
+      "ringkasan": "Hitung sisinya: 4, 6, 8, 5, 10. Semua genap kecuali <b>segi lima</b>.",
+      "konsep": "Ketidaksamaan: hitung jumlah sisi.",
+      "langkah": [
+        "Sisi: 4, 6, 8, 5, 10.",
+        "Semua genap kecuali 5.",
+        "Yang berbeda: <b>segi lima</b>."
+      ]
+    },
+    {
+      "id": "fa-9",
+      "topik": "fig-analogi",
+      "level": "sulit",
+      "judul": "Dua perubahan",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair corner 0|corner 1 penuh|corner 2]]",
+      "opsi": [
+        "[[corner 3]]",
+        "[[corner 3 penuh]]",
+        "[[corner 2 penuh]]",
+        "[[corner 0 penuh]]",
+        "[[corner 1 penuh]]"
+      ],
+      "jawab": 1,
+      "ringkasan": "Dari gambar pertama ke kedua terjadi <b>dua perubahan</b>: titik bergeser satu sudut searah jarum jam, dan persegi menjadi terisi. Titik di kanan-bawah bergeser ke <b>kiri-bawah</b>, dan perseginya terisi.",
+      "konsep": "Analogi dengan dua perubahan: catat semua perubahan gambar 1 → 2, lalu terapkan semuanya.",
+      "langkah": [
+        "Perubahan 1: titik bergeser satu sudut searah jarum jam (kiri-atas → kanan-atas).",
+        "Perubahan 2: persegi kosong → <b>penuh</b>.",
+        "Terapkan ke titik kanan-bawah: bergeser ke <b>kiri-bawah</b>, dan persegi menjadi penuh."
+      ],
+      "jebakan": "Opsi \"kiri-bawah kosong\" hanya menerapkan perubahan pertama."
+    },
+    {
+      "id": "fa-10",
+      "topik": "fig-analogi",
+      "level": "sedang",
+      "judul": "Berbalik arah",
+      "teks": "Tentukan gambar pengganti tanda tanya.[[pair arrow 0|arrow 180|arrow 90]]",
+      "opsi": [
+        "[[arrow 90]]",
+        "[[arrow 0]]",
+        "[[arrow 270]]",
+        "[[arrow 180]]",
+        "[[arrow 45]]"
+      ],
+      "jawab": 2,
+      "ringkasan": "Panah <b>berbalik arah</b> (diputar 180°): atas → bawah. Maka kanan → <b>kiri</b>.",
+      "konsep": "Analogi gambar: terapkan perubahan gambar 1 → 2 ke gambar 3.",
+      "langkah": [
+        "Atas → bawah: panah <b>berbalik arah</b> (diputar 180°).",
+        "Kanan diputar 180° → <b>kiri</b>."
+      ]
+    }
+  ]
+}

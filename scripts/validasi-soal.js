@@ -1,0 +1,65 @@
+// Validasi latihan-tiu/data/bank-soal.json. Dipakai GitHub Actions sebelum deploy.
+// Jalankan lokal: node scripts/validasi-soal.js
+const fs = require("fs");
+const path = require("path");
+
+const file = path.join(__dirname, "..", "latihan-tiu", "data", "bank-soal.json");
+const errors = [];
+let data;
+try {
+  data = JSON.parse(fs.readFileSync(file, "utf8"));
+} catch (e) {
+  console.error("✗ bank-soal.json tidak bisa dibaca sebagai JSON:", e.message);
+  process.exit(1);
+}
+
+const LEVEL = ["mudah", "sedang", "sulit"];
+const FIG = { arrow: 1, poly: 1, dots: 1, corner: 1, kotak: 0 };
+const kelompok = new Set((data.kelompok || []).map(k => k.id));
+const topik = new Map((data.topik || []).map(t => [t.id, t]));
+const ids = new Set();
+
+for (const t of data.topik || []) {
+  if (!kelompok.has(t.kelompok)) errors.push(`topik ${t.id}: kelompok "${t.kelompok}" tidak ada`);
+}
+
+function cekFigur(id, field, text) {
+  for (const m of String(text).matchAll(/\[\[(\w+)([^\]]*)\]\]/g)) {
+    const [, nama, rest] = m;
+    const items = nama === "seq" || nama === "pair" ? rest.split("|").map(s => s.trim()).filter(Boolean) : [(nama + rest).trim()];
+    if (nama === "pair" && items.length !== 3) errors.push(`${id} ${field}: [[pair]] harus berisi 3 gambar`);
+    for (const it of items) {
+      const [n, arg, opt] = it.split(/\s+/);
+      if (!(n in FIG)) { errors.push(`${id} ${field}: kode gambar tidak dikenal "${it}"`); continue; }
+      if (FIG[n] && (arg === undefined || isNaN(+arg))) errors.push(`${id} ${field}: "${it}" butuh angka`);
+      if (opt && opt !== "penuh") errors.push(`${id} ${field}: "${it}" hanya mengenal opsi "penuh"`);
+    }
+  }
+}
+
+for (const s of data.soal || []) {
+  const id = s.id || "(tanpa id)";
+  if (!s.id) errors.push("ada soal tanpa id");
+  if (ids.has(s.id)) errors.push(`${id}: id duplikat`);
+  ids.add(s.id);
+  if (!topik.has(s.topik)) errors.push(`${id}: topik "${s.topik}" tidak ada`);
+  if (!LEVEL.includes(s.level)) errors.push(`${id}: level "${s.level}" tidak valid`);
+  for (const f of ["judul", "teks", "ringkasan"]) if (!s[f]) errors.push(`${id}: field "${f}" kosong`);
+  if (!Array.isArray(s.opsi) || s.opsi.length < 2 || s.opsi.length > 5) errors.push(`${id}: opsi harus 2–5 pilihan`);
+  else if (!Number.isInteger(s.jawab) || s.jawab < 0 || s.jawab >= s.opsi.length) errors.push(`${id}: jawab=${s.jawab} di luar rentang opsi`);
+  if (s.langkah !== undefined && !Array.isArray(s.langkah)) errors.push(`${id}: langkah harus berupa array`);
+  for (const v of s.video || []) if (!/^https:\/\//.test(v.url || "")) errors.push(`${id}: url video harus https`);
+  cekFigur(id, "teks", s.teks);
+  (s.opsi || []).forEach((o, i) => cekFigur(id, `opsi ${"ABCDE"[i]}`, o));
+}
+
+const per = {};
+for (const s of data.soal || []) per[s.topik] = (per[s.topik] || 0) + 1;
+
+if (errors.length) {
+  console.error(`✗ ${errors.length} masalah ditemukan:`);
+  errors.forEach(e => console.error("  - " + e));
+  process.exit(1);
+}
+console.log(`✓ bank-soal.json valid: ${data.soal.length} soal, ${topik.size} topik`);
+for (const [t, n] of Object.entries(per)) console.log(`  ${t}: ${n}`);

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena TIU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0b1028);--card:light-dark(#fff,#121a3f);--ink:light-dark(#111633,#eef0ff);--soft:light-dark(#5a6080,#a3a9cf);--line:light-dark(#e1e4f0,#252e63);--blue:light-dark(#1f3fd1,#7d93ff);--blueb:light-dark(#e8ecff,#1a2560);--hl:light-dark(#ffe94d,#6b5f00);--ok:light-dark(#0f8a5f,#4fd69c);--okb:light-dark(#e3f6ee,#10392b);--bad:light-dark(#d23c22,#ff7a5c);--badb:light-dark(#fde9e4,#46190f);--mid:light-dark(#b26a00,#ffb547)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--blue)}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:24px}h3{font-size:18px}
+.top{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,16px)}
+.top .logo{font:800 20px Archivo,sans-serif;color:var(--bg);text-decoration:none;margin-right:auto}
+.top .logo span{background:#ffe94d;color:#111633;padding:0 6px;border-radius:4px;margin-left:4px}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:var(--bg);text-decoration:none;padding:6px 10px;border-radius:6px;font-weight:600;opacity:.8}
+.top nav a.on,.top nav a:hover{opacity:1;background:color-mix(in srgb,var(--bg) 16%,transparent)}
+.pts{font-weight:700;white-space:nowrap}
+main{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 64px}
+.muted{color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:20px 0 28px}
+.stat b{display:block;font:800 30px/1.1 Archivo,sans-serif;white-space:nowrap}.stat span{font-size:14px;color:var(--soft)}
+.grp{margin-top:28px}.grp>p{margin:4px 0 12px}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.tp{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:border-color .15s}
+.tp:hover{border-color:var(--blue)}
+.tp .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.stars{color:var(--mid);letter-spacing:2px;white-space:nowrap}
+.bar{height:8px;border-radius:4px;background:var(--blueb);overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+.lvl{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:4px;white-space:nowrap}
+.lvl.mudah{background:var(--okb);color:var(--ok)}.lvl.sedang{background:color-mix(in srgb,var(--mid) 16%,transparent);color:var(--mid)}.lvl.sulit{background:var(--badb);color:var(--bad)}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.sim{background:#1f3fd1;color:#fff;border:0;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.sim p{margin:0;opacity:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;border-radius:8px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:700 15px "Source Sans 3",sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--blue)}.btn.light{background:#fff;color:#1f3fd1;border-color:#fff}
+.btn.warn{background:var(--bad);border-color:var(--bad)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 14px;font:600 14px "Source Sans 3",sans-serif;cursor:pointer;min-height:36px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{display:flex;flex-direction:column;gap:10px}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.ch h3{margin-bottom:6px}.ch .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--soft);align-items:center}
+.done-tag{color:var(--ok);font-weight:700}
+.crumb{font-size:14px;margin-bottom:10px}.crumb a{text-decoration:none}
+.prob{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start;margin-top:18px}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:-20px -20px 18px;padding:0 12px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:14px 12px 11px;font:700 15px "Source Sans 3",sans-serif;color:var(--soft);cursor:pointer}
+.tabs button.on{color:var(--ink);border-color:var(--blue)}
+.qtext{font-size:18px;line-height:1.6}
+.seq{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:12px;border:1px dashed var(--line);border-radius:8px}
+.seq .qm{display:grid;place-items:center;width:64px;height:64px;border:2px dashed var(--soft);border-radius:8px;font:800 26px Archivo,sans-serif;color:var(--soft)}
+.seq .op{font-weight:800;color:var(--soft)}
+.fg{color:var(--ink);flex:none}
+.opts{display:flex;flex-direction:column;gap:8px;margin:18px 0}
+.opt{display:flex;gap:12px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--blue)}
+.opt input{width:18px;height:18px;accent-color:var(--blue);flex:none;margin:0}
+.opt .k{font-weight:800;width:1.2em;flex:none}
+.opt.sel{border-color:var(--blue);background:var(--blueb)}
+.opt.right{border-color:var(--ok);background:var(--okb)}.opt.wrong{border-color:var(--bad);background:var(--badb)}
+.opts.fig{flex-direction:row;flex-wrap:wrap}.opts.fig .opt{flex:1 1 90px;justify-content:center}
+.msg{padding:12px 14px;border-radius:8px;font-weight:600;margin-top:14px}
+.msg.ok{background:var(--okb);color:var(--ok)}.msg.bad{background:var(--badb);color:var(--bad)}
+.bahas{border-left:4px solid var(--blue);background:var(--blueb);padding:14px 16px;border-radius:0 8px 8px 0}
+.lock{text-align:center;padding:28px 10px}
+.det{margin-top:14px}
+.det h4{font:700 15px Archivo,sans-serif;margin:18px 0 6px;color:var(--blue)}
+.det p{margin:0}
+.det ol{margin:0;padding-left:22px}.det li{margin:6px 0}
+.sub{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.sub h3{margin-bottom:8px}
+.vrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.vrow a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
+.vrow a:hover{border-color:var(--blue)}
+.ex .opts{margin:12px 0}
+.mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mini a{font-size:14px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
+.mini a:hover{border-color:var(--blue)}
+.side{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}.kv:last-child{border:0}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px;align-items:start}
+.timer{font:800 28px Archivo,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}.timer.low{color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.grid button{aspect-ratio:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:700 14px "Source Sans 3",sans-serif;cursor:pointer;padding:0}
+.grid button.ans{background:var(--ok);color:#fff;border-color:var(--ok)}.grid button.flag{background:var(--mid);color:#fff;border-color:var(--mid)}.grid button.cur{outline:3px solid var(--blue);outline-offset:1px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.big{font:800 clamp(48px,8vw,72px)/1 Archivo,sans-serif}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}.tbl th,.tbl td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}.tbl th{color:var(--soft);font-weight:600}
+.scroll{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--card)}details+details{margin-top:8px}
+summary{cursor:pointer;font-weight:600}
+.ok-t{color:var(--ok);font-weight:700}.bad-t{color:var(--bad);font-weight:700}
+@media(max-width:860px){.hero,.prob,.exam{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+@media(max-width:520px){.ch{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/">Arena<span>TIU</span></a>
+  <nav id="nav">
+    <a href="#/" data-r="">Beranda</a>
+    <a href="#/simulasi" data-r="simulasi">Simulasi</a>
+    <a href="#/riwayat" data-r="riwayat">Riwayat</a>
+    <a href="../roadmap-tiu.html">Roadmap</a>
+  </nav>
+  <div class="pts" id="toppts">0 poin</div>
+</header>
+<main id="app"></main>
+<script src="app.js"></script>
+</body>
+</html>

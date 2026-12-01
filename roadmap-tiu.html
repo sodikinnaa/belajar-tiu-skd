@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap Belajar TIU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, study planner, energetic but tidy
+   IDEA a student's study planner marked with highlighter, weeks as stops on a route to the exam
+   PICTURE the 8-week route: a thick track that fills as tasks get ticked, ending at the passing-grade flag
+   COLOUR white ground, cobalt ink-blue leading, highlighter yellow support, coral accent for target
+   TYPE Archivo 800 display + Source Sans 3 text
+   LAYOUT laptop: title + score target top row, route full width beneath, week cards in two columns; phone: stacked, route as 2x4 grid */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1230);--ink:light-dark(#111633,#eef0ff);--soft:light-dark(#5a6080,#a9aed0);--blue:light-dark(#1f3fd1,#7d93ff);--blueb:light-dark(#e8ecff,#18215a);--hl:light-dark(#ffe94d,#6b5f00);--coral:light-dark(#e8462a,#ff7a5c);--line:light-dark(#dfe2f0,#28306a);--card:light-dark(#ffffff,#111a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:16px}
+h3{font-size:20px;font-weight:700}
+.mark{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 .1em}
+.top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:end}
+.lead{font-size:17px;color:var(--soft);max-width:60ch;margin:14px 0 0}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{border-top:3px solid var(--ink);padding-top:8px}
+.stat b{display:block;font:800 clamp(28px,3.4vw,40px)/1 Archivo,sans-serif;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft)}
+.stat.t{border-color:var(--coral)}.stat.t b{color:var(--coral)}
+.stat.p{border-color:var(--blue)}.stat.p b{color:var(--blue)}
+.route{background:var(--blueb);margin-top:28px}
+.track{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr)) minmax(0,.8fr);gap:0}
+.rail{position:absolute;left:0;right:0;top:27px;height:10px;border-radius:5px;background:color-mix(in srgb,var(--blue) 18%,transparent)}
+.fill{position:absolute;left:0;top:27px;height:10px;border-radius:5px;background:var(--blue);width:0;transition:width .5s}
+.stop{position:relative;text-align:left;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0 8px 0 0}
+.dot{width:64px;height:64px;border-radius:50%;background:var(--card);border:4px solid var(--blue);display:grid;place-items:center;font:800 22px Archivo,sans-serif;color:var(--blue);position:relative}
+.stop.done .dot{background:var(--blue);color:var(--bg)}
+.stop:hover .dot,.stop:focus-visible .dot{outline:3px solid var(--hl);outline-offset:2px}
+.stop small{display:block;font-size:13px;color:var(--soft);margin-top:10px}
+.stop strong{display:block;font:700 15px/1.2 Archivo,sans-serif;margin-top:2px}
+.stop .pct{font-size:13px;color:var(--blue);font-weight:700}
+.flag{position:relative;padding-left:4px}
+.flag .dot{border-color:var(--coral);color:var(--coral);font-size:15px}
+.mix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:start}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin:10px 0}
+.bar i{display:block;height:22px;border-radius:4px;background:var(--blue)}
+.bar em{font-style:normal;font-weight:700;text-align:right;white-space:nowrap}
+.note{font-size:14px;color:var(--soft)}
+.weeks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;scroll-margin-top:16px}
+.wk.on{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.wkh{display:flex;gap:14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.wkh span{font-size:14px;color:var(--soft);white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--hl);color:var(--ink);margin:10px 6px 0 0}
+.wk ul{list-style:none;padding:0;margin:14px 0 0}
+.wk li label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}
+.wk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--blue);flex:none}
+.wk input:checked+span{color:var(--soft);text-decoration:line-through}
+.tip{margin-top:12px;padding:10px 12px;border-left:4px solid var(--coral);background:color-mix(in srgb,var(--coral) 8%,transparent);font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cols ol,.cols ul{padding-left:20px;margin:8px 0 0}.cols li{margin:6px 0}
+.gos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 12px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.go:hover{filter:brightness(1.1)}
+.go small{font-weight:600;opacity:.85;font-size:13px}
+.arena{display:inline-flex;margin-top:18px;min-height:44px;align-items:center;padding:10px 18px;border-radius:8px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line)}
+button.reset{font:600 15px "Source Sans 3",sans-serif;padding:10px 16px;min-height:44px;border-radius:8px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button.reset.warn{background:var(--coral);border-color:var(--coral);color:#fff}
+@media(max-width:900px){.top,.mix{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.weeks{grid-template-columns:minmax(0,1fr)}.track{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}.rail,.fill{display:none}.dot{width:52px;height:52px;font-size:19px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Roadmap Belajar <span class="mark">TIU</span></h1>
+    <p class="lead">8 minggu dari dasar sampai siap ujian SKD. Centang tugas yang sudah selesai. Progres tersimpan otomatis di browser ini. Setiap minggu punya tautan ke latihan soalnya di Arena TIU.</p>
+    <a class="arena" href="latihan-tiu/index.html">Buka Arena TIU →</a>
+  </div>
+  <div class="score">
+    <div class="stat t"><b>80</b><span>passing grade TIU*</span></div>
+    <div class="stat"><b>16/35</b><span>soal benar minimal</span></div>
+    <div class="stat p"><b id="pct">0%</b><span>progres Anda</span></div>
+  </div>
+</div></header>
+
+<section class="band route" aria-label="Rute 8 minggu"><div class="wrap">
+  <div class="track" id="track"><div class="rail"></div><div class="fill" id="fill"></div></div>
+</div></section>
+
+<section class="band"><div class="wrap mix">
+  <div>
+    <h2>Numerik paling banyak soalnya</h2>
+    <p>Kuasai numerik dan verbal dulu, figural belakangan. Tiap soal benar bernilai 5, salah atau kosong 0, jadi semua soal wajib dijawab.</p>
+    <p class="note">*Passing grade dan komposisi bisa berubah tiap tahun. Cek pengumuman resmi seleksi yang Anda ikuti.</p>
+  </div>
+  <div id="mix"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Rencana per minggu</h2>
+  <div class="weeks" id="weeks"></div>
+</div></section>
+
+<section class="band" style="background:var(--blueb)"><div class="wrap cols">
+  <div><h3>Ritme harian (60–90 menit)</h3><ol>
+    <li>10 menit: ulang catatan soal salah kemarin</li>
+    <li>20–30 menit: pelajari materi/rumus topik minggu ini</li>
+    <li>30–40 menit: latihan soal dengan timer (±1 menit/soal)</li>
+    <li>10 menit: bahas yang salah, tulis di buku soal salah</li></ol></div>
+  <div><h3>Strategi saat ujian</h3><ul>
+    <li>Satu sesi 100 menit untuk 110 soal (TWK, TIU, TKP)</li>
+    <li>Kerjakan yang cepat dulu: analogi, deret, silogisme</li>
+    <li>Tandai soal cerita dan analitis yang panjang, kembali nanti</li>
+    <li>Jangan ada soal kosong, karena salah tidak mengurangi nilai</li></ul></div>
+  <div><h3>Akhir pekan</h3><ul>
+    <li>Sabtu: mini-tryout 35 soal TIU, 35 menit</li>
+    <li>Minggu: ulang semua soal salah pekan ini</li>
+    <li>Catat skor tiap pekan untuk melihat tren</li>
+    <li>Target akurasi naik bertahap: 50% → 60% → 70%+</li></ul></div>
+</div></section>
+
+<footer class="band foot"><div class="wrap foot" style="border:0;width:100%">
+  <button class="reset" id="reset" type="button">Reset progres</button>
+  <span class="note" id="rmsg">Progres hanya tersimpan di perangkat ini.</span>
+</div></footer>
+
+<script>
+{
+const MIX=[["Numerik",15,"hitung, deret, perbandingan, soal cerita"],["Verbal",10,"analogi, silogisme, analitis"],["Figural",10,"analogi, serial, ketidaksamaan gambar"]];
+const W=[
+ {n:1,t:"Verbal",d:"Analogi & kosakata",tags:["Analogi kata","Sinonim/antonim","Pengelompokan kata"],tasks:["Pelajari 8 pola hubungan analogi (fungsi, bagian, sebab-akibat, sinonim, tingkat, dll.)","Hafal 20 kosakata baku/serapan per hari","Latihan 40 soal analogi kata","Latihan 30 soal pengelompokan kata","Mini-tryout verbal 20 soal, akurasi ≥ 60%"],tip:"Analogi: buat kalimat penghubung (\"A dipakai untuk B\"), lalu uji kalimat yang sama ke setiap opsi."},
+ {n:2,t:"Numerik I",d:"Hitung cepat & deret",tags:["Pecahan & persen","Akar & pangkat","Deret angka"],tasks:["Hafal pecahan ↔ persen (1/8 = 12,5%, 1/6 ≈ 16,7%, dst.)","Hafal kuadrat 1–30 dan pangkat 3 sampai 12","Pelajari 6 pola deret: aritmatika, geometri, bertingkat, lompat, Fibonacci, campuran","Latihan 50 soal deret angka & huruf","Latihan 30 soal hitung cepat tanpa kalkulator"],tip:"Deret macet? Cek selisih, lalu selisih dari selisih, lalu pola selang-seling (suku ganjil dan genap terpisah)."},
+ {n:3,t:"Numerik II",d:"Perbandingan kuantitatif",tags:["X vs Y","Aljabar dasar","Persamaan"],tasks:["Pelajari aljabar dasar: pemfaktoran, (a+b)², persamaan linear","Pelajari trik perbandingan X dan Y (sederhanakan dulu, jangan hitung penuh)","Latihan 40 soal perbandingan kuantitatif","Latihan 20 soal persamaan & pertidaksamaan","Mini-tryout numerik 20 soal, akurasi ≥ 60%"],tip:"Jika X dan Y memuat variabel tanpa batasan, coba nilai positif, negatif, dan pecahan sebelum memilih \"tidak dapat ditentukan\"."},
+ {n:4,t:"Numerik III",d:"Soal cerita",tags:["Kecepatan","Untung-rugi","Kerja bersama"],tasks:["Rumus jarak = kecepatan × waktu, termasuk berpapasan dan menyusul","Untung-rugi, diskon bertingkat, bunga tunggal","Perbandingan senilai, berbalik nilai, dan kerja bersama","Rata-rata, umur, dan campuran","Latihan 40 soal cerita campuran"],tip:"Kerja bersama: jumlahkan kecepatan kerja per jam (1/a + 1/b), lalu balik hasilnya."},
+ {n:5,t:"Logika",d:"Silogisme & analitis",tags:["Silogisme","Negasi & implikasi","Penalaran analitis"],tasks:["Pelajari modus ponens, modus tollens, silogisme, kontraposisi","Pelajari negasi \"semua\", \"sebagian\", \"jika–maka\"","Latihan 30 soal silogisme dengan diagram Venn","Latihan 25 soal analitis (posisi duduk, urutan, jadwal)","Mini-tryout logika 20 soal, akurasi ≥ 60%"],tip:"Analitis: langsung gambar tabel atau kursi. Isi dulu syarat yang pasti, baru syarat \"jika\"."},
+ {n:6,t:"Figural",d:"Gambar & pola",tags:["Serial gambar","Analogi gambar","Ketidaksamaan"],tasks:["Kenali pola rotasi (45°, 90°, 180°) dan arah putarnya","Kenali pencerminan, penambahan elemen, dan perubahan warna/arsiran","Latihan 30 soal serial gambar","Latihan 20 soal analogi dan 20 soal ketidaksamaan gambar","Mini-tryout figural 15 soal"],tip:"Fokus ke satu elemen saja (misal titik hitam), lacak geraknya dari gambar ke gambar."},
+ {n:7,t:"Tryout",d:"Simulasi & analisa",tags:["Tryout penuh","Analisa kelemahan"],tasks:["Tryout SKD lengkap #1 dengan waktu sungguhan","Rekap salah per sub-kategori, pilih 2 terlemah","Ulang materi 2 sub-kategori terlemah (latihan 30 soal)","Tryout SKD lengkap #2","Tryout SKD lengkap #3, target TIU ≥ 90"],tip:"Nilai tidak naik? Lihat apakah masalahnya akurasi (salah konsep) atau waktu (banyak kosong). Obatnya berbeda."},
+ {n:8,t:"Pemantapan",d:"Strategi & mental",tags:["Manajemen waktu","Review"],tasks:["Ulang seluruh buku soal salah dari minggu 1–7","Latihan kecepatan: 35 soal TIU dalam 35 menit","Tryout SKD lengkap terakhir","Hafalkan ulang rumus dan pola kunci (deret, kecepatan, negasi)","H-1: istirahat, cek lokasi dan berkas, tidur cukup"],tip:"Minggu terakhir bukan waktu belajar materi baru. Fokus ke kecepatan dan menjaga kondisi."}];
+// Tautan tiap minggu ke Arena TIU, plus progres yang dibaca dari penyimpanan Arena (jika ada).
+const GO={1:["analogi"],2:["berhitung","deret"],3:["kuantitatif"],4:["cerita"],5:["silogisme","analitis"],6:["fig-serial","fig-analogi"],7:["@sim"],8:["@sim","@riwayat"]};
+let BANK={topik:[],soal:[]};
+// Bank soal dibaca dari JSON Arena; setelah termuat, tombol tiap minggu diperbarui dengan jumlah soal.
+fetch("latihan-tiu/data/bank-soal.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{BANK=d;
+  document.querySelectorAll(".wk").forEach(a=>{const g=a.querySelector(".gos");if(g)g.innerHTML=goLinks(+a.id.slice(1));});}).catch(()=>{});
+let arena={solved:{},tryouts:[]};
+try{arena=Object.assign(arena,JSON.parse(localStorage.getItem("arena-tiu-v1")||"{}"))}catch(e){}
+const AR="latihan-tiu/index.html#/";
+const goLinks=n=>(GO[n]||[]).map(id=>{
+  if(id==="@sim"){const t=arena.tryouts||[],l=t[t.length-1];return `<a class="go" href="${AR}simulasi">Simulasi TIU <small>${l?"terakhir "+l.skor+" poin":"belum pernah"}</small></a>`;}
+  if(id==="@riwayat")return `<a class="go" href="${AR}riwayat">Riwayat latihan</a>`;
+  const tp=BANK.topik.find(x=>x.id===id),all=BANK.soal.filter(s=>s.topik===id),d=all.filter(s=>arena.solved&&arena.solved[s.id]).length;
+  return `<a class="go" href="${AR}topik/${id}">Latihan ${tp?tp.nama:id} <small>${d}/${all.length} soal</small></a>`;}).join("");
+const KEY="roadmap-tiu-v1";
+let st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+document.getElementById("mix").innerHTML=MIX.map(([n,v,s])=>`<div class="bar"><b>${n}</b><i style="width:${v/15*100}%"></i><em>±${v} soal</em></div><div class="note" style="margin:-6px 0 8px 8.2em">${s}</div>`).join("");
+document.getElementById("weeks").innerHTML=W.map(w=>`<article class="wk" id="m${w.n}"><div class="wkh"><h3>Minggu ${w.n}: ${w.t}</h3><span>${w.d}</span></div><div>${w.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div><ul>${w.tasks.map((t,i)=>`<li><label><input type="checkbox" id="c${w.n}-${i}" data-k="${w.n}-${i}"><span>${t}</span></label></li>`).join("")}</ul><div class="tip">${w.tip}</div><div class="gos">${goLinks(w.n)}</div></article>`).join("");
+const track=document.getElementById("track");
+track.insertAdjacentHTML("beforeend",W.map(w=>`<button class="stop" type="button" data-w="${w.n}"><div class="dot">${w.n}</div><small>Minggu ${w.n}</small><strong>${w.t}</strong><span class="pct" id="p${w.n}">0/5</span></button>`).join("")+`<div class="flag"><div class="dot">SKD</div><small>Hari ujian</small><strong>TIU ≥ 80</strong></div>`);
+const render=()=>{
+  let all=0,done=0,fillTo=0;
+  W.forEach(w=>{const d=w.tasks.filter((_,i)=>st[w.n+"-"+i]).length;all+=w.tasks.length;done+=d;
+    document.getElementById("p"+w.n).textContent=d+"/"+w.tasks.length;
+    track.querySelector(`[data-w="${w.n}"]`).classList.toggle("done",d===w.tasks.length);
+    fillTo+=d/w.tasks.length;});
+  document.getElementById("pct").textContent=Math.round(done/all*100)+"%";
+  document.getElementById("fill").style.width=(fillTo/(W.length+.8))*100+"%";
+  document.querySelectorAll("input[data-k]").forEach(c=>c.checked=!!st[c.dataset.k]);
+};
+document.getElementById("weeks").addEventListener("change",e=>{const k=e.target.dataset.k;if(!k)return;if(e.target.checked)st[k]=1;else delete st[k];save();render();});
+track.addEventListener("click",e=>{const b=e.target.closest(".stop");if(!b)return;const el=document.getElementById("m"+b.dataset.w);document.querySelectorAll(".wk.on").forEach(x=>x.classList.remove("on"));el.classList.add("on");el.scrollIntoView({behavior:"smooth",block:"start"});});
+const rb=document.getElementById("reset"),rm=document.getElementById("rmsg");let armed=false;
+rb.addEventListener("click",()=>{if(!armed){armed=true;rb.classList.add("warn");rb.textContent="Yakin? Klik lagi untuk menghapus";rm.textContent="Semua centang akan dihapus.";setTimeout(()=>{if(armed){armed=false;rb.classList.remove("warn");rb.textContent="Reset progres";rm.textContent="Progres hanya tersimpan di perangkat ini.";}},4000);return;}
+  armed=false;st={};save();render();rb.classList.remove("warn");rb.textContent="Reset progres";rm.textContent="Progres sudah direset.";});
+render();
+}
+</script>
+</body>
+</html>
