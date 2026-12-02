@@ -61,6 +61,14 @@ for (const s of data.soal || []) {
   };
   if (s.contoh !== undefined) cekContoh("contoh", s.contoh);
   for (const f of ["ingat", "cepat"]) if (s[f] !== undefined && (!Array.isArray(s[f]) || s[f].some(x => typeof x !== "string" || !x))) errors.push(`${id}: ${f} harus berupa array teks`);
+  if (s.tabel !== undefined) {
+    if (!Array.isArray(s.tabel)) errors.push(`${id}: tabel harus berupa array`);
+    else s.tabel.forEach((t, i) => {
+      if (!t.judul || !Array.isArray(t.kolom) || !t.kolom.length || !Array.isArray(t.baris) || !t.baris.length) errors.push(`${id}: tabel[${i}] butuh judul, kolom, dan baris`);
+      else t.baris.forEach((b, j) => { if (!Array.isArray(b) || b.length !== t.kolom.length) errors.push(`${id}: tabel[${i}].baris[${j}] harus berisi ${t.kolom.length} sel`); });
+      if (t.catatan !== undefined && !Array.isArray(t.catatan)) errors.push(`${id}: tabel[${i}].catatan harus berupa array`);
+    });
+  }
   if (s.skd !== undefined) {
     const k = s.skd;
     if (!["sering", "cukup", "jarang", "dasar"].includes(k.frekuensi)) errors.push(`${id}: skd.frekuensi harus sering/cukup/jarang/dasar`);
@@ -72,6 +80,24 @@ for (const s of data.soal || []) {
   if (s.variasi !== undefined) {
     if (!Array.isArray(s.variasi)) errors.push(`${id}: variasi harus berupa array`);
     else s.variasi.forEach((v, i) => cekContoh(`variasi[${i}]`, v));
+  }
+  if (s.generator !== undefined) {
+    // Soal unlimited: generator harus dikenal dan 5.000 soal acaknya harus lolos cek ulang.
+    if (s.generator !== "persen") errors.push(`${id}: generator "${s.generator}" tidak dikenal`);
+    else if (!Array.isArray(s.tabel) || !s.tabel.length) errors.push(`${id}: generator persen butuh tabel[0]`);
+    else {
+      const G = require(path.join(__dirname, "..", "latihan-tiu", "gen-persen.js"));
+      const R = G.baris(s.tabel[0].baris);
+      if (R.length < 10) errors.push(`${id}: tabel persen hanya ${R.length} baris yang bisa dipakai generator`);
+      let seed = 1; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      try {
+        for (let i = 0; i < 5000; i++) { const q = G.buat(R, rnd), e = G.cek(q); if (e.length) { errors.push(`${id}: generator: ${q.teks} → ${e.join(", ")}`); break; } }
+      } catch (e) { errors.push(`${id}: ${e.message}`); }
+    }
+  }
+  if (s.kuisTabel !== undefined) {
+    if (!Array.isArray(s.kuisTabel)) errors.push(`${id}: kuisTabel harus berupa array`);
+    else s.kuisTabel.forEach((v, i) => cekContoh(`kuisTabel[${i}]`, v));
   }
 }
 

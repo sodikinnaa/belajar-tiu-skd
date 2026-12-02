@@ -33,7 +33,7 @@ const byId = Object.fromEntries(D.soal.map(s => [s.id, s]));
 const topikById = Object.fromEntries(D.topik.map(t => [t.id, t]));
 
 // ---------- state ----------
-const fresh = () => ({ solved: {}, attempts: {}, unlocked: {}, subs: [], days: [], tryouts: [], active: null, variasi: {} });
+const fresh = () => ({ solved: {}, attempts: {}, unlocked: {}, subs: [], days: [], tryouts: [], active: null, variasi: {}, unlimited: {} });
 let st;
 try { st = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { st = fresh(); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -66,10 +66,15 @@ function bahas(s) {
   // Opsional: ingat[] (cara mengingat, ramah pemula) dan cepat[] (trik lebih cepat).
   if (s.ingat && s.ingat.length) h += `<h4>🧠 Cara gampang mengingat</h4><ul class="trik ingat">${s.ingat.map(x => `<li>${x}</li>`).join("")}</ul>`;
   if (s.cepat && s.cepat.length) h += `<h4>⚡ Trik lebih cepat</h4><ul class="trik">${s.cepat.map(x => `<li>${x}</li>`).join("")}</ul>`;
+  if (s.tabel && s.tabel.length) h += tabel(s);
   if (s.jebakan) h += `<h4>Jebakan di opsi</h4><p>${s.jebakan}</p>`;
   if (s.tips) h += `<h4>Cek &amp; tips</h4><p>${s.tips}</p>`;
   if (s.konsep) h += `</div>`;
   return h;
+}
+// Opsional: tabel[{ judul, kolom[], baris[][], catatan[] }]: tabel hafalan lengkap di pembahasan.
+function tabel(s) {
+  return s.tabel.map(t => `<h4>📋 ${t.judul}</h4><div class="scroll"><table class="tbl hafal"><tr>${t.kolom.map(k => `<th>${k}</th>`).join("")}</tr>${t.baris.map(b => `<tr>${b.map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>${(t.catatan || []).length ? `<ul class="tcat">${t.catatan.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}`).join("");
 }
 function video(s) {
   const k = s.cari || topikById[s.topik].cari || "TIU CPNS";
@@ -182,9 +187,11 @@ function topik(id) {
 
 // ---------- halaman soal ----------
 let tab = "soal", pilih = null, hasil = null, confirmUnlock = false, varPick = {}, varReset = false, varIdx = 0;
-// Tab "Soal lain": satu soal per layar, pindah dengan tombol atau nomor soal.
-function soalLain(s) {
-  const V = s.variasi, R = st.variasi[s.id] || {}, done = Object.keys(R).length, ok = Object.values(R).filter(r => r.ok).length;
+// Tab "Soal lain" & "Kuis tabel": satu soal per layar, pindah dengan tombol atau nomor soal.
+// Opsional kuisTabel[] (bentuk sama dengan variasi): kuis pilihan ganda hafalan tabel, hasil disimpan di st.variasi["<id>:tabel"].
+const kuisOf = (s, t) => t === "kuis" && s.kuisTabel ? { V: s.kuisTabel, key: s.id + ":tabel" } : t === "lain" && s.variasi ? { V: s.variasi, key: s.id } : null;
+function soalLain(s, V, key) {
+  const R = st.variasi[key] || {}, done = Object.keys(R).length, ok = Object.values(R).filter(r => r.ok).length;
   const n = Math.min(varIdx, V.length - 1), v = V[n], r = R[n], last = n === V.length - 1;
   return `<div class="vsum"><span><b class="ok-t">${ok} benar</b> dari ${done} dijawab · ${V.length - done} tersisa</span>
       ${done ? `<button class="btn ${varReset ? "warn" : "ghost"}" id="vreset">${varReset ? "Yakin? Klik lagi" : "Ulangi semua"}</button>` : ""}</div>
@@ -198,11 +205,32 @@ function soalLain(s) {
         : `<label class="opt ${varPick[n] === k ? "sel" : ""}"><input type="radio" name="v${n}" data-v="${n}" value="${k}" ${varPick[n] === k ? "checked" : ""}><span class="k">${HURUF[k]}</span><span>${o}</span></label>`).join("")}</div>
       ${r ? `<p style="margin:0"><b>Jawaban: ${HURUF[v.jawab]}</b>${r.ok ? "" : ` · jawaban Anda ${HURUF[r.pilih]}`}</p><div class="det"><h4>Pembahasan</h4><ol>${v.langkah.map(x => `<li>${x}</li>`).join("")}</ol></div>`
           : ""}</div>
+    ${s.tabel && s.tabel.length && (tab !== "kuis" || done === V.length) ? `<details class="det vtab"><summary>📋 Lihat ${s.tabel[0].judul.toLowerCase()}</summary>${tabel(s)}</details>` : ""}
     ${last && done === V.length ? `<div class="msg ok">Selesai! Skor Anda <b>${ok}/${V.length}</b>. ${ok === V.length ? "Sempurna." : "Klik nomor merah untuk melihat lagi soal yang salah."}</div>` : ""}`;
+}
+// Tab "Soal unlimited": soal dibuat kode tanpa batas. Field opsional generator: "persen" (memakai tabel[0] soal itu).
+// Kunci dihitung dan dicek ulang di gen-persen.js; soal yang gagal dicek tidak pernah ditampilkan.
+const GEN = { persen: s => GenPersen.buat(GenPersen.baris(s.tabel[0].baris)) };
+const hasGen = s => !!(s.generator && GEN[s.generator] && typeof GenPersen !== "undefined");
+let genQ = null, genPick = null, genRes = null, genReset = false;
+function soalUnlimited(s) {
+  if (!genQ) genQ = GEN[s.generator](s);
+  const U = st.unlimited[s.id] || { benar: 0, total: 0, beruntun: 0, rekor: 0 }, q = genQ, r = genRes;
+  return `<p class="muted" style="margin:0 0 12px">Soal persen dibuat otomatis tanpa batas: mencari bagian, persentase, keseluruhan, persen gabungan, dan naik/turun harga. Kunci dihitung kode lalu dicek ulang dengan cara kedua sebelum soal tampil.</p>
+    <div class="vsum"><span><b class="ok-t">${U.benar} benar</b> dari ${U.total} · beruntun ${U.beruntun} · rekor ${U.rekor}</span>
+      ${U.total ? `<button class="btn ${genReset ? "warn" : "ghost"}" id="greset">${genReset ? "Yakin? Klik lagi" : "Reset skor"}</button>` : ""}</div>
+    <div class="vq"><div class="vh">${r ? (r.ok ? `<b class="ok-t">✓ Benar</b>` : `<b class="bad-t">✗ Salah</b>`) : `<span class="muted">${q.jenis}</span>`}
+      <span class="vbtn">${r ? "" : `<button class="btn" id="gcek" ${genPick === null ? "disabled" : ""}>Cek jawaban</button>`}<button class="btn ${r ? "" : "ghost"}" id="gnext">${r ? "Soal baru →" : "Lewati →"}</button></span></div>
+      <div class="qtext">${q.teks}</div>
+      <div class="opts">${q.opsi.map((o, k) => r
+        ? `<div class="opt ${k === q.jawab ? "right" : k === r.pilih ? "wrong" : ""}"><span class="k">${HURUF[k]}</span><span>${o}</span></div>`
+        : `<label class="opt ${genPick === k ? "sel" : ""}"><input type="radio" name="g" value="${k}" ${genPick === k ? "checked" : ""}><span class="k">${HURUF[k]}</span><span>${o}</span></label>`).join("")}</div>
+      ${r ? `<p style="margin:0"><b>Jawaban: ${HURUF[q.jawab]}</b>${r.ok ? "" : ` · jawaban Anda ${HURUF[r.pilih]}`}</p><div class="det"><h4>Pembahasan</h4><ol>${q.langkah.map(x => `<li>${x}</li>`).join("")}</ol></div>` : ""}</div>
+    ${s.tabel && s.tabel.length ? `<details class="det vtab"><summary>📋 Lihat ${s.tabel[0].judul.toLowerCase()}</summary>${tabel(s)}</details>` : ""}`;
 }
 function soal(id, reset) {
   const s = byId[id]; if (!s) return notFound();
-  if (reset) { tab = "soal"; pilih = null; hasil = null; confirmUnlock = false; varPick = {}; varReset = false; varIdx = 0; }
+  if (reset) { tab = "soal"; pilih = null; hasil = null; confirmUnlock = false; varPick = {}; varReset = false; varIdx = 0; genQ = null; genPick = null; genRes = null; genReset = false; }
   const t = topikById[s.topik], sib = soalTopik(s.topik), i = sib.indexOf(s);
   const sv = st.solved[s.id], at = st.attempts[s.id] || 0;
   const canSee = sv || st.unlocked[s.id];
@@ -221,8 +249,11 @@ function soal(id, reset) {
     body = canSee ? `<p><b>Jawaban: ${HURUF[s.jawab]}</b></p>${bahas(s)}${video(s)}${serupa(s)}`
       : `<div class="lock"><h3>Pembahasan terkunci</h3><p class="muted">Terbuka otomatis setelah jawaban Anda benar.<br>Membukanya sekarang membuat poin soal ini menjadi 0.</p>
         <button class="btn ${confirmUnlock ? "warn" : "ghost"}" id="unlock">${confirmUnlock ? "Yakin, buka pembahasan" : "Buka pembahasan"}</button></div>`;
-  } else if (tab === "lain" && s.variasi) {
-    body = soalLain(s);
+  } else if (kuisOf(s, tab)) {
+    const q = kuisOf(s, tab);
+    body = (tab === "kuis" ? `<p class="muted" style="margin:0 0 12px">Uji hafalan tabel persen lengkap: pecahan, desimal, cara cepat, dan contoh dari 240. Tabelnya bisa dilihat lagi setelah semua soal dijawab.</p>` : "") + soalLain(s, q.V, q.key);
+  } else if (tab === "gen" && hasGen(s)) {
+    body = soalUnlimited(s);
   } else if (tab === "skd" && s.skd) {
     body = infoSkd(s);
   } else {
@@ -235,9 +266,9 @@ function soal(id, reset) {
     <h1>${s.judul}</h1>
     <div class="prob">
       <div class="card">
-        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button><button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button>${s.variasi ? `<button data-t="lain" class="${tab === "lain" ? "on" : ""}">Soal lain (${s.variasi.length})</button>` : ""}${s.skd ? `<button data-t="skd" class="hl ${tab === "skd" ? "on" : ""}"><span>★ Info SKD</span></button>` : ""}</div>
+        <div class="tabs"><button data-t="soal" class="${tab === "soal" ? "on" : ""}">Soal</button>${s.kuisTabel ? `<button data-t="kuis" class="${tab === "kuis" ? "on" : ""}">Kuis tabel (${s.kuisTabel.length})</button>` : ""}${hasGen(s) ? `<button data-t="gen" class="${tab === "gen" ? "on" : ""}">Soal unlimited ∞</button>` : ""}<button data-t="bahas" class="${tab === "bahas" ? "on" : ""}">Pembahasan${canSee ? "" : " 🔒"}</button><button data-t="riwayat" class="${tab === "riwayat" ? "on" : ""}">Jawaban saya (${mySubs.length})</button>${s.variasi ? `<button data-t="lain" class="${tab === "lain" ? "on" : ""}">Soal lain (${s.variasi.length})</button>` : ""}${s.skd ? `<button data-t="skd" class="hl ${tab === "skd" ? "on" : ""}"><span>★ Info SKD</span></button>` : ""}</div>
         ${body}
-        <div class="nav2" ${tab === "lain" && s.variasi ? "hidden" : ""}>${i > 0 ? `<a class="btn ghost" href="#/soal/${sib[i - 1].id}">← Sebelumnya</a>` : "<span></span>"}${i < sib.length - 1 ? `<a class="btn ghost" href="#/soal/${sib[i + 1].id}">Berikutnya →</a>` : `<a class="btn ghost" href="#/topik/${t.id}">Kembali ke daftar</a>`}</div>
+        <div class="nav2" ${kuisOf(s, tab) || tab === "gen" ? "hidden" : ""}>${i > 0 ? `<a class="btn ghost" href="#/soal/${sib[i - 1].id}">← Sebelumnya</a>` : "<span></span>"}${i < sib.length - 1 ? `<a class="btn ghost" href="#/soal/${sib[i + 1].id}">Berikutnya →</a>` : `<a class="btn ghost" href="#/topik/${t.id}">Kembali ke daftar</a>`}</div>
       </div>
       <aside class="side">
         <div class="card"><div class="kv"><span>Level</span>${lvl(s.level)}</div><div class="kv"><span>Topik</span><b>${t.nama}</b></div>${s.skd ? `<div class="kv"><span>Peluang di SKD</span>${freq(s.skd.frekuensi)}</div>` : ""}
@@ -246,25 +277,43 @@ function soal(id, reset) {
         <div class="card"><h3>Progres topik</h3><p class="muted" style="margin:6px 0 10px">${solvedIn(t.id)}/${sib.length} soal · <span class="stars">${stars(solvedIn(t.id), sib.length)}</span></p><div class="bar"><i style="width:${solvedIn(t.id) / sib.length * 100}%"></i></div></div>
       </aside>
     </div>`;
-  app.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { tab = b.dataset.t; soal(id); });
+  app.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { if (tab !== b.dataset.t) { varPick = {}; varReset = false; varIdx = 0; } tab = b.dataset.t; soal(id); });
+  const KQ = kuisOf(s, tab);
+  // Tab "Soal unlimited": cek jawaban, simpan skor, lanjut otomatis jika benar.
+  app.querySelectorAll("input[name=g]").forEach(r => r.onchange = () => { genPick = +r.value; soal(id); });
+  const gNew = () => { genQ = null; genPick = null; genRes = null; genReset = false; soal(id); };
+  const gc = document.getElementById("gcek");
+  if (gc) gc.onclick = () => {
+    const ok = genPick === genQ.jawab, U = st.unlimited[s.id] = st.unlimited[s.id] || { benar: 0, total: 0, beruntun: 0, rekor: 0 };
+    U.total++; if (ok) { U.benar++; U.beruntun++; U.rekor = Math.max(U.rekor, U.beruntun); } else U.beruntun = 0;
+    genRes = { ok, pilih: genPick };
+    if (!st.days.includes(today())) st.days.push(today());
+    save(); soal(id);
+    const q = genQ, hash = location.hash;
+    if (ok) setTimeout(() => { if (location.hash === hash && tab === "gen" && genQ === q) gNew(); }, 900);
+  };
+  const gn = document.getElementById("gnext");
+  if (gn) gn.onclick = gNew;
+  const gr = document.getElementById("greset");
+  if (gr) gr.onclick = () => { if (!genReset) { genReset = true; return soal(id); } delete st.unlimited[s.id]; genReset = false; save(); soal(id); };
   // Tab "Soal lain": pilih jawaban, cek per soal, reset semua.
   app.querySelectorAll("input[data-v]").forEach(r => r.onchange = () => { varPick[r.dataset.v] = +r.value; soal(id); });
   app.querySelectorAll("button[data-cek]").forEach(b => b.onclick = () => {
-    const n = +b.dataset.cek, v = s.variasi[n], p = varPick[n];
-    const R = st.variasi[s.id] = st.variasi[s.id] || {};
+    const n = +b.dataset.cek, v = KQ.V[n], p = varPick[n], t0 = tab;
+    const R = st.variasi[KQ.key] = st.variasi[KQ.key] || {};
     R[n] = { pilih: p, ok: p === v.jawab };
     if (!st.days.includes(today())) st.days.push(today());
     save(); soal(id);
     // Jawaban benar: tampilkan "✓ Benar" sebentar, lalu lompat ke soal berikutnya yang belum dijawab.
     // Jawaban salah tetap di tempat agar pembahasannya bisa dibaca.
     if (!R[n].ok) return;
-    const order = [...Array(s.variasi.length).keys()], nx = order.slice(n + 1).concat(order.slice(0, n)).find(k => !R[k]);
+    const order = [...Array(KQ.V.length).keys()], nx = order.slice(n + 1).concat(order.slice(0, n)).find(k => !R[k]);
     if (nx === undefined) return;
     const hash = location.hash;
-    setTimeout(() => { if (location.hash === hash && tab === "lain" && varIdx === n) goVar(nx); }, 800);
+    setTimeout(() => { if (location.hash === hash && tab === t0 && varIdx === n) goVar(nx); }, 800);
   });
   const vr = document.getElementById("vreset");
-  if (vr) vr.onclick = () => { if (!varReset) { varReset = true; return soal(id); } delete st.variasi[s.id]; varPick = {}; varReset = false; varIdx = 0; save(); soal(id); };
+  if (vr) vr.onclick = () => { if (!varReset) { varReset = true; return soal(id); } delete st.variasi[KQ.key]; varPick = {}; varReset = false; varIdx = 0; save(); soal(id); };
   const goVar = k => { varIdx = k; varReset = false; soal(id); const c = app.querySelector(".prob .card"); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: "start" }); };
   app.querySelectorAll("button[data-vi]").forEach(b => b.onclick = () => goVar(+b.dataset.vi));
   const vp = document.getElementById("vprev"), vn = document.getElementById("vnext");

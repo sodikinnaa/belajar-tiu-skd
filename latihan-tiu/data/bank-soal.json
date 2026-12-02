@@ -574,6 +574,555 @@
       "topik": "berhitung",
       "level": "mudah",
       "judul": "Persen cepat",
+      "ingat": [
+        "<b>12,5% = 1/8 = sepotong pizza.</b> Pizza biasanya dipotong 8, jadi 12,5% artinya ambil 1 potong dari 8.",
+        "<b>25% = 1/4 = uang Rp25.000 dari Rp100.000.</b> Empat lembar 25 ribu jadi 100 ribu.",
+        "<b>20% = 1/5 = jari satu tangan.</b> 1 jari dari 5 jari = 20%.",
+        "<b>5% = setengah dari 10%.</b> Hitung 10% dulu (geser koma), lalu bagi 2."
+      ],
+      "cepat": [
+        "<b>10% = geser koma satu langkah ke kiri:</b> 10% × 480 = 48. Dari sini 5% = 24, 20% = 96, 2,5% = 12.",
+        "<b>12,5% = bagi 2 tiga kali:</b> 480 → 240 → 120 → 60. Lebih mudah daripada langsung bagi 8.",
+        "<b>Coret cepat:</b> jawaban x% selalu lebih kecil dari angkanya kalau x &lt; 100. Opsi 10% (misalnya 48) sering dipasang sebagai jebakan."
+      ],
+      "variasi": [
+        {
+          "teks": "50% × 40 = ...",
+          "opsi": [
+            "8",
+            "10",
+            "20",
+            "24",
+            "28"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "50% = <b>1/2</b>.",
+            "40 : 2 = <b>20</b>.",
+            "Cek: 20 × 2 = 40 ✓."
+          ]
+        },
+        {
+          "teks": "25% × 68 = ...",
+          "opsi": [
+            "11",
+            "14",
+            "17",
+            "20",
+            "34"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "25% = <b>1/4</b>.",
+            "68 : 4 = <b>17</b>.",
+            "Cek: 17 × 4 = 68 ✓."
+          ]
+        },
+        {
+          "teks": "20% × 85 = ...",
+          "opsi": [
+            "17",
+            "20",
+            "23",
+            "26",
+            "29"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "20% = <b>1/5</b>.",
+            "85 : 5 = <b>17</b>.",
+            "Cek: 17 × 5 = 85 ✓."
+          ]
+        },
+        {
+          "teks": "12,5% × 136 = ...",
+          "opsi": [
+            "11",
+            "14",
+            "17",
+            "34",
+            "68"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "12,5% = <b>1/8</b>.",
+            "136 : 8 = <b>17</b>.",
+            "Cek: 17 × 8 = 136 ✓."
+          ]
+        },
+        {
+          "teks": "10% × 100 = ...",
+          "opsi": [
+            "4",
+            "5",
+            "6",
+            "8",
+            "10"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "10% = <b>1/10</b>.",
+            "100 : 10 = <b>10</b>.",
+            "Cek: 10% cukup geser koma satu langkah ke kiri ✓."
+          ]
+        },
+        {
+          "teks": "5% × 240 = ...",
+          "opsi": [
+            "10",
+            "12",
+            "24",
+            "30",
+            "48"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "5% = <b>1/20</b>.",
+            "240 : 20 = <b>12</b>.",
+            "Cek: 12 × 20 = 240 ✓."
+          ]
+        },
+        {
+          "teks": "50% × 48 = ...",
+          "opsi": [
+            "6",
+            "12",
+            "19",
+            "24",
+            "29"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "50% = <b>1/2</b>.",
+            "48 : 2 = <b>24</b>.",
+            "Cek: 24 × 2 = 48 ✓."
+          ]
+        },
+        {
+          "teks": "25% × 92 = ...",
+          "opsi": [
+            "23",
+            "28",
+            "33",
+            "38",
+            "46"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "25% = <b>1/4</b>.",
+            "92 : 4 = <b>23</b>.",
+            "Cek: 23 × 4 = 92 ✓."
+          ]
+        },
+        {
+          "teks": "20% × 90 = ...",
+          "opsi": [
+            "6",
+            "9",
+            "10",
+            "14",
+            "18"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "20% = <b>1/5</b>.",
+            "90 : 5 = <b>18</b>.",
+            "Cek: 18 × 5 = 90 ✓."
+          ]
+        },
+        {
+          "teks": "12,5% × 104 = ...",
+          "opsi": [
+            "10",
+            "13",
+            "16",
+            "26",
+            "52"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "12,5% = <b>1/8</b>.",
+            "104 : 8 = <b>13</b>.",
+            "Cek: 13 × 8 = 104 ✓."
+          ]
+        },
+        {
+          "teks": "10% × 230 = ...",
+          "opsi": [
+            "8",
+            "13",
+            "18",
+            "23",
+            "46"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "10% = <b>1/10</b>.",
+            "230 : 10 = <b>23</b>.",
+            "Cek: 10% cukup geser koma satu langkah ke kiri ✓."
+          ]
+        },
+        {
+          "teks": "5% × 120 = ...",
+          "opsi": [
+            "4",
+            "5",
+            "6",
+            "12",
+            "15"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "5% = <b>1/20</b>.",
+            "120 : 20 = <b>6</b>.",
+            "Cek: 6 × 20 = 120 ✓."
+          ]
+        },
+        {
+          "teks": "50% × 46 = ...",
+          "opsi": [
+            "18",
+            "23",
+            "28",
+            "33",
+            "38"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "50% = <b>1/2</b>.",
+            "46 : 2 = <b>23</b>.",
+            "Cek: 23 × 2 = 46 ✓."
+          ]
+        },
+        {
+          "teks": "25% × 84 = ...",
+          "opsi": [
+            "9",
+            "13",
+            "17",
+            "21",
+            "42"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "25% = <b>1/4</b>.",
+            "84 : 4 = <b>21</b>.",
+            "Cek: 21 × 4 = 84 ✓."
+          ]
+        },
+        {
+          "teks": "20% × 110 = ...",
+          "opsi": [
+            "22",
+            "26",
+            "30",
+            "34",
+            "55"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "20% = <b>1/5</b>.",
+            "110 : 5 = <b>22</b>.",
+            "Cek: 22 × 5 = 110 ✓."
+          ]
+        },
+        {
+          "teks": "12,5% × 184 = ...",
+          "opsi": [
+            "23",
+            "28",
+            "33",
+            "46",
+            "92"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "12,5% = <b>1/8</b>.",
+            "184 : 8 = <b>23</b>.",
+            "Cek: 23 × 8 = 184 ✓."
+          ]
+        },
+        {
+          "teks": "10% × 180 = ...",
+          "opsi": [
+            "9",
+            "10",
+            "14",
+            "18",
+            "36"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "10% = <b>1/10</b>.",
+            "180 : 10 = <b>18</b>.",
+            "Cek: 10% cukup geser koma satu langkah ke kiri ✓."
+          ]
+        },
+        {
+          "teks": "5% × 220 = ...",
+          "opsi": [
+            "9",
+            "11",
+            "22",
+            "44",
+            "55"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "5% = <b>1/20</b>.",
+            "220 : 20 = <b>11</b>.",
+            "Cek: 11 × 20 = 220 ✓."
+          ]
+        },
+        {
+          "teks": "50% × 42 = ...",
+          "opsi": [
+            "5",
+            "9",
+            "13",
+            "17",
+            "21"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "50% = <b>1/2</b>.",
+            "42 : 2 = <b>21</b>.",
+            "Cek: 21 × 2 = 42 ✓."
+          ]
+        },
+        {
+          "teks": "25% × 44 = ...",
+          "opsi": [
+            "3",
+            "5",
+            "7",
+            "9",
+            "11"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "25% = <b>1/4</b>.",
+            "44 : 4 = <b>11</b>.",
+            "Cek: 11 × 4 = 44 ✓."
+          ]
+        }
+      ],
+      "generator": "persen",
+      "kuisTabel": [
+        {"teks":"Desimal 0,75 sama dengan ...","opsi":["75%","80%","62,5%","66⅔%","87,5%"],"jawab":0,"langkah":["75% = <b>3/4</b> = 0,75 (desimal).","Cara cepat: angka − 25%.","Contoh: 75% dari 240 = <b>180</b>."]},
+        {"teks":"Pecahan 3/20 sama dengan ...","opsi":["10%","12,5%","25%","15%","20%"],"jawab":3,"langkah":["15% = <b>3/20</b> = 0,15 (desimal).","Cara cepat: 10% + 5%.","Contoh: 15% dari 240 = <b>36</b>."]},
+        {"teks":"Desimal 1,25 sama dengan ...","opsi":["87,5%","90%","125%","100%","150%"],"jawab":2,"langkah":["125% = <b>5/4</b> = 1,25 (desimal).","Cara cepat: angka + 25%.","Contoh: 125% dari 240 = <b>300</b>."]},
+        {"teks":"Desimal 0,4 sama dengan ...","opsi":["50%","60%","37,5%","33⅓%","40%"],"jawab":4,"langkah":["40% = <b>2/5</b> = 0,4 (desimal).","Cara cepat: 10% × 4.","Contoh: 40% dari 240 = <b>96</b>."]},
+        {"teks":"Pecahan 3/8 sama dengan ...","opsi":["37,5%","33⅓%","30%","50%","40%"],"jawab":0,"langkah":["37,5% = <b>3/8</b> = 0,375 (desimal).","Cara cepat: : 8 lalu × 3.","Contoh: 37,5% dari 240 = <b>90</b>."]},
+        {"teks":"Cara cepat menghitung 30% dari suatu angka adalah ...","opsi":["10% × 3","bagi 2 dua kali (: 4)",": 3","10% × 2",": 8 lalu × 3"],"jawab":0,"langkah":["30% = <b>3/10</b> = 0,3 (desimal).","Cara cepat: 10% × 3.","Contoh: 30% dari 240 = <b>72</b>."]},
+        {"teks":"1% = ... (dalam pecahan paling sederhana)","opsi":["1/40","1/50","1/100","1/20","1/10"],"jawab":2,"langkah":["1% = <b>1/100</b> = 0,01 (desimal).","Cara cepat: geser koma 2 langkah ke kiri.","Contoh: 1% dari 240 = <b>2,4</b>."]},
+        {"teks":"Cara cepat menghitung 10% dari suatu angka adalah ...","opsi":["geser koma 1 langkah ke kiri","10% : 2","bagi 2 tiga kali (: 8)","10% : 4","10% + 5%"],"jawab":0,"langkah":["10% = <b>1/10</b> = 0,1 (desimal).","Cara cepat: geser koma 1 langkah ke kiri.","Contoh: 10% dari 240 = <b>24</b>."]},
+        {"teks":"62,5% = ... (dalam pecahan paling sederhana)","opsi":["3/4","2/3","1/2","5/8","3/5"],"jawab":3,"langkah":["62,5% = <b>5/8</b> = 0,625 (desimal).","Cara cepat: : 8 lalu × 5.","Contoh: 62,5% dari 240 = <b>150</b>."]},
+        {"teks":"Cara cepat menghitung 60% dari suatu angka adalah ...","opsi":["10% × 4",": 8 lalu × 5",": 2",": 3 lalu × 2","10% × 6"],"jawab":4,"langkah":["60% = <b>3/5</b> = 0,6 (desimal).","Cara cepat: 10% × 6.","Contoh: 60% dari 240 = <b>144</b>."]},
+        {"teks":"90% = ... (dalam pecahan paling sederhana)","opsi":["5/4","4/5","7/8","9/10","1"],"jawab":3,"langkah":["90% = <b>9/10</b> = 0,9 (desimal).","Cara cepat: angka − 10%.","Contoh: 90% dari 240 = <b>216</b>."]},
+        {"teks":"12,5% = ... (dalam pecahan paling sederhana)","opsi":["1/5","1/8","1/10","3/20","1/20"],"jawab":1,"langkah":["12,5% = <b>1/8</b> = 0,125 (desimal).","Cara cepat: bagi 2 tiga kali (: 8).","Contoh: 12,5% dari 240 = <b>30</b>."]},
+        {"teks":"150% dari 240 = ...","opsi":["240","216","210","360","300"],"jawab":3,"langkah":["150% = <b>3/2</b> = 1,5 (desimal).","Cara cepat: angka + 50%.","Contoh: 150% dari 240 = <b>360</b>."]},
+        {"teks":"Desimal 0,025 sama dengan ...","opsi":["2%","2,5%","1%","5%","10%"],"jawab":1,"langkah":["2,5% = <b>1/40</b> = 0,025 (desimal).","Cara cepat: 10% : 4.","Contoh: 2,5% dari 240 = <b>6</b>."]},
+        {"teks":"50% dari 240 = ...","opsi":["96","150","144","120","90"],"jawab":3,"langkah":["50% = <b>1/2</b> = 0,5 (desimal).","Cara cepat: : 2.","Contoh: 50% dari 240 = <b>120</b>."]},
+        {"teks":"25% dari 240 = ...","opsi":["48","80","60","72","36"],"jawab":2,"langkah":["25% = <b>1/4</b> = 0,25 (desimal).","Cara cepat: bagi 2 dua kali (: 4).","Contoh: 25% dari 240 = <b>60</b>."]},
+        {"teks":"Pecahan 2/3 sama dengan ...","opsi":["62,5%","80%","66⅔%","60%","75%"],"jawab":2,"langkah":["66⅔% = <b>2/3</b> = 0,666… (desimal).","Cara cepat: : 3 lalu × 2.","Contoh: 66⅔% dari 240 = <b>160</b>."]},
+        {"teks":"Pecahan 1 sama dengan ...","opsi":["100%","90%","150%","125%","87,5%"],"jawab":0,"langkah":["100% = <b>1</b> = 1 (desimal).","Cara cepat: angkanya sendiri.","Contoh: 100% dari 240 = <b>240</b>."]},
+        {"teks":"80% dari 240 = ...","opsi":["210","160","192","216","180"],"jawab":2,"langkah":["80% = <b>4/5</b> = 0,8 (desimal).","Cara cepat: angka − 20%.","Contoh: 80% dari 240 = <b>192</b>."]},
+        {"teks":"Desimal 0,2 sama dengan ...","opsi":["15%","20%","30%","25%","12,5%"],"jawab":1,"langkah":["20% = <b>1/5</b> = 0,2 (desimal).","Cara cepat: 10% × 2.","Contoh: 20% dari 240 = <b>48</b>."]},
+        {"teks":"Cara cepat menghitung 87,5% dari suatu angka adalah ...","opsi":["angka − 10%","angka − 12,5%","angkanya sendiri","angka − 20%","angka − 25%"],"jawab":1,"langkah":["87,5% = <b>7/8</b> = 0,875 (desimal).","Cara cepat: angka − 12,5%.","Contoh: 87,5% dari 240 = <b>210</b>."]},
+        {"teks":"Pecahan 1/50 sama dengan ...","opsi":["5%","1%","2,5%","10%","2%"],"jawab":4,"langkah":["2% = <b>1/50</b> = 0,02 (desimal).","Cara cepat: 1% × 2.","Contoh: 2% dari 240 = <b>4,8</b>."]},
+        {"teks":"5% dari 240 = ...","opsi":["4,8","6","30","12","24"],"jawab":3,"langkah":["5% = <b>1/20</b> = 0,05 (desimal).","Cara cepat: 10% : 2.","Contoh: 5% dari 240 = <b>12</b>."]},
+        {"teks":"33⅓% = ... (dalam pecahan paling sederhana)","opsi":["1/3","2/5","3/8","3/10","1/4"],"jawab":0,"langkah":["33⅓% = <b>1/3</b> = 0,333… (desimal).","Cara cepat: : 3.","Contoh: 33⅓% dari 240 = <b>80</b>."]}
+      ],
+      "tabel": [
+        {
+          "judul": "Tabel persen lengkap",
+          "kolom": [
+            "Persen",
+            "Pecahan",
+            "Desimal",
+            "Cara cepat",
+            "Contoh: dari 240"
+          ],
+          "baris": [
+            [
+              "1%",
+              "1/100",
+              "0,01",
+              "geser koma 2 langkah ke kiri",
+              "2,4"
+            ],
+            [
+              "2%",
+              "1/50",
+              "0,02",
+              "1% × 2",
+              "4,8"
+            ],
+            [
+              "2,5%",
+              "1/40",
+              "0,025",
+              "10% : 4",
+              "6"
+            ],
+            [
+              "5%",
+              "1/20",
+              "0,05",
+              "10% : 2",
+              "12"
+            ],
+            [
+              "10%",
+              "1/10",
+              "0,1",
+              "geser koma 1 langkah ke kiri",
+              "24"
+            ],
+            [
+              "12,5%",
+              "1/8",
+              "0,125",
+              "bagi 2 tiga kali (: 8)",
+              "30"
+            ],
+            [
+              "15%",
+              "3/20",
+              "0,15",
+              "10% + 5%",
+              "36"
+            ],
+            [
+              "20%",
+              "1/5",
+              "0,2",
+              "10% × 2",
+              "48"
+            ],
+            [
+              "25%",
+              "1/4",
+              "0,25",
+              "bagi 2 dua kali (: 4)",
+              "60"
+            ],
+            [
+              "30%",
+              "3/10",
+              "0,3",
+              "10% × 3",
+              "72"
+            ],
+            [
+              "33⅓%",
+              "1/3",
+              "0,333…",
+              ": 3",
+              "80"
+            ],
+            [
+              "37,5%",
+              "3/8",
+              "0,375",
+              ": 8 lalu × 3",
+              "90"
+            ],
+            [
+              "40%",
+              "2/5",
+              "0,4",
+              "10% × 4",
+              "96"
+            ],
+            [
+              "50%",
+              "1/2",
+              "0,5",
+              ": 2",
+              "120"
+            ],
+            [
+              "60%",
+              "3/5",
+              "0,6",
+              "10% × 6",
+              "144"
+            ],
+            [
+              "62,5%",
+              "5/8",
+              "0,625",
+              ": 8 lalu × 5",
+              "150"
+            ],
+            [
+              "66⅔%",
+              "2/3",
+              "0,666…",
+              ": 3 lalu × 2",
+              "160"
+            ],
+            [
+              "75%",
+              "3/4",
+              "0,75",
+              "angka − 25%",
+              "180"
+            ],
+            [
+              "80%",
+              "4/5",
+              "0,8",
+              "angka − 20%",
+              "192"
+            ],
+            [
+              "87,5%",
+              "7/8",
+              "0,875",
+              "angka − 12,5%",
+              "210"
+            ],
+            [
+              "90%",
+              "9/10",
+              "0,9",
+              "angka − 10%",
+              "216"
+            ],
+            [
+              "100%",
+              "1",
+              "1",
+              "angkanya sendiri",
+              "240"
+            ],
+            [
+              "125%",
+              "5/4",
+              "1,25",
+              "angka + 25%",
+              "300"
+            ],
+            [
+              "150%",
+              "3/2",
+              "1,5",
+              "angka + 50%",
+              "360"
+            ]
+          ],
+          "catatan": [
+            "<b>Persen</b> artinya \"per seratus\": 5% = 5/100. <b>Persentase</b> adalah besarnya suatu bagian dibanding keseluruhan, dinyatakan dalam persen.",
+            "Rumus persentase: <b>bagian : keseluruhan × 100%</b>. Contoh: 30 dari 240 → 30 : 240 × 100% = 12,5%.",
+            "Mencari bagian: <b>persen × keseluruhan</b>. Contoh: 5% × 240 → 10% = 24, lalu bagi 2 = <b>12</b>.",
+            "Mencari keseluruhan: <b>bagian : persen</b>. Contoh: 25% dari suatu angka = 60 → angkanya 60 × 4 = 240.",
+            "Kalau persennya tidak ada di tabel, pecah jadi persen yang ada: 35% = 25% + 10%, 45% = 50% − 5%, 17,5% = 12,5% + 5%."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"sering","ringkas":"Persen dari suatu bilangan sering keluar di berhitung. Persen istimewa seperti 12,5% dipakai agar bisa diubah ke pecahan.","bentuk":["12,5% × 480 = 1/8 × 480","Persen + pecahan dalam satu soal","Persen di soal cerita (diskon, untung)"],"tips":["Hafal: 12,5% = 1/8, 25% = 1/4, 20% = 1/5.","Bagi dulu, baru kali, agar angka tetap kecil."],"istilah":[{"kata":"Persen","arti":"Bagian dari seratus. 12,5% artinya 12,5 dari setiap 100.","contoh":"12,5% dari 480 = 60."},{"kata":"Persen istimewa","arti":"Persen yang bisa diubah menjadi pecahan sederhana sehingga mudah dihitung.","contoh":"12,5% = 1/8, 25% = 1/4."}],"hafalan":[{"judul":"Pecahan ↔ persen","isi":["1/2 = 50%","1/4 = 25%","1/5 = 20%","1/8 = 12,5%","1/10 = 10%","1/3 ≈ 33,3%"]}]},
       "teks": "12,5% × 480 = ...",
       "opsi": [
@@ -613,6 +1162,336 @@
       "topik": "berhitung",
       "level": "mudah",
       "judul": "Sifat pangkat",
+      "ingat": [
+        "<b>Kali = tambah, bagi = kurang.</b> Seperti tangga: dikali naik beberapa anak tangga, dibagi turun lagi.",
+        "<b>Pangkat 2 hafalan:</b> 2, 4, 8, 16, 32, 64, 128, 256, 512, 1.024. Ini berguna untuk banyak soal."
+      ],
+      "cepat": [
+        "<b>Hitung pangkatnya dulu, angkanya belakangan:</b> m + n − k, baru ubah jadi angka satu kali di akhir.",
+        "<b>Pangkat 10:</b> 10ⁿ = 1 diikuti n nol, jadi 10⁴ = 10.000."
+      ],
+      "variasi": [
+        {
+          "teks": "(2² × 2⁷) : 2⁴ = ...",
+          "opsi": [
+            "8",
+            "10",
+            "16",
+            "32",
+            "64"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2² × 2⁷ = 2<sup>2+7</sup> = 2⁹.",
+            "Bagi → pangkat dikurang: 2⁹ : 2⁴ = 2<sup>9−4</sup> = 2⁵.",
+            "2⁵ = <b>32</b>."
+          ]
+        },
+        {
+          "teks": "(2⁵ × 2⁶) : 2⁴ = ...",
+          "opsi": [
+            "128",
+            "256",
+            "512",
+            "1.024",
+            "2.048"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2⁵ × 2⁶ = 2<sup>5+6</sup> = 2¹¹.",
+            "Bagi → pangkat dikurang: 2¹¹ : 2⁴ = 2<sup>11−4</sup> = 2⁷.",
+            "2⁷ = <b>128</b>."
+          ]
+        },
+        {
+          "teks": "(3⁵ × 3³) : 3³ = ...",
+          "opsi": [
+            "9",
+            "15",
+            "27",
+            "81",
+            "243"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3⁵ × 3³ = 3<sup>5+3</sup> = 3⁸.",
+            "Bagi → pangkat dikurang: 3⁸ : 3³ = 3<sup>8−3</sup> = 3⁵.",
+            "3⁵ = <b>243</b>."
+          ]
+        },
+        {
+          "teks": "(3² × 3⁴) : 3¹ = ...",
+          "opsi": [
+            "27",
+            "81",
+            "243",
+            "729",
+            "2.187"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3² × 3⁴ = 3<sup>2+4</sup> = 3⁶.",
+            "Bagi → pangkat dikurang: 3⁶ : 3¹ = 3<sup>6−1</sup> = 3⁵.",
+            "3⁵ = <b>243</b>."
+          ]
+        },
+        {
+          "teks": "(5⁴ × 5²) : 5⁴ = ...",
+          "opsi": [
+            "5",
+            "10",
+            "25",
+            "125",
+            "625"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Kali → pangkat dijumlah: 5⁴ × 5² = 5<sup>4+2</sup> = 5⁶.",
+            "Bagi → pangkat dikurang: 5⁶ : 5⁴ = 5<sup>6−4</sup> = 5².",
+            "5² = <b>25</b>."
+          ]
+        },
+        {
+          "teks": "(10⁵ × 10⁷) : 10¹⁰ = ...",
+          "opsi": [
+            "20",
+            "100",
+            "1.000",
+            "10.000",
+            "100.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Kali → pangkat dijumlah: 10⁵ × 10⁷ = 10<sup>5+7</sup> = 10¹².",
+            "Bagi → pangkat dikurang: 10¹² : 10¹⁰ = 10<sup>12−10</sup> = 10².",
+            "10² = <b>100</b>."
+          ]
+        },
+        {
+          "teks": "(2⁴ × 2⁴) : 2¹ = ...",
+          "opsi": [
+            "14",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2⁴ × 2⁴ = 2<sup>4+4</sup> = 2⁸.",
+            "Bagi → pangkat dikurang: 2⁸ : 2¹ = 2<sup>8−1</sup> = 2⁷.",
+            "2⁷ = <b>128</b>."
+          ]
+        },
+        {
+          "teks": "(2⁶ × 2³) : 2¹ = ...",
+          "opsi": [
+            "64",
+            "128",
+            "256",
+            "512",
+            "1.024"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2⁶ × 2³ = 2<sup>6+3</sup> = 2⁹.",
+            "Bagi → pangkat dikurang: 2⁹ : 2¹ = 2<sup>9−1</sup> = 2⁸.",
+            "2⁸ = <b>256</b>."
+          ]
+        },
+        {
+          "teks": "(3⁵ × 3⁴) : 3⁴ = ...",
+          "opsi": [
+            "243",
+            "729",
+            "2.187",
+            "6.561",
+            "19.683"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3⁵ × 3⁴ = 3<sup>5+4</sup> = 3⁹.",
+            "Bagi → pangkat dikurang: 3⁹ : 3⁴ = 3<sup>9−4</sup> = 3⁵.",
+            "3⁵ = <b>243</b>."
+          ]
+        },
+        {
+          "teks": "(3⁷ × 3⁵) : 3¹⁰ = ...",
+          "opsi": [
+            "6",
+            "9",
+            "27",
+            "81",
+            "243"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3⁷ × 3⁵ = 3<sup>7+5</sup> = 3¹².",
+            "Bagi → pangkat dikurang: 3¹² : 3¹⁰ = 3<sup>12−10</sup> = 3².",
+            "3² = <b>9</b>."
+          ]
+        },
+        {
+          "teks": "(5⁶ × 5³) : 5⁸ = ...",
+          "opsi": [
+            "1",
+            "5",
+            "25",
+            "125",
+            "625"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Kali → pangkat dijumlah: 5⁶ × 5³ = 5<sup>6+3</sup> = 5⁹.",
+            "Bagi → pangkat dikurang: 5⁹ : 5⁸ = 5<sup>9−8</sup> = 5¹.",
+            "5¹ = <b>5</b>."
+          ]
+        },
+        {
+          "teks": "(10⁵ × 10²) : 10³ = ...",
+          "opsi": [
+            "10.000",
+            "100.000",
+            "1.000.000",
+            "10.000.000",
+            "100.000.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Kali → pangkat dijumlah: 10⁵ × 10² = 10<sup>5+2</sup> = 10⁷.",
+            "Bagi → pangkat dikurang: 10⁷ : 10³ = 10<sup>7−3</sup> = 10⁴.",
+            "10⁴ = <b>10.000</b>."
+          ]
+        },
+        {
+          "teks": "(2² × 2⁷) : 2¹ = ...",
+          "opsi": [
+            "16",
+            "32",
+            "64",
+            "128",
+            "256"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2² × 2⁷ = 2<sup>2+7</sup> = 2⁹.",
+            "Bagi → pangkat dikurang: 2⁹ : 2¹ = 2<sup>9−1</sup> = 2⁸.",
+            "2⁸ = <b>256</b>."
+          ]
+        },
+        {
+          "teks": "(2⁵ × 2⁷) : 2⁶ = ...",
+          "opsi": [
+            "12",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2⁵ × 2⁷ = 2<sup>5+7</sup> = 2¹².",
+            "Bagi → pangkat dikurang: 2¹² : 2⁶ = 2<sup>12−6</sup> = 2⁶.",
+            "2⁶ = <b>64</b>."
+          ]
+        },
+        {
+          "teks": "(3⁶ × 3³) : 3⁵ = ...",
+          "opsi": [
+            "27",
+            "81",
+            "243",
+            "729",
+            "2.187"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3⁶ × 3³ = 3<sup>6+3</sup> = 3⁹.",
+            "Bagi → pangkat dikurang: 3⁹ : 3⁵ = 3<sup>9−5</sup> = 3⁴.",
+            "3⁴ = <b>81</b>."
+          ]
+        },
+        {
+          "teks": "(3⁵ × 3³) : 3² = ...",
+          "opsi": [
+            "18",
+            "27",
+            "81",
+            "243",
+            "729"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Kali → pangkat dijumlah: 3⁵ × 3³ = 3<sup>5+3</sup> = 3⁸.",
+            "Bagi → pangkat dikurang: 3⁸ : 3² = 3<sup>8−2</sup> = 3⁶.",
+            "3⁶ = <b>729</b>."
+          ]
+        },
+        {
+          "teks": "(5⁶ × 5²) : 5⁵ = ...",
+          "opsi": [
+            "125",
+            "625",
+            "3.125",
+            "15.625",
+            "78.125"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Kali → pangkat dijumlah: 5⁶ × 5² = 5<sup>6+2</sup> = 5⁸.",
+            "Bagi → pangkat dikurang: 5⁸ : 5⁵ = 5<sup>8−5</sup> = 5³.",
+            "5³ = <b>125</b>."
+          ]
+        },
+        {
+          "teks": "(10⁶ × 10²) : 10⁴ = ...",
+          "opsi": [
+            "100",
+            "1.000",
+            "10.000",
+            "100.000",
+            "1.000.000"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Kali → pangkat dijumlah: 10⁶ × 10² = 10<sup>6+2</sup> = 10⁸.",
+            "Bagi → pangkat dikurang: 10⁸ : 10⁴ = 10<sup>8−4</sup> = 10⁴.",
+            "10⁴ = <b>10.000</b>."
+          ]
+        },
+        {
+          "teks": "(2² × 2²) : 2¹ = ...",
+          "opsi": [
+            "2",
+            "4",
+            "6",
+            "8",
+            "16"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2² × 2² = 2<sup>2+2</sup> = 2⁴.",
+            "Bagi → pangkat dikurang: 2⁴ : 2¹ = 2<sup>4−1</sup> = 2³.",
+            "2³ = <b>8</b>."
+          ]
+        },
+        {
+          "teks": "(2³ × 2²) : 2¹ = ...",
+          "opsi": [
+            "2",
+            "4",
+            "8",
+            "16",
+            "32"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Kali → pangkat dijumlah: 2³ × 2² = 2<sup>3+2</sup> = 2⁵.",
+            "Bagi → pangkat dikurang: 2⁵ : 2¹ = 2<sup>5−1</sup> = 2⁴.",
+            "2⁴ = <b>16</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Sifat pangkat cukup sering muncul, biasanya bilangan pokok sama sehingga cukup bermain dengan eksponen.","bentuk":["(2⁵ × 2³) : 2⁶","Pangkat dari pangkat: (3²)³","Bilangan pokok berbeda yang bisa disamakan: 4³ × 8"],"tips":["Kali: pangkat dijumlah. Bagi: pangkat dikurang.","Samakan bilangan pokok dulu (4 = 2², 8 = 2³)."],"istilah":[{"kata":"Bilangan pokok","arti":"Angka yang dipangkatkan.","contoh":"Pada 2⁵, bilangan pokoknya 2."},{"kata":"Eksponen (pangkat)","arti":"Angka kecil di kanan atas yang menunjukkan berapa kali bilangan pokok dikalikan.","contoh":"2⁵ = 2 × 2 × 2 × 2 × 2 = 32."}],"hafalan":[{"judul":"Sifat pangkat","isi":["aᵐ × aⁿ = aᵐ⁺ⁿ","aᵐ : aⁿ = aᵐ⁻ⁿ","(aᵐ)ⁿ = aᵐˣⁿ","a⁰ = 1"]}]},
       "teks": "(2⁵ × 2³) : 2⁶ = ...",
       "opsi": [
@@ -654,6 +1533,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Akar dan kuadrat",
+      "ingat": [
+        "<b>Berakhiran 25 → akarnya berakhiran 5.</b> Angka depannya hasil kali dua angka berurutan: 12 = 3 × 4, jadi √1.225 = 35.",
+        "<b>Kuadrat 1–15 wajib hafal:</b> 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225."
+      ],
+      "cepat": [
+        "<b>Trik kuadrat angka berakhiran 5:</b> 65² → 6 × 7 = 42, lalu tempel 25 → 4.225.",
+        "<b>Coret dari angka satuan:</b> akar berakhiran 5 → jawaban = ...5 + y². Cek satuan opsi dulu sebelum menghitung penuh."
+      ],
+      "variasi": [
+        {
+          "teks": "√5.625 + 5² = ...",
+          "opsi": [
+            "100",
+            "102",
+            "105",
+            "110",
+            "111"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "5.625 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 56 = 7 × 8 → akarnya <b>75</b>.",
+            "5² = 5 × 5 = <b>25</b>.",
+            "75 + 25 = <b>100</b>."
+          ]
+        },
+        {
+          "teks": "√225 + 4² = ...",
+          "opsi": [
+            "31",
+            "33",
+            "36",
+            "40",
+            "41"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 2 = 1 × 2 → akarnya <b>15</b>.",
+            "4² = 4 × 4 = <b>16</b>.",
+            "15 + 16 = <b>31</b>."
+          ]
+        },
+        {
+          "teks": "√9.025 + 9² = ...",
+          "opsi": [
+            "113",
+            "166",
+            "171",
+            "176",
+            "181"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "9.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 90 = 9 × 10 → akarnya <b>95</b>.",
+            "9² = 9 × 9 = <b>81</b>.",
+            "95 + 81 = <b>176</b>."
+          ]
+        },
+        {
+          "teks": "√3.025 + 7² = ...",
+          "opsi": [
+            "69",
+            "94",
+            "99",
+            "104",
+            "109"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "3.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 30 = 5 × 6 → akarnya <b>55</b>.",
+            "7² = 7 × 7 = <b>49</b>.",
+            "55 + 49 = <b>104</b>."
+          ]
+        },
+        {
+          "teks": "√5.625 + 6² = ...",
+          "opsi": [
+            "101",
+            "106",
+            "111",
+            "116",
+            "121"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "5.625 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 56 = 7 × 8 → akarnya <b>75</b>.",
+            "6² = 6 × 6 = <b>36</b>.",
+            "75 + 36 = <b>111</b>."
+          ]
+        },
+        {
+          "teks": "√9.025 + 11² = ...",
+          "opsi": [
+            "117",
+            "206",
+            "211",
+            "214",
+            "216"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "9.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 90 = 9 × 10 → akarnya <b>95</b>.",
+            "11² = 11 × 11 = <b>121</b>.",
+            "95 + 121 = <b>216</b>."
+          ]
+        },
+        {
+          "teks": "√1.225 + 9² = ...",
+          "opsi": [
+            "53",
+            "106",
+            "111",
+            "116",
+            "121"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "1.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 12 = 3 × 4 → akarnya <b>35</b>.",
+            "9² = 9 × 9 = <b>81</b>.",
+            "35 + 81 = <b>116</b>."
+          ]
+        },
+        {
+          "teks": "√3.025 + 9² = ...",
+          "opsi": [
+            "73",
+            "126",
+            "131",
+            "134",
+            "136"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "3.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 30 = 5 × 6 → akarnya <b>55</b>.",
+            "9² = 9 × 9 = <b>81</b>.",
+            "55 + 81 = <b>136</b>."
+          ]
+        },
+        {
+          "teks": "√7.225 + 7² = ...",
+          "opsi": [
+            "134",
+            "136",
+            "139",
+            "144",
+            "149"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "7.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 72 = 8 × 9 → akarnya <b>85</b>.",
+            "7² = 7 × 7 = <b>49</b>.",
+            "85 + 49 = <b>134</b>."
+          ]
+        },
+        {
+          "teks": "√1.225 + 10² = ...",
+          "opsi": [
+            "125",
+            "130",
+            "135",
+            "140",
+            "145"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "1.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 12 = 3 × 4 → akarnya <b>35</b>.",
+            "10² = 10 × 10 = <b>100</b>.",
+            "35 + 100 = <b>135</b>."
+          ]
+        },
+        {
+          "teks": "√4.225 + 7² = ...",
+          "opsi": [
+            "104",
+            "109",
+            "114",
+            "119",
+            "124"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "4.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 42 = 6 × 7 → akarnya <b>65</b>.",
+            "7² = 7 × 7 = <b>49</b>.",
+            "65 + 49 = <b>114</b>."
+          ]
+        },
+        {
+          "teks": "√4.225 + 2² = ...",
+          "opsi": [
+            "64",
+            "69",
+            "71",
+            "74",
+            "79"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "4.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 42 = 6 × 7 → akarnya <b>65</b>.",
+            "2² = 2 × 2 = <b>4</b>.",
+            "65 + 4 = <b>69</b>."
+          ]
+        },
+        {
+          "teks": "√625 + 11² = ...",
+          "opsi": [
+            "47",
+            "136",
+            "141",
+            "144",
+            "146"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "625 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 6 = 2 × 3 → akarnya <b>25</b>.",
+            "11² = 11 × 11 = <b>121</b>.",
+            "25 + 121 = <b>146</b>."
+          ]
+        },
+        {
+          "teks": "√1.225 + 6² = ...",
+          "opsi": [
+            "47",
+            "61",
+            "66",
+            "69",
+            "71"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "1.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 12 = 3 × 4 → akarnya <b>35</b>.",
+            "6² = 6 × 6 = <b>36</b>.",
+            "35 + 36 = <b>71</b>."
+          ]
+        },
+        {
+          "teks": "√1.225 + 7² = ...",
+          "opsi": [
+            "79",
+            "84",
+            "89",
+            "94",
+            "99"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "1.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 12 = 3 × 4 → akarnya <b>35</b>.",
+            "7² = 7 × 7 = <b>49</b>.",
+            "35 + 49 = <b>84</b>."
+          ]
+        },
+        {
+          "teks": "√625 + 5² = ...",
+          "opsi": [
+            "40",
+            "45",
+            "50",
+            "55",
+            "60"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "625 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 6 = 2 × 3 → akarnya <b>25</b>.",
+            "5² = 5 × 5 = <b>25</b>.",
+            "25 + 25 = <b>50</b>."
+          ]
+        },
+        {
+          "teks": "√3.025 + 2² = ...",
+          "opsi": [
+            "59",
+            "61",
+            "63",
+            "64",
+            "69"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "3.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 30 = 5 × 6 → akarnya <b>55</b>.",
+            "2² = 2 × 2 = <b>4</b>.",
+            "55 + 4 = <b>59</b>."
+          ]
+        },
+        {
+          "teks": "√1.225 + 11² = ...",
+          "opsi": [
+            "151",
+            "156",
+            "161",
+            "166",
+            "179"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "1.225 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 12 = 3 × 4 → akarnya <b>35</b>.",
+            "11² = 11 × 11 = <b>121</b>.",
+            "35 + 121 = <b>156</b>."
+          ]
+        },
+        {
+          "teks": "√2.025 + 8² = ...",
+          "opsi": [
+            "104",
+            "109",
+            "114",
+            "119",
+            "126"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "2.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 20 = 4 × 5 → akarnya <b>45</b>.",
+            "8² = 8 × 8 = <b>64</b>.",
+            "45 + 64 = <b>109</b>."
+          ]
+        },
+        {
+          "teks": "√9.025 + 3² = ...",
+          "opsi": [
+            "94",
+            "99",
+            "101",
+            "104",
+            "109"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "9.025 berakhiran 25 → akarnya berakhiran <b>5</b>. Angka depannya 90 = 9 × 10 → akarnya <b>95</b>.",
+            "3² = 3 × 3 = <b>9</b>.",
+            "95 + 9 = <b>104</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"sering","ringkas":"Akar kuadrat dan kuadrat sering keluar sebagai soal hitung cepat. Angkanya dipilih agar akarnya bulat.","bentuk":["√1.225 + 3²","√ dari bilangan berakhiran 25, 69, 96","Akar dari desimal: √0,49"],"tips":["Lihat angka satuan untuk menebak satuan akarnya.","Hafal kuadrat 11–35 supaya akar terlihat cepat."],"istilah":[{"kata":"Kuadrat","arti":"Bilangan dikali dirinya sendiri.","contoh":"3² = 3 × 3 = 9."},{"kata":"Akar kuadrat","arti":"Kebalikan kuadrat: bilangan yang jika dikuadratkan menghasilkan angka di dalam akar.","contoh":"√1.225 = 35 karena 35² = 1.225."}],"hafalan":[{"judul":"Kuadrat yang sering dipakai","isi":["11² = 121, 12² = 144, 13² = 169, 14² = 196","15² = 225, 16² = 256, 17² = 289, 18² = 324","19² = 361, 21² = 441, 25² = 625","35² = 1.225, 45² = 2.025"]}]},
       "teks": "√1.225 + 3² = ...",
       "opsi": [
@@ -688,6 +1897,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Pecahan campur desimal",
+      "ingat": [
+        "<b>Perdelapan = 0,125 kali berapa:</b> 1/8 = 0,125 · 2/8 = 0,25 · 3/8 = 0,375 · 4/8 = 0,5 · 5/8 = 0,625 · 6/8 = 0,75 · 7/8 = 0,875.",
+        "<b>Uang receh:</b> 0,125 seperti Rp125. Delapan koin Rp125 = Rp1.000."
+      ],
+      "cepat": [
+        "<b>Ubah semua ke \"berapa per delapan\":</b> cukup hitung pembilangnya (angka atas), penyebut tetap 8.",
+        "<b>Cek desimal:</b> kalau semua sudah jadi desimal, jumlahkan biasa lalu ubah hasilnya ke pecahan."
+      ],
+      "variasi": [
+        {
+          "teks": "1/8 + 1/2 − 0,25 = ...",
+          "opsi": [
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 1/8 = <b>1/8</b>, 1/2 = <b>4/8</b>, 0,25 = <b>2/8</b>.",
+            "Hitung pembilangnya: 1 + 4 − 2 = 3 → <b>3/8</b>.",
+            "Sederhanakan: 3/8 = <b>3/8</b>."
+          ]
+        },
+        {
+          "teks": "0,75 + 3/4 − 5/8 = ...",
+          "opsi": [
+            "1/4",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,75 = <b>6/8</b>, 3/4 = <b>6/8</b>, 5/8 = <b>5/8</b>.",
+            "Hitung pembilangnya: 6 + 6 − 5 = 7 → <b>7/8</b>.",
+            "Sederhanakan: 7/8 = <b>7/8</b>."
+          ]
+        },
+        {
+          "teks": "0,875 + 0,375 − 3/4 = ...",
+          "opsi": [
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,875 = <b>7/8</b>, 0,375 = <b>3/8</b>, 3/4 = <b>6/8</b>.",
+            "Hitung pembilangnya: 7 + 3 − 6 = 4 → <b>4/8</b>.",
+            "Sederhanakan: 4/8 = <b>1/2</b>."
+          ]
+        },
+        {
+          "teks": "1/4 + 0,75 − 3/8 = ...",
+          "opsi": [
+            "1/8",
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 1/4 = <b>2/8</b>, 0,75 = <b>6/8</b>, 3/8 = <b>3/8</b>.",
+            "Hitung pembilangnya: 2 + 6 − 3 = 5 → <b>5/8</b>.",
+            "Sederhanakan: 5/8 = <b>5/8</b>."
+          ]
+        },
+        {
+          "teks": "0,75 + 0,375 − 5/8 = ...",
+          "opsi": [
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,75 = <b>6/8</b>, 0,375 = <b>3/8</b>, 5/8 = <b>5/8</b>.",
+            "Hitung pembilangnya: 6 + 3 − 5 = 4 → <b>4/8</b>.",
+            "Sederhanakan: 4/8 = <b>1/2</b>."
+          ]
+        },
+        {
+          "teks": "0,75 + 3/4 − 7/8 = ...",
+          "opsi": [
+            "1/8",
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,75 = <b>6/8</b>, 3/4 = <b>6/8</b>, 7/8 = <b>7/8</b>.",
+            "Hitung pembilangnya: 6 + 6 − 7 = 5 → <b>5/8</b>.",
+            "Sederhanakan: 5/8 = <b>5/8</b>."
+          ]
+        },
+        {
+          "teks": "3/8 + 3/8 − 0,125 = ...",
+          "opsi": [
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8",
+            "1"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 3/8 = <b>3/8</b>, 3/8 = <b>3/8</b>, 0,125 = <b>1/8</b>.",
+            "Hitung pembilangnya: 3 + 3 − 1 = 5 → <b>5/8</b>.",
+            "Sederhanakan: 5/8 = <b>5/8</b>."
+          ]
+        },
+        {
+          "teks": "0,75 + 0,125 − 1/2 = ...",
+          "opsi": [
+            "1/8",
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,75 = <b>6/8</b>, 0,125 = <b>1/8</b>, 1/2 = <b>4/8</b>.",
+            "Hitung pembilangnya: 6 + 1 − 4 = 3 → <b>3/8</b>.",
+            "Sederhanakan: 3/8 = <b>3/8</b>."
+          ]
+        },
+        {
+          "teks": "3/8 + 7/8 − 0,5 = ...",
+          "opsi": [
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8",
+            "1"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 3/8 = <b>3/8</b>, 7/8 = <b>7/8</b>, 0,5 = <b>4/8</b>.",
+            "Hitung pembilangnya: 3 + 7 − 4 = 6 → <b>6/8</b>.",
+            "Sederhanakan: 6/8 = <b>3/4</b>."
+          ]
+        },
+        {
+          "teks": "0,375 + 3/4 − 0,875 = ...",
+          "opsi": [
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,375 = <b>3/8</b>, 3/4 = <b>6/8</b>, 0,875 = <b>7/8</b>.",
+            "Hitung pembilangnya: 3 + 6 − 7 = 2 → <b>2/8</b>.",
+            "Sederhanakan: 2/8 = <b>1/4</b>."
+          ]
+        },
+        {
+          "teks": "0,5 + 0,875 − 5/8 = ...",
+          "opsi": [
+            "1/8",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,5 = <b>4/8</b>, 0,875 = <b>7/8</b>, 5/8 = <b>5/8</b>.",
+            "Hitung pembilangnya: 4 + 7 − 5 = 6 → <b>6/8</b>.",
+            "Sederhanakan: 6/8 = <b>3/4</b>."
+          ]
+        },
+        {
+          "teks": "3/8 + 0,625 − 1/8 = ...",
+          "opsi": [
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8",
+            "1"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 3/8 = <b>3/8</b>, 0,625 = <b>5/8</b>, 1/8 = <b>1/8</b>.",
+            "Hitung pembilangnya: 3 + 5 − 1 = 7 → <b>7/8</b>.",
+            "Sederhanakan: 7/8 = <b>7/8</b>."
+          ]
+        },
+        {
+          "teks": "0,25 + 0,75 − 1/2 = ...",
+          "opsi": [
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8",
+            "3/2"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,25 = <b>2/8</b>, 0,75 = <b>6/8</b>, 1/2 = <b>4/8</b>.",
+            "Hitung pembilangnya: 2 + 6 − 4 = 4 → <b>4/8</b>.",
+            "Sederhanakan: 4/8 = <b>1/2</b>."
+          ]
+        },
+        {
+          "teks": "3/4 + 0,25 − 3/8 = ...",
+          "opsi": [
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 3/4 = <b>6/8</b>, 0,25 = <b>2/8</b>, 3/8 = <b>3/8</b>.",
+            "Hitung pembilangnya: 6 + 2 − 3 = 5 → <b>5/8</b>.",
+            "Sederhanakan: 5/8 = <b>5/8</b>."
+          ]
+        },
+        {
+          "teks": "0,75 + 3/8 − 1/4 = ...",
+          "opsi": [
+            "5/8",
+            "3/4",
+            "7/8",
+            "1",
+            "9/8"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,75 = <b>6/8</b>, 3/8 = <b>3/8</b>, 1/4 = <b>2/8</b>.",
+            "Hitung pembilangnya: 6 + 3 − 2 = 7 → <b>7/8</b>.",
+            "Sederhanakan: 7/8 = <b>7/8</b>."
+          ]
+        },
+        {
+          "teks": "0,5 + 3/4 − 0,375 = ...",
+          "opsi": [
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,5 = <b>4/8</b>, 3/4 = <b>6/8</b>, 0,375 = <b>3/8</b>.",
+            "Hitung pembilangnya: 4 + 6 − 3 = 7 → <b>7/8</b>.",
+            "Sederhanakan: 7/8 = <b>7/8</b>."
+          ]
+        },
+        {
+          "teks": "0,5 + 7/8 − 0,75 = ...",
+          "opsi": [
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8",
+            "1"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,5 = <b>4/8</b>, 7/8 = <b>7/8</b>, 0,75 = <b>6/8</b>.",
+            "Hitung pembilangnya: 4 + 7 − 6 = 5 → <b>5/8</b>.",
+            "Sederhanakan: 5/8 = <b>5/8</b>."
+          ]
+        },
+        {
+          "teks": "7/8 + 0,375 − 0,5 = ...",
+          "opsi": [
+            "1/4",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 7/8 = <b>7/8</b>, 0,375 = <b>3/8</b>, 0,5 = <b>4/8</b>.",
+            "Hitung pembilangnya: 7 + 3 − 4 = 6 → <b>6/8</b>.",
+            "Sederhanakan: 6/8 = <b>3/4</b>."
+          ]
+        },
+        {
+          "teks": "0,125 + 5/8 − 0,375 = ...",
+          "opsi": [
+            "1/4",
+            "3/8",
+            "1/2",
+            "5/8",
+            "9/8"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 0,125 = <b>1/8</b>, 5/8 = <b>5/8</b>, 0,375 = <b>3/8</b>.",
+            "Hitung pembilangnya: 1 + 5 − 3 = 3 → <b>3/8</b>.",
+            "Sederhanakan: 3/8 = <b>3/8</b>."
+          ]
+        },
+        {
+          "teks": "1/4 + 0,875 − 0,75 = ...",
+          "opsi": [
+            "3/8",
+            "1/2",
+            "5/8",
+            "3/4",
+            "7/8"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Samakan semua jadi perdelapan: 1/4 = <b>2/8</b>, 0,875 = <b>7/8</b>, 0,75 = <b>6/8</b>.",
+            "Hitung pembilangnya: 2 + 7 − 6 = 3 → <b>3/8</b>.",
+            "Sederhanakan: 3/8 = <b>3/8</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"sering","ringkas":"Campuran pecahan dan desimal sering keluar. Kuncinya ubah semua ke satu bentuk.","bentuk":["0,25 + 3/8 − 0,125","Desimal dan persen dicampur","Pilihan jawaban dalam bentuk pecahan atau desimal"],"tips":["Hafal: 0,125 = 1/8, 0,375 = 3/8, 0,625 = 5/8.","Ubah ke pecahan berpenyebut sama (misal 8)."],"istilah":[{"kata":"Pecahan","arti":"Bilangan berbentuk a/b, artinya a bagian dari b bagian yang sama besar.","contoh":"3/8 berarti 3 dari 8 bagian."},{"kata":"Desimal","arti":"Bilangan dengan koma.","contoh":"0,125 sama dengan 1/8."}],"hafalan":[{"judul":"Pecahan per delapan ↔ desimal","isi":["1/8 = 0,125","2/8 = 1/4 = 0,25","3/8 = 0,375","5/8 = 0,625","7/8 = 0,875"]}]},
       "teks": "0,25 + 3/8 − 0,125 = ...",
       "opsi": [
@@ -732,6 +2271,336 @@
       "topik": "berhitung",
       "level": "sulit",
       "judul": "Trik mendekati seribu",
+      "ingat": [
+        "<b>999 = 1.000 kurang 1, 98 = 100 kurang 2.</b> Angka yang \"hampir bulat\" selalu dibulatkan dulu, lalu kurangi sisanya.",
+        "<b>Belanja Rp9.990:</b> bayar Rp10.000, dapat kembalian Rp10. Cara pikirnya sama."
+      ],
+      "cepat": [
+        "<b>999 × n = n ribu − n:</b> 999 × 37 = 37.000 − 37 = 36.963.",
+        "<b>Coret cepat:</b> hasilnya pasti sedikit di bawah angka bulat (n × 1.000). Opsi yang di atasnya pasti salah."
+      ],
+      "variasi": [
+        {
+          "teks": "995 × 65 = ...",
+          "opsi": [
+            "64.625",
+            "64.670",
+            "64.675",
+            "64.725",
+            "64.995"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 65 = 65.000 − 325.",
+            "= <b>64.675</b>."
+          ]
+        },
+        {
+          "teks": "995 × 15 = ...",
+          "opsi": [
+            "14.875",
+            "14.920",
+            "14.925",
+            "14.975",
+            "14.995"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 15 = 15.000 − 75.",
+            "= <b>14.925</b>."
+          ]
+        },
+        {
+          "teks": "97 × 19 = ...",
+          "opsi": [
+            "1.330",
+            "1.783",
+            "1.813",
+            "1.840",
+            "1.843"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "97 = 100 − 3.",
+            "(100 − 3) × 19 = 1.900 − 57.",
+            "= <b>1.843</b>."
+          ]
+        },
+        {
+          "teks": "998 × 99 = ...",
+          "opsi": [
+            "98.800",
+            "98.802",
+            "98.822",
+            "98.998",
+            "99.198"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "998 = 1.000 − 2.",
+            "(1.000 − 2) × 99 = 99.000 − 198.",
+            "= <b>98.802</b>."
+          ]
+        },
+        {
+          "teks": "999 × 89 = ...",
+          "opsi": [
+            "88.110",
+            "88.891",
+            "88.901",
+            "88.910",
+            "88.911"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "999 = 1.000 − 1.",
+            "(1.000 − 1) × 89 = 89.000 − 89.",
+            "= <b>88.911</b>."
+          ]
+        },
+        {
+          "teks": "995 × 54 = ...",
+          "opsi": [
+            "53.680",
+            "53.725",
+            "53.730",
+            "53.780",
+            "53.995"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 54 = 54.000 − 270.",
+            "= <b>53.730</b>."
+          ]
+        },
+        {
+          "teks": "97 × 29 = ...",
+          "opsi": [
+            "2.810",
+            "2.813",
+            "2.843",
+            "2.897",
+            "2.987"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "97 = 100 − 3.",
+            "(100 − 3) × 29 = 2.900 − 87.",
+            "= <b>2.813</b>."
+          ]
+        },
+        {
+          "teks": "999 × 15 = ...",
+          "opsi": [
+            "14.985",
+            "14.995",
+            "14.999",
+            "15.005",
+            "15.015"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "999 = 1.000 − 1.",
+            "(1.000 − 1) × 15 = 15.000 − 15.",
+            "= <b>14.985</b>."
+          ]
+        },
+        {
+          "teks": "995 × 68 = ...",
+          "opsi": [
+            "64.600",
+            "67.560",
+            "67.610",
+            "67.655",
+            "67.660"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 68 = 68.000 − 340.",
+            "= <b>67.660</b>."
+          ]
+        },
+        {
+          "teks": "995 × 36 = ...",
+          "opsi": [
+            "34.200",
+            "35.770",
+            "35.815",
+            "35.820",
+            "35.870"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 36 = 36.000 − 180.",
+            "= <b>35.820</b>."
+          ]
+        },
+        {
+          "teks": "95 × 19 = ...",
+          "opsi": [
+            "1.800",
+            "1.805",
+            "1.855",
+            "1.895",
+            "1.995"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "95 = 100 − 5.",
+            "(100 − 5) × 19 = 1.900 − 95.",
+            "= <b>1.805</b>."
+          ]
+        },
+        {
+          "teks": "995 × 14 = ...",
+          "opsi": [
+            "13.930",
+            "13.980",
+            "13.995",
+            "14.030",
+            "14.070"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 14 = 14.000 − 70.",
+            "= <b>13.930</b>."
+          ]
+        },
+        {
+          "teks": "998 × 16 = ...",
+          "opsi": [
+            "15.948",
+            "15.966",
+            "15.968",
+            "15.988",
+            "15.998"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "998 = 1.000 − 2.",
+            "(1.000 − 2) × 16 = 16.000 − 32.",
+            "= <b>15.968</b>."
+          ]
+        },
+        {
+          "teks": "999 × 99 = ...",
+          "opsi": [
+            "98.901",
+            "98.911",
+            "98.921",
+            "98.999",
+            "99.099"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "999 = 1.000 − 1.",
+            "(1.000 − 1) × 99 = 99.000 − 99.",
+            "= <b>98.901</b>."
+          ]
+        },
+        {
+          "teks": "98 × 17 = ...",
+          "opsi": [
+            "1.360",
+            "1.646",
+            "1.664",
+            "1.666",
+            "1.686"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "98 = 100 − 2.",
+            "(100 − 2) × 17 = 1.700 − 34.",
+            "= <b>1.666</b>."
+          ]
+        },
+        {
+          "teks": "995 × 62 = ...",
+          "opsi": [
+            "61.690",
+            "61.740",
+            "61.790",
+            "61.995",
+            "62.310"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 62 = 62.000 − 310.",
+            "= <b>61.690</b>."
+          ]
+        },
+        {
+          "teks": "998 × 46 = ...",
+          "opsi": [
+            "45.080",
+            "45.888",
+            "45.906",
+            "45.908",
+            "45.928"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "998 = 1.000 − 2.",
+            "(1.000 − 2) × 46 = 46.000 − 92.",
+            "= <b>45.908</b>."
+          ]
+        },
+        {
+          "teks": "995 × 53 = ...",
+          "opsi": [
+            "50.350",
+            "52.685",
+            "52.730",
+            "52.735",
+            "52.785"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "995 = 1.000 − 5.",
+            "(1.000 − 5) × 53 = 53.000 − 265.",
+            "= <b>52.735</b>."
+          ]
+        },
+        {
+          "teks": "97 × 24 = ...",
+          "opsi": [
+            "2.325",
+            "2.328",
+            "2.358",
+            "2.397",
+            "2.472"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "97 = 100 − 3.",
+            "(100 − 3) × 24 = 2.400 − 72.",
+            "= <b>2.328</b>."
+          ]
+        },
+        {
+          "teks": "999 × 35 = ...",
+          "opsi": [
+            "34.650",
+            "34.945",
+            "34.955",
+            "34.964",
+            "34.965"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "999 = 1.000 − 1.",
+            "(1.000 − 1) × 35 = 35.000 − 35.",
+            "= <b>34.965</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Perkalian dengan angka dekat 1.000 cukup sering muncul untuk menguji trik, bukan perkalian panjang.","bentuk":["999 × 25 = (1.000 − 1) × 25","998 × 15, 1.001 × 37","Versi 99 × n atau 101 × n"],"tips":["Ubah ke (1.000 − 1) lalu distribusikan.","Cek angka satuan jawaban sebelum memilih."],"istilah":[{"kata":"Sifat distributif","arti":"Perkalian bisa dibagi ke tiap bagian penjumlahan atau pengurangan.","contoh":"(1.000 − 1) × 25 = 25.000 − 25."}]},
       "teks": "999 × 25 = ...",
       "opsi": [
@@ -4921,6 +6790,525 @@
       "topik": "berhitung",
       "level": "mudah",
       "judul": "Persen istimewa",
+      "ingat": [
+        "<b>Keluarga perdelapan:</b> 12,5% = 1/8, 37,5% = 3/8, 62,5% = 5/8, 87,5% = 7/8. Polanya: setiap 1/8 bertambah 12,5%.",
+        "<b>Keluarga perlima:</b> 20%, 40%, 60%, 80% = 1/5, 2/5, 3/5, 4/5."
+      ],
+      "cepat": [
+        "<b>Bagi dulu, baru kali:</b> 62,5% × 48 → 48 : 8 = 6 → 6 × 5 = 30. Angkanya tetap kecil.",
+        "<b>87,5% = 100% − 12,5%:</b> 87,5% × 64 = 64 − 8 = 56. Sama halnya dengan 75% = 100% − 25%."
+      ],
+      "variasi": [
+        {
+          "teks": "75% × 24 = ...",
+          "opsi": [
+            "6",
+            "12",
+            "18",
+            "20",
+            "24"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "75% = <b>3/4</b>.",
+            "24 : 4 = 6.",
+            "6 × 3 = <b>18</b>."
+          ]
+        },
+        {
+          "teks": "37,5% × 136 = ...",
+          "opsi": [
+            "17",
+            "34",
+            "50",
+            "51",
+            "68"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "37,5% = <b>3/8</b>.",
+            "136 : 8 = 17.",
+            "17 × 3 = <b>51</b>."
+          ]
+        },
+        {
+          "teks": "62,5% × 184 = ...",
+          "opsi": [
+            "23",
+            "69",
+            "92",
+            "115",
+            "120"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "62,5% = <b>5/8</b>.",
+            "184 : 8 = 23.",
+            "23 × 5 = <b>115</b>."
+          ]
+        },
+        {
+          "teks": "87,5% × 104 = ...",
+          "opsi": [
+            "13",
+            "65",
+            "78",
+            "90",
+            "91"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "87,5% = <b>7/8</b>.",
+            "104 : 8 = 13.",
+            "13 × 7 = <b>91</b>."
+          ]
+        },
+        {
+          "teks": "40% × 95 = ...",
+          "opsi": [
+            "11",
+            "19",
+            "20",
+            "29",
+            "38"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "40% = <b>2/5</b>.",
+            "95 : 5 = 19.",
+            "19 × 2 = <b>38</b>."
+          ]
+        },
+        {
+          "teks": "60% × 80 = ...",
+          "opsi": [
+            "16",
+            "24",
+            "32",
+            "40",
+            "48"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "60% = <b>3/5</b>.",
+            "80 : 5 = 16.",
+            "16 × 3 = <b>48</b>."
+          ]
+        },
+        {
+          "teks": "80% × 25 = ...",
+          "opsi": [
+            "5",
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "80% = <b>4/5</b>.",
+            "25 : 5 = 5.",
+            "5 × 4 = <b>20</b>."
+          ]
+        },
+        {
+          "teks": "15% × 80 = ...",
+          "opsi": [
+            "4",
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "15% = <b>3/20</b>.",
+            "80 : 20 = 4.",
+            "4 × 3 = <b>12</b>."
+          ]
+        },
+        {
+          "teks": "75% × 60 = ...",
+          "opsi": [
+            "15",
+            "30",
+            "45",
+            "50",
+            "60"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "75% = <b>3/4</b>.",
+            "60 : 4 = 15.",
+            "15 × 3 = <b>45</b>."
+          ]
+        },
+        {
+          "teks": "37,5% × 128 = ...",
+          "opsi": [
+            "32",
+            "48",
+            "50",
+            "64",
+            "80"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "37,5% = <b>3/8</b>.",
+            "128 : 8 = 16.",
+            "16 × 3 = <b>48</b>."
+          ]
+        },
+        {
+          "teks": "62,5% × 64 = ...",
+          "opsi": [
+            "24",
+            "32",
+            "40",
+            "48",
+            "56"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "62,5% = <b>5/8</b>.",
+            "64 : 8 = 8.",
+            "8 × 5 = <b>40</b>."
+          ]
+        },
+        {
+          "teks": "87,5% × 144 = ...",
+          "opsi": [
+            "108",
+            "126",
+            "130",
+            "144",
+            "162"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "87,5% = <b>7/8</b>.",
+            "144 : 8 = 18.",
+            "18 × 7 = <b>126</b>."
+          ]
+        },
+        {
+          "teks": "40% × 25 = ...",
+          "opsi": [
+            "10",
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "40% = <b>2/5</b>.",
+            "25 : 5 = 5.",
+            "5 × 2 = <b>10</b>."
+          ]
+        },
+        {
+          "teks": "60% × 30 = ...",
+          "opsi": [
+            "6",
+            "12",
+            "15",
+            "18",
+            "20"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "60% = <b>3/5</b>.",
+            "30 : 5 = 6.",
+            "6 × 3 = <b>18</b>."
+          ]
+        },
+        {
+          "teks": "80% × 95 = ...",
+          "opsi": [
+            "76",
+            "80",
+            "95",
+            "114",
+            "133"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "80% = <b>4/5</b>.",
+            "95 : 5 = 19.",
+            "19 × 4 = <b>76</b>."
+          ]
+        },
+        {
+          "teks": "15% × 120 = ...",
+          "opsi": [
+            "18",
+            "20",
+            "24",
+            "30",
+            "102"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "15% = <b>3/20</b>.",
+            "120 : 20 = 6.",
+            "6 × 3 = <b>18</b>."
+          ]
+        },
+        {
+          "teks": "75% × 52 = ...",
+          "opsi": [
+            "13",
+            "26",
+            "39",
+            "40",
+            "52"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "75% = <b>3/4</b>.",
+            "52 : 4 = 13.",
+            "13 × 3 = <b>39</b>."
+          ]
+        },
+        {
+          "teks": "37,5% × 40 = ...",
+          "opsi": [
+            "10",
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "37,5% = <b>3/8</b>.",
+            "40 : 8 = 5.",
+            "5 × 3 = <b>15</b>."
+          ]
+        },
+        {
+          "teks": "62,5% × 72 = ...",
+          "opsi": [
+            "36",
+            "45",
+            "50",
+            "54",
+            "63"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "62,5% = <b>5/8</b>.",
+            "72 : 8 = 9.",
+            "9 × 5 = <b>45</b>."
+          ]
+        },
+        {
+          "teks": "87,5% × 136 = ...",
+          "opsi": [
+            "119",
+            "120",
+            "136",
+            "153",
+            "170"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "87,5% = <b>7/8</b>.",
+            "136 : 8 = 17.",
+            "17 × 7 = <b>119</b>."
+          ]
+        }
+      ],
+      "tabel": [
+        {
+          "judul": "Tabel persen lengkap",
+          "kolom": [
+            "Persen",
+            "Pecahan",
+            "Desimal",
+            "Cara cepat",
+            "Contoh: dari 240"
+          ],
+          "baris": [
+            [
+              "1%",
+              "1/100",
+              "0,01",
+              "geser koma 2 langkah ke kiri",
+              "2,4"
+            ],
+            [
+              "2%",
+              "1/50",
+              "0,02",
+              "1% × 2",
+              "4,8"
+            ],
+            [
+              "2,5%",
+              "1/40",
+              "0,025",
+              "10% : 4",
+              "6"
+            ],
+            [
+              "5%",
+              "1/20",
+              "0,05",
+              "10% : 2",
+              "12"
+            ],
+            [
+              "10%",
+              "1/10",
+              "0,1",
+              "geser koma 1 langkah ke kiri",
+              "24"
+            ],
+            [
+              "12,5%",
+              "1/8",
+              "0,125",
+              "bagi 2 tiga kali (: 8)",
+              "30"
+            ],
+            [
+              "15%",
+              "3/20",
+              "0,15",
+              "10% + 5%",
+              "36"
+            ],
+            [
+              "20%",
+              "1/5",
+              "0,2",
+              "10% × 2",
+              "48"
+            ],
+            [
+              "25%",
+              "1/4",
+              "0,25",
+              "bagi 2 dua kali (: 4)",
+              "60"
+            ],
+            [
+              "30%",
+              "3/10",
+              "0,3",
+              "10% × 3",
+              "72"
+            ],
+            [
+              "33⅓%",
+              "1/3",
+              "0,333…",
+              ": 3",
+              "80"
+            ],
+            [
+              "37,5%",
+              "3/8",
+              "0,375",
+              ": 8 lalu × 3",
+              "90"
+            ],
+            [
+              "40%",
+              "2/5",
+              "0,4",
+              "10% × 4",
+              "96"
+            ],
+            [
+              "50%",
+              "1/2",
+              "0,5",
+              ": 2",
+              "120"
+            ],
+            [
+              "60%",
+              "3/5",
+              "0,6",
+              "10% × 6",
+              "144"
+            ],
+            [
+              "62,5%",
+              "5/8",
+              "0,625",
+              ": 8 lalu × 5",
+              "150"
+            ],
+            [
+              "66⅔%",
+              "2/3",
+              "0,666…",
+              ": 3 lalu × 2",
+              "160"
+            ],
+            [
+              "75%",
+              "3/4",
+              "0,75",
+              "angka − 25%",
+              "180"
+            ],
+            [
+              "80%",
+              "4/5",
+              "0,8",
+              "angka − 20%",
+              "192"
+            ],
+            [
+              "87,5%",
+              "7/8",
+              "0,875",
+              "angka − 12,5%",
+              "210"
+            ],
+            [
+              "90%",
+              "9/10",
+              "0,9",
+              "angka − 10%",
+              "216"
+            ],
+            [
+              "100%",
+              "1",
+              "1",
+              "angkanya sendiri",
+              "240"
+            ],
+            [
+              "125%",
+              "5/4",
+              "1,25",
+              "angka + 25%",
+              "300"
+            ],
+            [
+              "150%",
+              "3/2",
+              "1,5",
+              "angka + 50%",
+              "360"
+            ]
+          ],
+          "catatan": [
+            "<b>Persen</b> artinya \"per seratus\": 5% = 5/100. <b>Persentase</b> adalah besarnya suatu bagian dibanding keseluruhan, dinyatakan dalam persen.",
+            "Rumus persentase: <b>bagian : keseluruhan × 100%</b>. Contoh: 30 dari 240 → 30 : 240 × 100% = 12,5%.",
+            "Mencari bagian: <b>persen × keseluruhan</b>. Contoh: 5% × 240 → 10% = 24, lalu bagi 2 = <b>12</b>.",
+            "Mencari keseluruhan: <b>bagian : persen</b>. Contoh: 25% dari suatu angka = 60 → angkanya 60 × 4 = 240.",
+            "Kalau persennya tidak ada di tabel, pecah jadi persen yang ada: 35% = 25% + 10%, 45% = 50% − 5%, 17,5% = 12,5% + 5%."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"sering","ringkas":"Persen istimewa (37,5%, 62,5%, 87,5%) sering dipakai di SKD agar soal bisa dihitung dengan pecahan.","bentuk":["37,5% × 64 = 3/8 × 64","62,5% × 72, 87,5% × 48","Persen istimewa di soal untung-rugi"],"tips":["Kelipatan 12,5% semuanya per delapan.","Bagi 8 dulu, lalu kalikan pembilangnya."],"istilah":[{"kata":"Persen istimewa","arti":"Persen yang setara dengan pecahan sederhana.","contoh":"37,5% = 3/8."}],"hafalan":[{"judul":"Kelipatan 12,5%","isi":["12,5% = 1/8","37,5% = 3/8","62,5% = 5/8","87,5% = 7/8"]}]},
       "teks": "37,5% × 64 = ...",
       "opsi": [
@@ -4961,6 +7349,336 @@
       "topik": "berhitung",
       "level": "mudah",
       "judul": "Trik 125",
+      "ingat": [
+        "<b>125 × 8 = 1.000.</b> Bayangkan 8 bungkus isi 125 = 1.000 butir.",
+        "<b>25 × 4 = 100.</b> Empat koin Rp25 jadi Rp100."
+      ],
+      "cepat": [
+        "<b>125 × n = n : 8 × 1.000.</b> 125 × 72 → 72 : 8 = 9 → 9.000.",
+        "<b>25 × n = n : 4 × 100.</b> 25 × 36 → 36 : 4 = 9 → 900."
+      ],
+      "variasi": [
+        {
+          "teks": "125 × 176 = ...",
+          "opsi": [
+            "2.200",
+            "21.000",
+            "21.500",
+            "21.750",
+            "22.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 176 = 176 : 8 × 1.000.",
+            "176 : 8 = 22.",
+            "22 × 1.000 = <b>22.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 192 = ...",
+          "opsi": [
+            "23.500",
+            "23.750",
+            "24.000",
+            "24.250",
+            "24.500"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 192 = 192 : 8 × 1.000.",
+            "192 : 8 = 24.",
+            "24 × 1.000 = <b>24.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 96 = ...",
+          "opsi": [
+            "11.500",
+            "11.750",
+            "12.000",
+            "12.250",
+            "12.500"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 96 = 96 : 8 × 1.000.",
+            "96 : 8 = 12.",
+            "12 × 1.000 = <b>12.000</b>."
+          ]
+        },
+        {
+          "teks": "25 × 112 = ...",
+          "opsi": [
+            "1.800",
+            "2.300",
+            "2.750",
+            "2.800",
+            "2.850"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "25 = 100 : 4, jadi 25 × 112 = 112 : 4 × 100.",
+            "112 : 4 = 28.",
+            "28 × 100 = <b>2.800</b>."
+          ]
+        },
+        {
+          "teks": "125 × 184 = ...",
+          "opsi": [
+            "2.300",
+            "22.000",
+            "22.500",
+            "22.750",
+            "23.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 184 = 184 : 8 × 1.000.",
+            "184 : 8 = 23.",
+            "23 × 1.000 = <b>23.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 144 = ...",
+          "opsi": [
+            "1.800",
+            "17.000",
+            "17.500",
+            "17.750",
+            "18.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 144 = 144 : 8 × 1.000.",
+            "144 : 8 = 18.",
+            "18 × 1.000 = <b>18.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 64 = ...",
+          "opsi": [
+            "8.000",
+            "8.250",
+            "8.500",
+            "8.750",
+            "9.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 64 = 64 : 8 × 1.000.",
+            "64 : 8 = 8.",
+            "8 × 1.000 = <b>8.000</b>."
+          ]
+        },
+        {
+          "teks": "25 × 28 = ...",
+          "opsi": [
+            "200",
+            "650",
+            "700",
+            "750",
+            "1.200"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "25 = 100 : 4, jadi 25 × 28 = 28 : 4 × 100.",
+            "28 : 4 = 7.",
+            "7 × 100 = <b>700</b>."
+          ]
+        },
+        {
+          "teks": "125 × 56 = ...",
+          "opsi": [
+            "6.500",
+            "6.750",
+            "7.000",
+            "7.250",
+            "7.500"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 56 = 56 : 8 × 1.000.",
+            "56 : 8 = 7.",
+            "7 × 1.000 = <b>7.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 136 = ...",
+          "opsi": [
+            "16.000",
+            "16.500",
+            "16.750",
+            "17.000",
+            "17.250"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 136 = 136 : 8 × 1.000.",
+            "136 : 8 = 17.",
+            "17 × 1.000 = <b>17.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 152 = ...",
+          "opsi": [
+            "18.750",
+            "19.000",
+            "19.250",
+            "19.500",
+            "20.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 152 = 152 : 8 × 1.000.",
+            "152 : 8 = 19.",
+            "19 × 1.000 = <b>19.000</b>."
+          ]
+        },
+        {
+          "teks": "25 × 76 = ...",
+          "opsi": [
+            "1.900",
+            "1.950",
+            "2.000",
+            "2.400",
+            "2.900"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "25 = 100 : 4, jadi 25 × 76 = 76 : 4 × 100.",
+            "76 : 4 = 19.",
+            "19 × 100 = <b>1.900</b>."
+          ]
+        },
+        {
+          "teks": "125 × 88 = ...",
+          "opsi": [
+            "10.000",
+            "10.500",
+            "10.750",
+            "11.000",
+            "11.250"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 88 = 88 : 8 × 1.000.",
+            "88 : 8 = 11.",
+            "11 × 1.000 = <b>11.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 104 = ...",
+          "opsi": [
+            "12.000",
+            "12.500",
+            "12.750",
+            "13.000",
+            "13.250"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 104 = 104 : 8 × 1.000.",
+            "104 : 8 = 13.",
+            "13 × 1.000 = <b>13.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 128 = ...",
+          "opsi": [
+            "15.750",
+            "16.000",
+            "16.250",
+            "16.500",
+            "17.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 128 = 128 : 8 × 1.000.",
+            "128 : 8 = 16.",
+            "16 × 1.000 = <b>16.000</b>."
+          ]
+        },
+        {
+          "teks": "25 × 96 = ...",
+          "opsi": [
+            "2.350",
+            "2.400",
+            "2.450",
+            "2.900",
+            "3.400"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "25 = 100 : 4, jadi 25 × 96 = 96 : 4 × 100.",
+            "96 : 4 = 24.",
+            "24 × 100 = <b>2.400</b>."
+          ]
+        },
+        {
+          "teks": "125 × 80 = ...",
+          "opsi": [
+            "10.000",
+            "10.250",
+            "10.500",
+            "10.750",
+            "11.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 80 = 80 : 8 × 1.000.",
+            "80 : 8 = 10.",
+            "10 × 1.000 = <b>10.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 160 = ...",
+          "opsi": [
+            "20.000",
+            "20.250",
+            "20.500",
+            "20.750",
+            "21.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 160 = 160 : 8 × 1.000.",
+            "160 : 8 = 20.",
+            "20 × 1.000 = <b>20.000</b>."
+          ]
+        },
+        {
+          "teks": "125 × 168 = ...",
+          "opsi": [
+            "2.100",
+            "20.000",
+            "20.500",
+            "20.750",
+            "21.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "125 = 1.000 : 8, jadi 125 × 168 = 168 : 8 × 1.000.",
+            "168 : 8 = 21.",
+            "21 × 1.000 = <b>21.000</b>."
+          ]
+        },
+        {
+          "teks": "25 × 40 = ...",
+          "opsi": [
+            "950",
+            "1.000",
+            "1.050",
+            "1.500",
+            "2.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "25 = 100 : 4, jadi 25 × 40 = 40 : 4 × 100.",
+            "40 : 4 = 10.",
+            "10 × 100 = <b>1.000</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Trik kali 125 cukup sering muncul dalam bentuk perkalian yang terlihat besar.","bentuk":["125 × 48 = 1.000 × 48 : 8","25 × 36, 125 × 64","Dibalik: 6.000 : 125"],"tips":["125 = 1.000/8, jadi tinggal bagi 8 lalu tambah tiga nol.","25 = 100/4 dengan cara yang sama."],"istilah":[{"kata":"Trik kali 125","arti":"Karena 125 = 1.000 : 8, mengali 125 sama dengan mengali 1.000 lalu membagi 8.","contoh":"125 × 48 = 48.000 : 8 = 6.000."}]},
       "teks": "125 × 48 = ...",
       "opsi": [
@@ -5001,6 +7719,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Penjumlahan pecahan",
+      "ingat": [
+        "<b>Pecahan = potongan kue.</b> Supaya bisa dijumlah, potongannya harus seukuran dulu, yaitu penyebut disamakan (KPK).",
+        "<b>Hafalan 1/12:</b> 1/2 = 6/12, 1/3 = 4/12, 1/4 = 3/12, 1/6 = 2/12."
+      ],
+      "cepat": [
+        "<b>KPK cepat:</b> ambil penyebut terbesar, lalu cek kelipatannya (12, 24, ...) sampai semua penyebut bisa membagi.",
+        "<b>Taksir dulu:</b> ubah tiap pecahan ke desimal kasar (2/3 ≈ 0,67) untuk mencoret opsi yang jauh."
+      ],
+      "variasi": [
+        {
+          "teks": "2/3 + 5/12 − 1/2 = ...",
+          "opsi": [
+            "1/2",
+            "7/12",
+            "2/3",
+            "3/4",
+            "19/12"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "KPK dari 3, 12, 2 adalah <b>12</b>.",
+            "2/3 = 8/12 · 5/12 = 5/12 · 1/2 = 6/12.",
+            "8 + 5 − 6 = 7 → 7/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "4/5 + 1/2 − 2/5 = ...",
+          "opsi": [
+            "7/10",
+            "4/5",
+            "9/10",
+            "1",
+            "11/10"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "KPK dari 5, 2 adalah <b>10</b>.",
+            "4/5 = 8/10 · 1/2 = 5/10 · 2/5 = 4/10.",
+            "8 + 5 − 4 = 9 → 9/10 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "11/12 + 1/3 − 5/6 = ...",
+          "opsi": [
+            "1/12",
+            "1/6",
+            "1/4",
+            "1/3",
+            "5/12"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "KPK dari 12, 3, 6 adalah <b>12</b>.",
+            "11/12 = 11/12 · 1/3 = 4/12 · 5/6 = 10/12.",
+            "11 + 4 − 10 = 5 → 5/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "1/3 + 1/3 − 1/4 = ...",
+          "opsi": [
+            "1/12",
+            "1/6",
+            "1/4",
+            "1/3",
+            "5/12"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "KPK dari 3, 4 adalah <b>12</b>.",
+            "1/3 = 4/12 · 1/3 = 4/12 · 1/4 = 3/12.",
+            "4 + 4 − 3 = 5 → 5/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "1/4 + 1/2 − 7/10 = ...",
+          "opsi": [
+            "1/20",
+            "1/10",
+            "3/20",
+            "5/4",
+            "29/20"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "KPK dari 4, 2, 10 adalah <b>20</b>.",
+            "1/4 = 5/20 · 1/2 = 10/20 · 7/10 = 14/20.",
+            "5 + 10 − 14 = 1 → 1/20 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "11/12 + 2/3 − 1/4 = ...",
+          "opsi": [
+            "1",
+            "13/12",
+            "7/6",
+            "5/4",
+            "4/3"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "KPK dari 12, 3, 4 adalah <b>12</b>.",
+            "11/12 = 11/12 · 2/3 = 8/12 · 1/4 = 3/12.",
+            "11 + 8 − 3 = 16 → 16/12 = <b>4/3</b>."
+          ]
+        },
+        {
+          "teks": "3/4 + 1/2 − 1/3 = ...",
+          "opsi": [
+            "2/3",
+            "3/4",
+            "5/6",
+            "11/12",
+            "1"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "KPK dari 4, 2, 3 adalah <b>12</b>.",
+            "3/4 = 9/12 · 1/2 = 6/12 · 1/3 = 4/12.",
+            "9 + 6 − 4 = 11 → 11/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "9/10 + 1/2 − 1/10 = ...",
+          "opsi": [
+            "11/10",
+            "6/5",
+            "13/10",
+            "7/5",
+            "3/2"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "KPK dari 10, 2 adalah <b>10</b>.",
+            "9/10 = 9/10 · 1/2 = 5/10 · 1/10 = 1/10.",
+            "9 + 5 − 1 = 13 → 13/10 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "2/3 + 5/8 − 1/3 = ...",
+          "opsi": [
+            "3/4",
+            "7/8",
+            "11/12",
+            "23/24",
+            "1"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "KPK dari 3, 8 adalah <b>24</b>.",
+            "2/3 = 16/24 · 5/8 = 15/24 · 1/3 = 8/24.",
+            "16 + 15 − 8 = 23 → 23/24 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "1/4 + 2/3 − 2/3 = ...",
+          "opsi": [
+            "1/12",
+            "1/6",
+            "1/4",
+            "1/3",
+            "5/12"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "KPK dari 4, 3 adalah <b>12</b>.",
+            "1/4 = 3/12 · 2/3 = 8/12 · 2/3 = 8/12.",
+            "3 + 8 − 8 = 3 → 3/12 = <b>1/4</b>."
+          ]
+        },
+        {
+          "teks": "3/4 + 1/2 − 3/5 = ...",
+          "opsi": [
+            "3/5",
+            "13/20",
+            "7/10",
+            "3/4",
+            "1"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "KPK dari 4, 2, 5 adalah <b>20</b>.",
+            "3/4 = 15/20 · 1/2 = 10/20 · 3/5 = 12/20.",
+            "15 + 10 − 12 = 13 → 13/20 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "11/12 + 5/12 − 2/3 = ...",
+          "opsi": [
+            "2/3",
+            "3/4",
+            "5/6",
+            "11/12",
+            "2"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "KPK dari 12, 3 adalah <b>12</b>.",
+            "11/12 = 11/12 · 5/12 = 5/12 · 2/3 = 8/12.",
+            "11 + 5 − 8 = 8 → 8/12 = <b>2/3</b>."
+          ]
+        },
+        {
+          "teks": "1/2 + 5/6 − 1/4 = ...",
+          "opsi": [
+            "1",
+            "13/12",
+            "7/6",
+            "5/4",
+            "19/12"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "KPK dari 2, 6, 4 adalah <b>12</b>.",
+            "1/2 = 6/12 · 5/6 = 10/12 · 1/4 = 3/12.",
+            "6 + 10 − 3 = 13 → 13/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "4/5 + 7/10 − 1/2 = ...",
+          "opsi": [
+            "7/10",
+            "4/5",
+            "9/10",
+            "1",
+            "11/10"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "KPK dari 5, 10, 2 adalah <b>10</b>.",
+            "4/5 = 8/10 · 7/10 = 7/10 · 1/2 = 5/10.",
+            "8 + 7 − 5 = 10 → 10/10 = <b>1</b>."
+          ]
+        },
+        {
+          "teks": "1/3 + 11/12 − 2/3 = ...",
+          "opsi": [
+            "7/12",
+            "2/3",
+            "3/4",
+            "5/6",
+            "23/12"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "KPK dari 3, 12 adalah <b>12</b>.",
+            "1/3 = 4/12 · 11/12 = 11/12 · 2/3 = 8/12.",
+            "4 + 11 − 8 = 7 → 7/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "3/4 + 2/3 − 1/3 = ...",
+          "opsi": [
+            "13/12",
+            "7/6",
+            "5/4",
+            "4/3",
+            "7/4"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "KPK dari 4, 3 adalah <b>12</b>.",
+            "3/4 = 9/12 · 2/3 = 8/12 · 1/3 = 4/12.",
+            "9 + 8 − 4 = 13 → 13/12 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "1/2 + 2/5 − 7/10 = ...",
+          "opsi": [
+            "1/10",
+            "1/5",
+            "3/10",
+            "2/5",
+            "8/5"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "KPK dari 2, 5, 10 adalah <b>10</b>.",
+            "1/2 = 5/10 · 2/5 = 4/10 · 7/10 = 7/10.",
+            "5 + 4 − 7 = 2 → 2/10 = <b>1/5</b>."
+          ]
+        },
+        {
+          "teks": "3/4 + 5/6 − 7/8 = ...",
+          "opsi": [
+            "1/2",
+            "7/12",
+            "5/8",
+            "2/3",
+            "17/24"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "KPK dari 4, 6, 8 adalah <b>24</b>.",
+            "3/4 = 18/24 · 5/6 = 20/24 · 7/8 = 21/24.",
+            "18 + 20 − 21 = 17 → 17/24 (sudah paling sederhana)."
+          ]
+        },
+        {
+          "teks": "5/6 + 1/2 − 1/3 = ...",
+          "opsi": [
+            "1/2",
+            "2/3",
+            "5/6",
+            "1",
+            "7/6"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "KPK dari 6, 2, 3 adalah <b>6</b>.",
+            "5/6 = 5/6 · 1/2 = 3/6 · 1/3 = 2/6.",
+            "5 + 3 − 2 = 6 → 6/6 = <b>1</b>."
+          ]
+        },
+        {
+          "teks": "1/2 + 1/5 − 3/10 = ...",
+          "opsi": [
+            "1/5",
+            "3/10",
+            "2/5",
+            "1/2",
+            "3/5"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "KPK dari 2, 5, 10 adalah <b>10</b>.",
+            "1/2 = 5/10 · 1/5 = 2/10 · 3/10 = 3/10.",
+            "5 + 2 − 3 = 4 → 4/10 = <b>2/5</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Penjumlahan dan pengurangan pecahan berpenyebut beda cukup sering keluar. Penyebutnya biasanya kecil.","bentuk":["2/3 + 3/4 − 5/6","Pecahan campuran: 1 1/2 + 2 1/3","Pecahan dikali lalu dijumlah"],"tips":["Cari KPK penyebut (3, 4, 6 → 12).","Sederhanakan hasil akhir sebelum dicocokkan ke pilihan."],"istilah":[{"kata":"KPK","arti":"Kelipatan Persekutuan Terkecil, yaitu bilangan terkecil yang bisa dibagi habis semua penyebut.","contoh":"KPK dari 3, 4, dan 6 adalah 12."},{"kata":"Penyebut","arti":"Angka di bawah garis pecahan.","contoh":"Pada 3/4, penyebutnya 4."}]},
       "teks": "2/3 + 3/4 − 5/6 = ...",
       "opsi": [
@@ -5042,6 +8090,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Akar pangkat tiga",
+      "ingat": [
+        "<b>Satuan kubik:</b> 0↔0, 1↔1, 4↔4, 5↔5, 6↔6, 9↔9 (tetap). 2↔8 dan 3↔7 (bertukar).",
+        "<b>Kubik 1–10:</b> 1, 8, 27, 64, 125, 216, 343, 512, 729, 1.000."
+      ],
+      "cepat": [
+        "<b>Dua langkah saja:</b> satuan dari angka terakhir, puluhan dari angka di depan tiga digit terakhir.",
+        "<b>Coret cepat:</b> setelah tahu angka satuannya, biasanya hanya satu opsi yang cocok."
+      ],
+      "variasi": [
+        {
+          "teks": "∛830.584 = ...",
+          "opsi": [
+            "93",
+            "94",
+            "95",
+            "96",
+            "97"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Lihat angka satuan: 4. Pangkat tiga yang berakhiran 4 adalah 4³ → akar berakhiran <b>4</b>.",
+            "Abaikan tiga digit terakhir (584), sisa digit depan: <b>830</b>. Pangkat tiga terbesar yang ≤ 830: 9³ = 729 → puluhan <b>9</b>.",
+            "Gabungkan: <b>94</b>."
+          ]
+        },
+        {
+          "teks": "∛19.683 = ...",
+          "opsi": [
+            "17",
+            "23",
+            "25",
+            "26",
+            "27"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Lihat angka satuan: 3. Pangkat tiga yang berakhiran 3 adalah 7³ → akar berakhiran <b>7</b>.",
+            "Abaikan tiga digit terakhir (683), sisa digit depan: <b>19</b>. Pangkat tiga terbesar yang ≤ 19: 2³ = 8 → puluhan <b>2</b>.",
+            "Gabungkan: <b>27</b>."
+          ]
+        },
+        {
+          "teks": "∛79.507 = ...",
+          "opsi": [
+            "33",
+            "40",
+            "41",
+            "42",
+            "43"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Lihat angka satuan: 7. Pangkat tiga yang berakhiran 7 adalah 3³ → akar berakhiran <b>3</b>.",
+            "Abaikan tiga digit terakhir (507), sisa digit depan: <b>79</b>. Pangkat tiga terbesar yang ≤ 79: 4³ = 64 → puluhan <b>4</b>.",
+            "Gabungkan: <b>43</b>."
+          ]
+        },
+        {
+          "teks": "∛636.056 = ...",
+          "opsi": [
+            "85",
+            "86",
+            "87",
+            "88",
+            "96"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Lihat angka satuan: 6. Pangkat tiga yang berakhiran 6 adalah 6³ → akar berakhiran <b>6</b>.",
+            "Abaikan tiga digit terakhir (056), sisa digit depan: <b>636</b>. Pangkat tiga terbesar yang ≤ 636: 8³ = 512 → puluhan <b>8</b>.",
+            "Gabungkan: <b>86</b>."
+          ]
+        },
+        {
+          "teks": "∛300.763 = ...",
+          "opsi": [
+            "65",
+            "66",
+            "67",
+            "68",
+            "69"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Lihat angka satuan: 3. Pangkat tiga yang berakhiran 3 adalah 7³ → akar berakhiran <b>7</b>.",
+            "Abaikan tiga digit terakhir (763), sisa digit depan: <b>300</b>. Pangkat tiga terbesar yang ≤ 300: 6³ = 216 → puluhan <b>6</b>.",
+            "Gabungkan: <b>67</b>."
+          ]
+        },
+        {
+          "teks": "∛857.375 = ...",
+          "opsi": [
+            "93",
+            "94",
+            "95",
+            "96",
+            "97"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Lihat angka satuan: 5. Pangkat tiga yang berakhiran 5 adalah 5³ → akar berakhiran <b>5</b>.",
+            "Abaikan tiga digit terakhir (375), sisa digit depan: <b>857</b>. Pangkat tiga terbesar yang ≤ 857: 9³ = 729 → puluhan <b>9</b>.",
+            "Gabungkan: <b>95</b>."
+          ]
+        },
+        {
+          "teks": "∛274.625 = ...",
+          "opsi": [
+            "55",
+            "62",
+            "63",
+            "64",
+            "65"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Lihat angka satuan: 5. Pangkat tiga yang berakhiran 5 adalah 5³ → akar berakhiran <b>5</b>.",
+            "Abaikan tiga digit terakhir (625), sisa digit depan: <b>274</b>. Pangkat tiga terbesar yang ≤ 274: 6³ = 216 → puluhan <b>6</b>.",
+            "Gabungkan: <b>65</b>."
+          ]
+        },
+        {
+          "teks": "∛474.552 = ...",
+          "opsi": [
+            "72",
+            "76",
+            "77",
+            "78",
+            "79"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Lihat angka satuan: 2. Pangkat tiga yang berakhiran 2 adalah 8³ → akar berakhiran <b>8</b>.",
+            "Abaikan tiga digit terakhir (552), sisa digit depan: <b>474</b>. Pangkat tiga terbesar yang ≤ 474: 7³ = 343 → puluhan <b>7</b>.",
+            "Gabungkan: <b>78</b>."
+          ]
+        },
+        {
+          "teks": "∛970.299 = ...",
+          "opsi": [
+            "99",
+            "100",
+            "101",
+            "102",
+            "103"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Lihat angka satuan: 9. Pangkat tiga yang berakhiran 9 adalah 9³ → akar berakhiran <b>9</b>.",
+            "Abaikan tiga digit terakhir (299), sisa digit depan: <b>970</b>. Pangkat tiga terbesar yang ≤ 970: 9³ = 729 → puluhan <b>9</b>.",
+            "Gabungkan: <b>99</b>."
+          ]
+        },
+        {
+          "teks": "∛17.576 = ...",
+          "opsi": [
+            "25",
+            "26",
+            "27",
+            "28",
+            "36"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Lihat angka satuan: 6. Pangkat tiga yang berakhiran 6 adalah 6³ → akar berakhiran <b>6</b>.",
+            "Abaikan tiga digit terakhir (576), sisa digit depan: <b>17</b>. Pangkat tiga terbesar yang ≤ 17: 2³ = 8 → puluhan <b>2</b>.",
+            "Gabungkan: <b>26</b>."
+          ]
+        },
+        {
+          "teks": "∛32.768 = ...",
+          "opsi": [
+            "30",
+            "31",
+            "32",
+            "33",
+            "34"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Lihat angka satuan: 8. Pangkat tiga yang berakhiran 8 adalah 2³ → akar berakhiran <b>2</b>.",
+            "Abaikan tiga digit terakhir (768), sisa digit depan: <b>32</b>. Pangkat tiga terbesar yang ≤ 32: 3³ = 27 → puluhan <b>3</b>.",
+            "Gabungkan: <b>32</b>."
+          ]
+        },
+        {
+          "teks": "∛175.616 = ...",
+          "opsi": [
+            "46",
+            "54",
+            "55",
+            "56",
+            "57"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Lihat angka satuan: 6. Pangkat tiga yang berakhiran 6 adalah 6³ → akar berakhiran <b>6</b>.",
+            "Abaikan tiga digit terakhir (616), sisa digit depan: <b>175</b>. Pangkat tiga terbesar yang ≤ 175: 5³ = 125 → puluhan <b>5</b>.",
+            "Gabungkan: <b>56</b>."
+          ]
+        },
+        {
+          "teks": "∛185.193 = ...",
+          "opsi": [
+            "53",
+            "55",
+            "56",
+            "57",
+            "58"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Lihat angka satuan: 3. Pangkat tiga yang berakhiran 3 adalah 7³ → akar berakhiran <b>7</b>.",
+            "Abaikan tiga digit terakhir (193), sisa digit depan: <b>185</b>. Pangkat tiga terbesar yang ≤ 185: 5³ = 125 → puluhan <b>5</b>.",
+            "Gabungkan: <b>57</b>."
+          ]
+        },
+        {
+          "teks": "∛438.976 = ...",
+          "opsi": [
+            "76",
+            "77",
+            "78",
+            "79",
+            "86"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Lihat angka satuan: 6. Pangkat tiga yang berakhiran 6 adalah 6³ → akar berakhiran <b>6</b>.",
+            "Abaikan tiga digit terakhir (976), sisa digit depan: <b>438</b>. Pangkat tiga terbesar yang ≤ 438: 7³ = 343 → puluhan <b>7</b>.",
+            "Gabungkan: <b>76</b>."
+          ]
+        },
+        {
+          "teks": "∛884.736 = ...",
+          "opsi": [
+            "96",
+            "97",
+            "98",
+            "99",
+            "100"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Lihat angka satuan: 6. Pangkat tiga yang berakhiran 6 adalah 6³ → akar berakhiran <b>6</b>.",
+            "Abaikan tiga digit terakhir (736), sisa digit depan: <b>884</b>. Pangkat tiga terbesar yang ≤ 884: 9³ = 729 → puluhan <b>9</b>.",
+            "Gabungkan: <b>96</b>."
+          ]
+        },
+        {
+          "teks": "∛493.039 = ...",
+          "opsi": [
+            "77",
+            "78",
+            "79",
+            "80",
+            "81"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Lihat angka satuan: 9. Pangkat tiga yang berakhiran 9 adalah 9³ → akar berakhiran <b>9</b>.",
+            "Abaikan tiga digit terakhir (039), sisa digit depan: <b>493</b>. Pangkat tiga terbesar yang ≤ 493: 7³ = 343 → puluhan <b>7</b>.",
+            "Gabungkan: <b>79</b>."
+          ]
+        },
+        {
+          "teks": "∛804.357 = ...",
+          "opsi": [
+            "83",
+            "90",
+            "91",
+            "92",
+            "93"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Lihat angka satuan: 7. Pangkat tiga yang berakhiran 7 adalah 3³ → akar berakhiran <b>3</b>.",
+            "Abaikan tiga digit terakhir (357), sisa digit depan: <b>804</b>. Pangkat tiga terbesar yang ≤ 804: 9³ = 729 → puluhan <b>9</b>.",
+            "Gabungkan: <b>93</b>."
+          ]
+        },
+        {
+          "teks": "∛373.248 = ...",
+          "opsi": [
+            "71",
+            "72",
+            "73",
+            "74",
+            "78"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Lihat angka satuan: 8. Pangkat tiga yang berakhiran 8 adalah 2³ → akar berakhiran <b>2</b>.",
+            "Abaikan tiga digit terakhir (248), sisa digit depan: <b>373</b>. Pangkat tiga terbesar yang ≤ 373: 7³ = 343 → puluhan <b>7</b>.",
+            "Gabungkan: <b>72</b>."
+          ]
+        },
+        {
+          "teks": "∛59.319 = ...",
+          "opsi": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "49"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Lihat angka satuan: 9. Pangkat tiga yang berakhiran 9 adalah 9³ → akar berakhiran <b>9</b>.",
+            "Abaikan tiga digit terakhir (319), sisa digit depan: <b>59</b>. Pangkat tiga terbesar yang ≤ 59: 3³ = 27 → puluhan <b>3</b>.",
+            "Gabungkan: <b>39</b>."
+          ]
+        },
+        {
+          "teks": "∛456.533 = ...",
+          "opsi": [
+            "73",
+            "75",
+            "76",
+            "77",
+            "78"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Lihat angka satuan: 3. Pangkat tiga yang berakhiran 3 adalah 7³ → akar berakhiran <b>7</b>.",
+            "Abaikan tiga digit terakhir (533), sisa digit depan: <b>456</b>. Pangkat tiga terbesar yang ≤ 456: 7³ = 343 → puluhan <b>7</b>.",
+            "Gabungkan: <b>77</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Akar pangkat tiga cukup sering muncul, biasanya bilangan 4–5 digit yang hasilnya bulat dua digit.","bentuk":["∛3.375 = 15","∛ bilangan 5 digit seperti 24.389","Digabung: ∛ + √ dalam satu soal"],"tips":["Angka satuan pangkat tiga unik: 3³ berakhir 7, 7³ berakhir 3.","Puluhan ditebak dari bilangan setelah tiga digit terakhir dibuang."],"istilah":[{"kata":"Akar pangkat tiga","arti":"Bilangan yang jika dikali tiga kali dengan dirinya sendiri menghasilkan angka di dalam akar.","contoh":"∛3.375 = 15 karena 15 × 15 × 15 = 3.375."}],"hafalan":[{"judul":"Angka satuan pangkat tiga","isi":["1³=1, 2³=8, 3³=27, 4³=64, 5³=125","6³=216, 7³=343, 8³=512, 9³=729","Satuan 2↔8 dan 3↔7 bertukar, lainnya tetap"]}]},
       "teks": "∛3.375 = ...",
       "opsi": [
@@ -5083,6 +8461,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Desimal",
+      "ingat": [
+        "<b>Kali desimal:</b> hitung seperti bilangan bulat, lalu hitung jumlah angka di belakang koma.",
+        "<b>Bagi desimal:</b> geser koma pembagi sampai jadi bilangan bulat, dan geser koma yang dibagi dengan jumlah yang sama."
+      ],
+      "cepat": [
+        "<b>Ubah ke bilangan bulat sekaligus:</b> 0,15 × 0,4 : 0,02 = (15 × 4 : 2) lalu atur komanya: 30 dengan koma dihitung terpisah.",
+        "<b>Taksir besarnya:</b> 0,06 : 0,02 → \"berapa kali 0,02 masuk ke 0,06\" = 3. Opsi seperti 0,3 atau 30 hanya beda posisi koma."
+      ],
+      "variasi": [
+        {
+          "teks": "0,75 × 0,5 : 0,25 = ...",
+          "opsi": [
+            "0,0015",
+            "0,015",
+            "0,15",
+            "1,5",
+            "15"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "0,75 × 0,5: 75 × 5 = 375. Ada 2 + 1 = 3 digit desimal → <b>0,375</b>.",
+            "0,375 : 0,25: geser koma 2 langkah pada keduanya → 37,5 : 25.",
+            "37,5 : 25 = <b>1,5</b>."
+          ]
+        },
+        {
+          "teks": "0,75 × 0,2 : 0,05 = ...",
+          "opsi": [
+            "0,03",
+            "0,3",
+            "3",
+            "30",
+            "300"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "0,75 × 0,2: 75 × 2 = 150. Ada 2 + 1 = 3 digit desimal → <b>0,15</b>.",
+            "0,15 : 0,05: geser koma 2 langkah pada keduanya → 15 : 5.",
+            "15 : 5 = <b>3</b>."
+          ]
+        },
+        {
+          "teks": "0,7 × 0,6 : 0,01 = ...",
+          "opsi": [
+            "42",
+            "84",
+            "420",
+            "4.200",
+            "42.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "0,7 × 0,6: 70 × 6 = 420. Ada 2 + 1 = 3 digit desimal → <b>0,42</b>.",
+            "0,42 : 0,01: geser koma 2 langkah pada keduanya → 42 : 1.",
+            "42 : 1 = <b>42</b>."
+          ]
+        },
+        {
+          "teks": "0,5 × 0,3 : 0,01 = ...",
+          "opsi": [
+            "1,5",
+            "15",
+            "150",
+            "1.500",
+            "15.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "0,5 × 0,3: 50 × 3 = 150. Ada 2 + 1 = 3 digit desimal → <b>0,15</b>.",
+            "0,15 : 0,01: geser koma 2 langkah pada keduanya → 15 : 1.",
+            "15 : 1 = <b>15</b>."
+          ]
+        },
+        {
+          "teks": "0,4 × 0,3 : 0,03 = ...",
+          "opsi": [
+            "0,04",
+            "0,4",
+            "4",
+            "40",
+            "400"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "0,4 × 0,3: 40 × 3 = 120. Ada 2 + 1 = 3 digit desimal → <b>0,12</b>.",
+            "0,12 : 0,03: geser koma 2 langkah pada keduanya → 12 : 3.",
+            "12 : 3 = <b>4</b>."
+          ]
+        },
+        {
+          "teks": "0,15 × 0,8 : 0,05 = ...",
+          "opsi": [
+            "0,0024",
+            "0,024",
+            "0,24",
+            "1,2",
+            "2,4"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "0,15 × 0,8: 15 × 8 = 120. Ada 2 + 1 = 3 digit desimal → <b>0,12</b>.",
+            "0,12 : 0,05: geser koma 2 langkah pada keduanya → 12 : 5.",
+            "12 : 5 = <b>2,4</b>."
+          ]
+        },
+        {
+          "teks": "0,6 × 0,8 : 0,15 = ...",
+          "opsi": [
+            "0,0032",
+            "0,032",
+            "0,32",
+            "1,6",
+            "3,2"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "0,6 × 0,8: 60 × 8 = 480. Ada 2 + 1 = 3 digit desimal → <b>0,48</b>.",
+            "0,48 : 0,15: geser koma 2 langkah pada keduanya → 48 : 15.",
+            "48 : 15 = <b>3,2</b>."
+          ]
+        },
+        {
+          "teks": "0,6 × 0,3 : 0,01 = ...",
+          "opsi": [
+            "1,8",
+            "18",
+            "180",
+            "1.800",
+            "18.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "0,6 × 0,3: 60 × 3 = 180. Ada 2 + 1 = 3 digit desimal → <b>0,18</b>.",
+            "0,18 : 0,01: geser koma 2 langkah pada keduanya → 18 : 1.",
+            "18 : 1 = <b>18</b>."
+          ]
+        },
+        {
+          "teks": "0,05 × 0,5 : 0,05 = ...",
+          "opsi": [
+            "0,0005",
+            "0,005",
+            "0,05",
+            "0,5",
+            "5"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "0,05 × 0,5: 5 × 5 = 25. Ada 2 + 1 = 3 digit desimal → <b>0,025</b>.",
+            "0,025 : 0,05: geser koma 2 langkah pada keduanya → 2,5 : 5.",
+            "2,5 : 5 = <b>0,5</b>."
+          ]
+        },
+        {
+          "teks": "0,75 × 0,8 : 0,03 = ...",
+          "opsi": [
+            "20",
+            "40",
+            "200",
+            "2.000",
+            "20.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "0,75 × 0,8: 75 × 8 = 600. Ada 2 + 1 = 3 digit desimal → <b>0,6</b>.",
+            "0,6 : 0,03: geser koma 2 langkah pada keduanya → 60 : 3.",
+            "60 : 3 = <b>20</b>."
+          ]
+        },
+        {
+          "teks": "0,75 × 0,2 : 0,15 = ...",
+          "opsi": [
+            "0,01",
+            "0,1",
+            "1",
+            "10",
+            "100"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "0,75 × 0,2: 75 × 2 = 150. Ada 2 + 1 = 3 digit desimal → <b>0,15</b>.",
+            "0,15 : 0,15: geser koma 2 langkah pada keduanya → 15 : 15.",
+            "15 : 15 = <b>1</b>."
+          ]
+        },
+        {
+          "teks": "0,7 × 0,9 : 0,03 = ...",
+          "opsi": [
+            "2,1",
+            "21",
+            "210",
+            "2.100",
+            "21.000"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "0,7 × 0,9: 70 × 9 = 630. Ada 2 + 1 = 3 digit desimal → <b>0,63</b>.",
+            "0,63 : 0,03: geser koma 2 langkah pada keduanya → 63 : 3.",
+            "63 : 3 = <b>21</b>."
+          ]
+        },
+        {
+          "teks": "0,05 × 0,3 : 0,01 = ...",
+          "opsi": [
+            "1,5",
+            "3",
+            "15",
+            "150",
+            "1.500"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "0,05 × 0,3: 5 × 3 = 15. Ada 2 + 1 = 3 digit desimal → <b>0,015</b>.",
+            "0,015 : 0,01: geser koma 2 langkah pada keduanya → 1,5 : 1.",
+            "1,5 : 1 = <b>1,5</b>."
+          ]
+        },
+        {
+          "teks": "0,3 × 0,7 : 0,02 = ...",
+          "opsi": [
+            "0,0105",
+            "0,105",
+            "1,05",
+            "10,5",
+            "105"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "0,3 × 0,7: 30 × 7 = 210. Ada 2 + 1 = 3 digit desimal → <b>0,21</b>.",
+            "0,21 : 0,02: geser koma 2 langkah pada keduanya → 21 : 2.",
+            "21 : 2 = <b>10,5</b>."
+          ]
+        },
+        {
+          "teks": "0,95 × 0,5 : 0,05 = ...",
+          "opsi": [
+            "0,095",
+            "0,95",
+            "9,5",
+            "95",
+            "950"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "0,95 × 0,5: 95 × 5 = 475. Ada 2 + 1 = 3 digit desimal → <b>0,475</b>.",
+            "0,475 : 0,05: geser koma 2 langkah pada keduanya → 47,5 : 5.",
+            "47,5 : 5 = <b>9,5</b>."
+          ]
+        },
+        {
+          "teks": "0,8 × 0,9 : 0,15 = ...",
+          "opsi": [
+            "0,0048",
+            "0,048",
+            "0,48",
+            "4,8",
+            "48"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "0,8 × 0,9: 80 × 9 = 720. Ada 2 + 1 = 3 digit desimal → <b>0,72</b>.",
+            "0,72 : 0,15: geser koma 2 langkah pada keduanya → 72 : 15.",
+            "72 : 15 = <b>4,8</b>."
+          ]
+        },
+        {
+          "teks": "0,15 × 0,6 : 0,02 = ...",
+          "opsi": [
+            "0,45",
+            "4,5",
+            "45",
+            "450",
+            "4.500"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "0,15 × 0,6: 15 × 6 = 90. Ada 2 + 1 = 3 digit desimal → <b>0,09</b>.",
+            "0,09 : 0,02: geser koma 2 langkah pada keduanya → 9 : 2.",
+            "9 : 2 = <b>4,5</b>."
+          ]
+        },
+        {
+          "teks": "0,6 × 0,1 : 0,03 = ...",
+          "opsi": [
+            "2",
+            "4",
+            "20",
+            "200",
+            "2.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "0,6 × 0,1: 60 × 1 = 60. Ada 2 + 1 = 3 digit desimal → <b>0,06</b>.",
+            "0,06 : 0,03: geser koma 2 langkah pada keduanya → 6 : 3.",
+            "6 : 3 = <b>2</b>."
+          ]
+        },
+        {
+          "teks": "0,6 × 0,7 : 0,02 = ...",
+          "opsi": [
+            "0,021",
+            "0,21",
+            "2,1",
+            "11",
+            "21"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "0,6 × 0,7: 60 × 7 = 420. Ada 2 + 1 = 3 digit desimal → <b>0,42</b>.",
+            "0,42 : 0,02: geser koma 2 langkah pada keduanya → 42 : 2.",
+            "42 : 2 = <b>21</b>."
+          ]
+        },
+        {
+          "teks": "0,45 × 0,8 : 0,15 = ...",
+          "opsi": [
+            "0,0024",
+            "0,024",
+            "0,24",
+            "1,2",
+            "2,4"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "0,45 × 0,8: 45 × 8 = 360. Ada 2 + 1 = 3 digit desimal → <b>0,36</b>.",
+            "0,36 : 0,15: geser koma 2 langkah pada keduanya → 36 : 15.",
+            "36 : 15 = <b>2,4</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Operasi desimal kali-bagi cukup sering keluar. Jebakannya ada di posisi koma.","bentuk":["0,15 × 0,4 : 0,02","Desimal dibagi desimal: 0,36 : 0,012","Desimal dan pecahan campur"],"tips":["Hilangkan koma dengan mengali 10, 100, atau 1.000 pada pembilang dan penyebut.","Hitung angkanya dulu, baru atur jumlah digit di belakang koma."],"istilah":[{"kata":"Desimal","arti":"Bilangan dengan koma. Banyak angka di belakang koma menentukan letak koma di hasil.","contoh":"0,15 × 0,4 = 0,060 (tiga angka di belakang koma)."}]},
       "teks": "0,15 × 0,4 : 0,02 = ...",
       "opsi": [
@@ -5123,6 +8831,336 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Selisih kuadrat",
+      "ingat": [
+        "<b>a² − b² = (a − b)(a + b).</b> Selisih kali jumlah.",
+        "<b>Urutan penting:</b> kalau yang dikurangi lebih besar (48² − 52²), hasilnya negatif."
+      ],
+      "cepat": [
+        "<b>Angka mengapit angka bulat:</b> 48 dan 52 mengapit 50 → jumlahnya 100. Tinggal kali selisihnya.",
+        "<b>Coret cepat:</b> cek tanda dulu (positif/negatif), baru besarnya."
+      ],
+      "variasi": [
+        {
+          "teks": "195² − 205² = ...",
+          "opsi": [
+            "−4.320",
+            "−4.240",
+            "−4.160",
+            "−4.080",
+            "−4.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 195, b = 205.",
+            "(195 − 205) = −10 dan (195 + 205) = 400.",
+            "−10 × 400 = <b>−4.000</b>."
+          ]
+        },
+        {
+          "teks": "51² − 49² = ...",
+          "opsi": [
+            "196",
+            "200",
+            "220",
+            "240",
+            "260"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 51, b = 49.",
+            "(51 − 49) = 2 dan (51 + 49) = 100.",
+            "2 × 100 = <b>200</b>."
+          ]
+        },
+        {
+          "teks": "65² − 55² = ...",
+          "opsi": [
+            "1.000",
+            "1.180",
+            "1.200",
+            "1.224",
+            "1.248"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 65, b = 55.",
+            "(65 − 55) = 10 dan (65 + 55) = 120.",
+            "10 × 120 = <b>1.200</b>."
+          ]
+        },
+        {
+          "teks": "87² − 93² = ...",
+          "opsi": [
+            "−1.224",
+            "−1.188",
+            "−1.152",
+            "−1.116",
+            "−1.080"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 87, b = 93.",
+            "(87 − 93) = −6 dan (87 + 93) = 180.",
+            "−6 × 180 = <b>−1.080</b>."
+          ]
+        },
+        {
+          "teks": "53² − 47² = ...",
+          "opsi": [
+            "600",
+            "620",
+            "640",
+            "660",
+            "680"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 53, b = 47.",
+            "(53 − 47) = 6 dan (53 + 47) = 100.",
+            "6 × 100 = <b>600</b>."
+          ]
+        },
+        {
+          "teks": "204² − 196² = ...",
+          "opsi": [
+            "800",
+            "1.600",
+            "3.184",
+            "3.200",
+            "3.280"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 204, b = 196.",
+            "(204 − 196) = 8 dan (204 + 196) = 400.",
+            "8 × 400 = <b>3.200</b>."
+          ]
+        },
+        {
+          "teks": "146² − 154² = ...",
+          "opsi": [
+            "−2.640",
+            "−2.580",
+            "−2.520",
+            "−2.460",
+            "−2.400"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 146, b = 154.",
+            "(146 − 154) = −8 dan (146 + 154) = 300.",
+            "−8 × 300 = <b>−2.400</b>."
+          ]
+        },
+        {
+          "teks": "61² − 59² = ...",
+          "opsi": [
+            "120",
+            "200",
+            "236",
+            "240",
+            "264"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 61, b = 59.",
+            "(61 − 59) = 2 dan (61 + 59) = 120.",
+            "2 × 120 = <b>240</b>."
+          ]
+        },
+        {
+          "teks": "101² − 99² = ...",
+          "opsi": [
+            "396",
+            "400",
+            "440",
+            "480",
+            "520"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 101, b = 99.",
+            "(101 − 99) = 2 dan (101 + 99) = 200.",
+            "2 × 200 = <b>400</b>."
+          ]
+        },
+        {
+          "teks": "25² − 35² = ...",
+          "opsi": [
+            "−1.000",
+            "−612",
+            "−600",
+            "−580",
+            "−300"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 25, b = 35.",
+            "(25 − 35) = −10 dan (25 + 35) = 60.",
+            "−10 × 60 = <b>−600</b>."
+          ]
+        },
+        {
+          "teks": "205² − 195² = ...",
+          "opsi": [
+            "2.000",
+            "3.980",
+            "4.000",
+            "4.080",
+            "4.160"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 205, b = 195.",
+            "(205 − 195) = 10 dan (205 + 195) = 400.",
+            "10 × 400 = <b>4.000</b>."
+          ]
+        },
+        {
+          "teks": "42² − 38² = ...",
+          "opsi": [
+            "320",
+            "336",
+            "352",
+            "368",
+            "400"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 42, b = 38.",
+            "(42 − 38) = 4 dan (42 + 38) = 80.",
+            "4 × 80 = <b>320</b>."
+          ]
+        },
+        {
+          "teks": "16² − 24² = ...",
+          "opsi": [
+            "−800",
+            "−328",
+            "−320",
+            "−304",
+            "−160"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 16, b = 24.",
+            "(16 − 24) = −8 dan (16 + 24) = 40.",
+            "−8 × 40 = <b>−320</b>."
+          ]
+        },
+        {
+          "teks": "82² − 78² = ...",
+          "opsi": [
+            "16",
+            "320",
+            "400",
+            "632",
+            "640"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 82, b = 78.",
+            "(82 − 78) = 4 dan (82 + 78) = 160.",
+            "4 × 160 = <b>640</b>."
+          ]
+        },
+        {
+          "teks": "23² − 17² = ...",
+          "opsi": [
+            "228",
+            "240",
+            "248",
+            "256",
+            "600"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 23, b = 17.",
+            "(23 − 17) = 6 dan (23 + 17) = 40.",
+            "6 × 40 = <b>240</b>."
+          ]
+        },
+        {
+          "teks": "76² − 84² = ...",
+          "opsi": [
+            "−1.376",
+            "−1.344",
+            "−1.312",
+            "−1.280",
+            "−1.264"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 76, b = 84.",
+            "(76 − 84) = −8 dan (76 + 84) = 160.",
+            "−8 × 160 = <b>−1.280</b>."
+          ]
+        },
+        {
+          "teks": "81² − 79² = ...",
+          "opsi": [
+            "320",
+            "352",
+            "384",
+            "416",
+            "448"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 81, b = 79.",
+            "(81 − 79) = 2 dan (81 + 79) = 160.",
+            "2 × 160 = <b>320</b>."
+          ]
+        },
+        {
+          "teks": "152² − 148² = ...",
+          "opsi": [
+            "1.192",
+            "1.200",
+            "1.260",
+            "1.320",
+            "1.380"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 152, b = 148.",
+            "(152 − 148) = 4 dan (152 + 148) = 300.",
+            "4 × 300 = <b>1.200</b>."
+          ]
+        },
+        {
+          "teks": "45² − 55² = ...",
+          "opsi": [
+            "−1.000",
+            "−980",
+            "−500",
+            "100",
+            "1.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 45, b = 55.",
+            "(45 − 55) = −10 dan (45 + 55) = 100.",
+            "−10 × 100 = <b>−1.000</b>."
+          ]
+        },
+        {
+          "teks": "153² − 147² = ...",
+          "opsi": [
+            "600",
+            "900",
+            "1.788",
+            "1.800",
+            "1.860"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Pakai a² − b² = (a − b)(a + b), dengan a = 153, b = 147.",
+            "(153 − 147) = 6 dan (153 + 147) = 300.",
+            "6 × 300 = <b>1.800</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Selisih kuadrat cukup sering muncul. Kalau dihitung manual akan lama, tetapi dengan rumus jadi sangat cepat.","bentuk":["48² − 52² = (48 − 52)(48 + 52)","Hasil negatif yang menjebak","Variasi: 1.001² − 999²"],"tips":["a² − b² = (a − b)(a + b).","Perhatikan tanda: kalau a < b hasilnya negatif."],"istilah":[{"kata":"Selisih kuadrat","arti":"Bentuk a² − b² yang bisa diubah menjadi (a − b)(a + b).","contoh":"48² − 52² = (−4)(100) = −400."}]},
       "teks": "48² − 52² = ...",
       "opsi": [
@@ -5165,6 +9203,505 @@
       "topik": "berhitung",
       "level": "sedang",
       "judul": "Persen bertingkat",
+      "ingat": [
+        "<b>\"Dari\" = kali.</b> 25% dari 40% = 1/4 × 2/5.",
+        "<b>Diskon bertingkat:</b> diskon 50% + 20% bukan 70%, karena diskon kedua dihitung dari harga yang sudah turun."
+      ],
+      "cepat": [
+        "<b>Ubah ke pecahan lalu coret:</b> 1/4 × 2/5 × 600 = 600/10 = 60.",
+        "<b>Urutan bebas:</b> pilih yang paling gampang dihitung duluan."
+      ],
+      "variasi": [
+        {
+          "teks": "10% dari 40% dari 600 = ...",
+          "opsi": [
+            "9",
+            "14",
+            "19",
+            "24",
+            "60"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "40% dari 600 = 2/5 × 600 = 240.",
+            "10% dari 240 = 1/10 × 240 = <b>24</b>."
+          ]
+        },
+        {
+          "teks": "75% dari 20% dari 480 = ...",
+          "opsi": [
+            "42",
+            "57",
+            "72",
+            "96",
+            "360"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "20% dari 480 = 1/5 × 480 = 96.",
+            "75% dari 96 = 3/4 × 96 = <b>72</b>."
+          ]
+        },
+        {
+          "teks": "20% dari 60% dari 1.500 = ...",
+          "opsi": [
+            "110",
+            "145",
+            "180",
+            "300",
+            "600"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "60% dari 1.500 = 3/5 × 1.500 = 900.",
+            "20% dari 900 = 1/5 × 900 = <b>180</b>."
+          ]
+        },
+        {
+          "teks": "80% dari 20% dari 400 = ...",
+          "opsi": [
+            "64",
+            "79",
+            "80",
+            "320",
+            "400"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "20% dari 400 = 1/5 × 400 = 80.",
+            "80% dari 80 = 4/5 × 80 = <b>64</b>."
+          ]
+        },
+        {
+          "teks": "10% dari 75% dari 600 = ...",
+          "opsi": [
+            "5",
+            "15",
+            "25",
+            "35",
+            "45"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "75% dari 600 = 3/4 × 600 = 450.",
+            "10% dari 450 = 1/10 × 450 = <b>45</b>."
+          ]
+        },
+        {
+          "teks": "75% dari 10% dari 1.200 = ...",
+          "opsi": [
+            "70",
+            "90",
+            "120",
+            "900",
+            "1.020"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "10% dari 1.200 = 1/10 × 1.200 = 120.",
+            "75% dari 120 = 3/4 × 120 = <b>90</b>."
+          ]
+        },
+        {
+          "teks": "50% dari 25% dari 2.000 = ...",
+          "opsi": [
+            "200",
+            "250",
+            "500",
+            "1.000",
+            "1.500"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "25% dari 2.000 = 1/4 × 2.000 = 500.",
+            "50% dari 500 = 1/2 × 500 = <b>250</b>."
+          ]
+        },
+        {
+          "teks": "40% dari 25% dari 400 = ...",
+          "opsi": [
+            "10",
+            "20",
+            "30",
+            "40",
+            "100"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "25% dari 400 = 1/4 × 400 = 100.",
+            "40% dari 100 = 2/5 × 100 = <b>40</b>."
+          ]
+        },
+        {
+          "teks": "20% dari 50% dari 500 = ...",
+          "opsi": [
+            "10",
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "50% dari 500 = 1/2 × 500 = 250.",
+            "20% dari 250 = 1/5 × 250 = <b>50</b>."
+          ]
+        },
+        {
+          "teks": "40% dari 10% dari 2.000 = ...",
+          "opsi": [
+            "80",
+            "95",
+            "200",
+            "800",
+            "1.000"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "10% dari 2.000 = 1/10 × 2.000 = 200.",
+            "40% dari 200 = 2/5 × 200 = <b>80</b>."
+          ]
+        },
+        {
+          "teks": "80% dari 40% dari 600 = ...",
+          "opsi": [
+            "112",
+            "152",
+            "192",
+            "240",
+            "480"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "40% dari 600 = 2/5 × 600 = 240.",
+            "80% dari 240 = 4/5 × 240 = <b>192</b>."
+          ]
+        },
+        {
+          "teks": "60% dari 10% dari 1.000 = ...",
+          "opsi": [
+            "20",
+            "30",
+            "40",
+            "50",
+            "60"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "10% dari 1.000 = 1/10 × 1.000 = 100.",
+            "60% dari 100 = 3/5 × 100 = <b>60</b>."
+          ]
+        },
+        {
+          "teks": "25% dari 20% dari 600 = ...",
+          "opsi": [
+            "30",
+            "35",
+            "120",
+            "150",
+            "270"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "20% dari 600 = 1/5 × 600 = 120.",
+            "25% dari 120 = 1/4 × 120 = <b>30</b>."
+          ]
+        },
+        {
+          "teks": "40% dari 60% dari 800 = ...",
+          "opsi": [
+            "112",
+            "152",
+            "160",
+            "192",
+            "320"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "60% dari 800 = 3/5 × 800 = 480.",
+            "40% dari 480 = 2/5 × 480 = <b>192</b>."
+          ]
+        },
+        {
+          "teks": "50% dari 20% dari 240 = ...",
+          "opsi": [
+            "24",
+            "29",
+            "48",
+            "120",
+            "168"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "20% dari 240 = 1/5 × 240 = 48.",
+            "50% dari 48 = 1/2 × 48 = <b>24</b>."
+          ]
+        },
+        {
+          "teks": "50% dari 60% dari 800 = ...",
+          "opsi": [
+            "90",
+            "140",
+            "190",
+            "240",
+            "400"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "60% dari 800 = 3/5 × 800 = 480.",
+            "50% dari 480 = 1/2 × 480 = <b>240</b>."
+          ]
+        },
+        {
+          "teks": "60% dari 50% dari 900 = ...",
+          "opsi": [
+            "50",
+            "105",
+            "160",
+            "215",
+            "270"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "50% dari 900 = 1/2 × 900 = 450.",
+            "60% dari 450 = 3/5 × 450 = <b>270</b>."
+          ]
+        },
+        {
+          "teks": "60% dari 50% dari 1.500 = ...",
+          "opsi": [
+            "360",
+            "450",
+            "750",
+            "900",
+            "1.650"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "50% dari 1.500 = 1/2 × 1.500 = 750.",
+            "60% dari 750 = 3/5 × 750 = <b>450</b>."
+          ]
+        },
+        {
+          "teks": "80% dari 20% dari 900 = ...",
+          "opsi": [
+            "84",
+            "114",
+            "144",
+            "180",
+            "720"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "20% dari 900 = 1/5 × 900 = 180.",
+            "80% dari 180 = 4/5 × 180 = <b>144</b>."
+          ]
+        },
+        {
+          "teks": "10% dari 80% dari 200 = ...",
+          "opsi": [
+            "11",
+            "16",
+            "20",
+            "140",
+            "160"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "80% dari 200 = 4/5 × 200 = 160.",
+            "10% dari 160 = 1/10 × 160 = <b>16</b>."
+          ]
+        }
+      ],
+      "tabel": [
+        {
+          "judul": "Tabel persen lengkap",
+          "kolom": [
+            "Persen",
+            "Pecahan",
+            "Desimal",
+            "Cara cepat",
+            "Contoh: dari 240"
+          ],
+          "baris": [
+            [
+              "1%",
+              "1/100",
+              "0,01",
+              "geser koma 2 langkah ke kiri",
+              "2,4"
+            ],
+            [
+              "2%",
+              "1/50",
+              "0,02",
+              "1% × 2",
+              "4,8"
+            ],
+            [
+              "2,5%",
+              "1/40",
+              "0,025",
+              "10% : 4",
+              "6"
+            ],
+            [
+              "5%",
+              "1/20",
+              "0,05",
+              "10% : 2",
+              "12"
+            ],
+            [
+              "10%",
+              "1/10",
+              "0,1",
+              "geser koma 1 langkah ke kiri",
+              "24"
+            ],
+            [
+              "12,5%",
+              "1/8",
+              "0,125",
+              "bagi 2 tiga kali (: 8)",
+              "30"
+            ],
+            [
+              "15%",
+              "3/20",
+              "0,15",
+              "10% + 5%",
+              "36"
+            ],
+            [
+              "20%",
+              "1/5",
+              "0,2",
+              "10% × 2",
+              "48"
+            ],
+            [
+              "25%",
+              "1/4",
+              "0,25",
+              "bagi 2 dua kali (: 4)",
+              "60"
+            ],
+            [
+              "30%",
+              "3/10",
+              "0,3",
+              "10% × 3",
+              "72"
+            ],
+            [
+              "33⅓%",
+              "1/3",
+              "0,333…",
+              ": 3",
+              "80"
+            ],
+            [
+              "37,5%",
+              "3/8",
+              "0,375",
+              ": 8 lalu × 3",
+              "90"
+            ],
+            [
+              "40%",
+              "2/5",
+              "0,4",
+              "10% × 4",
+              "96"
+            ],
+            [
+              "50%",
+              "1/2",
+              "0,5",
+              ": 2",
+              "120"
+            ],
+            [
+              "60%",
+              "3/5",
+              "0,6",
+              "10% × 6",
+              "144"
+            ],
+            [
+              "62,5%",
+              "5/8",
+              "0,625",
+              ": 8 lalu × 5",
+              "150"
+            ],
+            [
+              "66⅔%",
+              "2/3",
+              "0,666…",
+              ": 3 lalu × 2",
+              "160"
+            ],
+            [
+              "75%",
+              "3/4",
+              "0,75",
+              "angka − 25%",
+              "180"
+            ],
+            [
+              "80%",
+              "4/5",
+              "0,8",
+              "angka − 20%",
+              "192"
+            ],
+            [
+              "87,5%",
+              "7/8",
+              "0,875",
+              "angka − 12,5%",
+              "210"
+            ],
+            [
+              "90%",
+              "9/10",
+              "0,9",
+              "angka − 10%",
+              "216"
+            ],
+            [
+              "100%",
+              "1",
+              "1",
+              "angkanya sendiri",
+              "240"
+            ],
+            [
+              "125%",
+              "5/4",
+              "1,25",
+              "angka + 25%",
+              "300"
+            ],
+            [
+              "150%",
+              "3/2",
+              "1,5",
+              "angka + 50%",
+              "360"
+            ]
+          ],
+          "catatan": [
+            "<b>Persen</b> artinya \"per seratus\": 5% = 5/100. <b>Persentase</b> adalah besarnya suatu bagian dibanding keseluruhan, dinyatakan dalam persen.",
+            "Rumus persentase: <b>bagian : keseluruhan × 100%</b>. Contoh: 30 dari 240 → 30 : 240 × 100% = 12,5%.",
+            "Mencari bagian: <b>persen × keseluruhan</b>. Contoh: 5% × 240 → 10% = 24, lalu bagi 2 = <b>12</b>.",
+            "Mencari keseluruhan: <b>bagian : persen</b>. Contoh: 25% dari suatu angka = 60 → angkanya 60 × 4 = 240.",
+            "Kalau persennya tidak ada di tabel, pecah jadi persen yang ada: 35% = 25% + 10%, 45% = 50% − 5%, 17,5% = 12,5% + 5%."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"cukup","ringkas":"Persen bertingkat cukup sering keluar di berhitung dan di soal cerita.","bentuk":["25% dari 40% dari 600","Urutan persen ditukar (hasilnya sama)","Persen dari pecahan: 30% dari 2/3 dari 90"],"tips":["Kalikan semua persen sebagai pecahan: 1/4 × 2/5 × 600.","Urutan perkalian bebas, pilih yang paling mudah dibagi."],"istilah":[{"kata":"Persen bertingkat","arti":"Persen yang dihitung dari hasil persen sebelumnya.","contoh":"25% dari 40% dari 600 = 1/4 × 2/5 × 600 = 60."}]},
       "teks": "25% dari 40% dari 600 = ...",
       "opsi": [
@@ -5204,6 +9741,336 @@
       "topik": "berhitung",
       "level": "sulit",
       "judul": "Faktorkan dulu",
+      "ingat": [
+        "<b>Cari angka yang muncul dua kali</b>, lalu keluarkan (faktorkan).",
+        "<b>Seperti belanja:</b> 47 buku harga 63 + 47 buku harga 37 = 47 buku harga 100."
+      ],
+      "cepat": [
+        "<b>x × y − y² = y × (x − y).</b> 101 × 99 − 99² = 99 × 2 = 198.",
+        "<b>Cari pasangan yang jadi 100:</b> 63 + 37 = 100, jadi 47 × 63 + 47 × 37 = 4.700."
+      ],
+      "variasi": [
+        {
+          "teks": "105 × 95 − 95² = ...",
+          "opsi": [
+            "10",
+            "100",
+            "760",
+            "855",
+            "950"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Tulis 95² sebagai 95 × 95.",
+            "105 × 95 − 95 × 95 = 95 × (105 − 95).",
+            "= 95 × 10 = <b>950</b>."
+          ]
+        },
+        {
+          "teks": "43 × 82 + 43 × 18 = ...",
+          "opsi": [
+            "4.200",
+            "4.257",
+            "4.300",
+            "4.343",
+            "4.400"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "43 muncul di kedua suku, jadi keluarkan: 43 × (82 + 18).",
+            "82 + 18 = 100.",
+            "43 × 100 = <b>4.300</b>."
+          ]
+        },
+        {
+          "teks": "201 × 199 − 199² = ...",
+          "opsi": [
+            "2",
+            "4",
+            "199",
+            "398",
+            "402"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Tulis 199² sebagai 199 × 199.",
+            "201 × 199 − 199 × 199 = 199 × (201 − 199).",
+            "= 199 × 2 = <b>398</b>."
+          ]
+        },
+        {
+          "teks": "91 × 76 + 91 × 24 = ...",
+          "opsi": [
+            "9.009",
+            "9.100",
+            "9.191",
+            "9.200",
+            "9.300"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "91 muncul di kedua suku, jadi keluarkan: 91 × (76 + 24).",
+            "76 + 24 = 100.",
+            "91 × 100 = <b>9.100</b>."
+          ]
+        },
+        {
+          "teks": "51 × 49 − 49² = ...",
+          "opsi": [
+            "2",
+            "4",
+            "49",
+            "98",
+            "102"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Tulis 49² sebagai 49 × 49.",
+            "51 × 49 − 49 × 49 = 49 × (51 − 49).",
+            "= 49 × 2 = <b>98</b>."
+          ]
+        },
+        {
+          "teks": "72 × 31 + 72 × 69 = ...",
+          "opsi": [
+            "7.100",
+            "7.128",
+            "7.200",
+            "7.272",
+            "7.300"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "72 muncul di kedua suku, jadi keluarkan: 72 × (31 + 69).",
+            "31 + 69 = 100.",
+            "72 × 100 = <b>7.200</b>."
+          ]
+        },
+        {
+          "teks": "202 × 198 − 198² = ...",
+          "opsi": [
+            "4",
+            "16",
+            "594",
+            "792",
+            "808"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "Tulis 198² sebagai 198 × 198.",
+            "202 × 198 − 198 × 198 = 198 × (202 − 198).",
+            "= 198 × 4 = <b>792</b>."
+          ]
+        },
+        {
+          "teks": "24 × 37 + 24 × 63 = ...",
+          "opsi": [
+            "2.300",
+            "2.376",
+            "2.400",
+            "2.424",
+            "2.500"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "24 muncul di kedua suku, jadi keluarkan: 24 × (37 + 63).",
+            "37 + 63 = 100.",
+            "24 × 100 = <b>2.400</b>."
+          ]
+        },
+        {
+          "teks": "203 × 197 − 197² = ...",
+          "opsi": [
+            "985",
+            "1.182",
+            "1.218",
+            "1.379",
+            "1.576"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Tulis 197² sebagai 197 × 197.",
+            "203 × 197 − 197 × 197 = 197 × (203 − 197).",
+            "= 197 × 6 = <b>1.182</b>."
+          ]
+        },
+        {
+          "teks": "30 × 14 + 30 × 86 = ...",
+          "opsi": [
+            "506",
+            "2.700",
+            "2.900",
+            "2.970",
+            "3.000"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "30 muncul di kedua suku, jadi keluarkan: 30 × (14 + 86).",
+            "14 + 86 = 100.",
+            "30 × 100 = <b>3.000</b>."
+          ]
+        },
+        {
+          "teks": "56 × 44 − 44² = ...",
+          "opsi": [
+            "528",
+            "572",
+            "616",
+            "660",
+            "672"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Tulis 44² sebagai 44 × 44.",
+            "56 × 44 − 44 × 44 = 44 × (56 − 44).",
+            "= 44 × 12 = <b>528</b>."
+          ]
+        },
+        {
+          "teks": "50 × 53 + 50 × 47 = ...",
+          "opsi": [
+            "4.500",
+            "4.900",
+            "4.950",
+            "5.000",
+            "5.050"
+          ],
+          "jawab": 3,
+          "langkah": [
+            "50 muncul di kedua suku, jadi keluarkan: 50 × (53 + 47).",
+            "53 + 47 = 100.",
+            "50 × 100 = <b>5.000</b>."
+          ]
+        },
+        {
+          "teks": "52 × 48 − 48² = ...",
+          "opsi": [
+            "144",
+            "192",
+            "208",
+            "240",
+            "288"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "Tulis 48² sebagai 48 × 48.",
+            "52 × 48 − 48 × 48 = 48 × (52 − 48).",
+            "= 48 × 4 = <b>192</b>."
+          ]
+        },
+        {
+          "teks": "16 × 18 + 16 × 82 = ...",
+          "opsi": [
+            "1.584",
+            "1.600",
+            "1.616",
+            "1.700",
+            "1.800"
+          ],
+          "jawab": 1,
+          "langkah": [
+            "16 muncul di kedua suku, jadi keluarkan: 16 × (18 + 82).",
+            "18 + 82 = 100.",
+            "16 × 100 = <b>1.600</b>."
+          ]
+        },
+        {
+          "teks": "206 × 194 − 194² = ...",
+          "opsi": [
+            "12",
+            "144",
+            "1.940",
+            "2.134",
+            "2.328"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Tulis 194² sebagai 194 × 194.",
+            "206 × 194 − 194 × 194 = 194 × (206 − 194).",
+            "= 194 × 12 = <b>2.328</b>."
+          ]
+        },
+        {
+          "teks": "61 × 48 + 61 × 52 = ...",
+          "opsi": [
+            "6.100",
+            "6.161",
+            "6.200",
+            "6.300",
+            "6.400"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "61 muncul di kedua suku, jadi keluarkan: 61 × (48 + 52).",
+            "48 + 52 = 100.",
+            "61 × 100 = <b>6.100</b>."
+          ]
+        },
+        {
+          "teks": "53 × 47 − 47² = ...",
+          "opsi": [
+            "282",
+            "318",
+            "329",
+            "376",
+            "423"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "Tulis 47² sebagai 47 × 47.",
+            "53 × 47 − 47 × 47 = 47 × (53 − 47).",
+            "= 47 × 6 = <b>282</b>."
+          ]
+        },
+        {
+          "teks": "74 × 13 + 74 × 87 = ...",
+          "opsi": [
+            "7.400",
+            "7.474",
+            "7.500",
+            "7.600",
+            "7.700"
+          ],
+          "jawab": 0,
+          "langkah": [
+            "74 muncul di kedua suku, jadi keluarkan: 74 × (13 + 87).",
+            "13 + 87 = 100.",
+            "74 × 100 = <b>7.400</b>."
+          ]
+        },
+        {
+          "teks": "55 × 45 − 45² = ...",
+          "opsi": [
+            "10",
+            "100",
+            "360",
+            "405",
+            "450"
+          ],
+          "jawab": 4,
+          "langkah": [
+            "Tulis 45² sebagai 45 × 45.",
+            "55 × 45 − 45 × 45 = 45 × (55 − 45).",
+            "= 45 × 10 = <b>450</b>."
+          ]
+        },
+        {
+          "teks": "89 × 69 + 89 × 31 = ...",
+          "opsi": [
+            "8.800",
+            "8.811",
+            "8.900",
+            "8.989",
+            "9.000"
+          ],
+          "jawab": 2,
+          "langkah": [
+            "89 muncul di kedua suku, jadi keluarkan: 89 × (69 + 31).",
+            "69 + 31 = 100.",
+            "89 × 100 = <b>8.900</b>."
+          ]
+        }
+      ],
       "skd": {"frekuensi":"jarang","ringkas":"Soal yang harus difaktorkan dulu jarang keluar, tetapi muncul sebagai soal hitung versi HOTS.","bentuk":["101 × 99 − 99² = 99 × (101 − 99)","47 × 53 + 47 × 47","Faktor bersama dalam pembagian"],"tips":["Cari bilangan yang muncul dua kali, lalu keluarkan sebagai faktor.","Kalau angkanya terlihat berat, hampir pasti ada faktor bersama."],"istilah":[{"kata":"Faktor bersama","arti":"Bilangan yang muncul di beberapa suku sehingga bisa dikeluarkan.","contoh":"101 × 99 − 99 × 99 = 99 × (101 − 99)."}]},
       "teks": "101 × 99 − 99² = ...",
       "opsi": [

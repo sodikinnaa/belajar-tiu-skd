@@ -94,7 +94,7 @@ Sebagai *peserta pemula*, saya ingin mengerjakan banyak soal dengan pola yang sa
 - Grid nomor berwarna hijau (benar), merah (salah), dan bergaris (posisi saat ini).
 - Tombol "Cek jawaban", "← Sebelumnya", dan "Berikutnya →" ada di satu baris di atas soal, supaya bisa pindah soal tanpa scroll ke bawah. Tidak ada tulisan "Soal X dari 20" karena posisi sudah terlihat dari kotak nomor yang bergaris di grid; baris itu hanya menampilkan ✓ Benar atau ✗ Salah setelah dicek.
 - Skor tampil di atas ("3 benar dari 4 dijawab"), dan "Ulangi semua" meminta konfirmasi klik kedua.
-- Saat ini tersedia di topik Deret, Perkalian Dasar, dan Perkalian Cepat (33 soal, 660 soal lain).
+- Saat ini tersedia di topik Deret, Perkalian Dasar, Perkalian Cepat, dan Berhitung Cepat (46 soal, 920 soal lain). Soal lain Berhitung Cepat dibuat dengan `scripts/buat-soal-lain-berhitung.js`: kuncinya dihitung ulang otomatis, posisi kunci tersebar rata di A–E (4 per huruf), dan semua opsi bernilai positif jika jawabannya positif.
 
 **US-2.9 ✅ Info peluang muncul di SKD (tab ★ Info SKD)**
 Sebagai *peserta sibuk*, saya ingin tahu seberapa sering pola sebuah soal keluar di SKD, agar bisa memprioritaskan pola yang paling sering.
@@ -120,8 +120,11 @@ Sebagai *peserta pemula* yang lemah di hitungan dasar, saya ingin latihan perkal
 Sebagai *peserta pemula*, saya ingin cara mengingat perkalian yang nempel di otak dan trik yang lebih cepat dari langkah dasar, agar tidak perlu menghitung ulang setiap kali.
 - Pembahasan punya bagian **🧠 Cara gampang mengingat** (di-highlight kuning). Isinya mengaitkan angka dengan benda sehari-hari: kali 4 = roda mobil, kali 5 = menit di jam dinding, kali 6 = kaki semut, kali 7 = hari dalam seminggu (3 minggu = 21 hari), kali 8 = kaki laba-laba, 8 × 8 = 64 kotak papan catur, dan 5-6-7-8 → 56 = 7 × 8.
 - Bagian **⚡ Trik lebih cepat** berisi patokan kali 5 dan kali 10 (misalnya 3 × 7 = 15 + 6), trik jari kali 9, dan cara mencoret pilihan dari angka terakhir hasil kali.
-- Urutannya di pembahasan: Langkah penyelesaian → Cara mengingat → Trik lebih cepat → Jebakan → Cek & tips.
-- Saat ini ada di 11 soal Perkalian Dasar (field `ingat` dan `cepat` di JSON).
+- Urutannya di pembahasan: Langkah penyelesaian → Cara mengingat → Trik lebih cepat → Tabel hafalan → Jebakan → Cek & tips.
+- **📋 Tabel persen lengkap** di pembahasan soal persen (be-1, be-6, be-12): 24 baris dari 1% sampai 150%, masing-masing dengan pecahan, desimal, cara cepat, dan contoh dari 240. Ada juga catatan arti persen dan persentase serta rumus bagian, persentase, dan keseluruhan. Di tab Soal lain, tabel yang sama bisa dibuka lewat tombol "📋 Lihat tabel persen lengkap" tanpa membuat poin hangus.
+- **Tab Kuis tabel (24)** di Persen cepat (be-1), tepat di sebelah tab Soal: pilihan ganda untuk menghafal tabel persen lengkap, satu soal per baris tabel. Jenis pertanyaannya bergiliran: persen → pecahan, pecahan → persen, desimal → persen, persen dari 240, dan cara cepat. Pengecohnya diambil dari baris tetangga, jadi angkanya mirip. Cara pakainya sama dengan Soal lain (grid nomor, cek per soal, auto-lanjut jika benar, Ulangi semua). Tabel baru bisa dibuka setelah semua soal dijawab, supaya benar-benar menguji hafalan. Field JSON `kuisTabel` dibuat dengan `scripts/buat-kuis-tabel-persen.js`.
+- **Tab Soal unlimited ∞** di Persen cepat (be-1): soal persen dibuat kode tanpa batas dari tabel persen lengkap (`latihan-tiu/gen-persen.js`, aktif lewat field `generator: "persen"`). Ada 6 jenis soal: mencari bagian, persentase, keseluruhan, persen gabungan (misalnya 35% = 25% + 10%), kenaikan harga, dan diskon. Kunci dihitung dengan pecahan eksak, lalu dicek ulang dengan cara kedua (desimal dari label persen). Opsi juga dicek: 5 pilihan, unik, positif, dan hanya satu yang benar. Soal yang gagal dicek tidak pernah ditampilkan. Posisi kunci tersebar rata di A–E. Skor disimpan (benar, total, beruntun, rekor) dan tidak memengaruhi poin. `scripts/validasi-soal.js` menguji 5.000 soal acak sebelum deploy.
+- Saat ini ada di 11 soal Perkalian Dasar dan 13 soal Berhitung Cepat (field `ingat` dan `cepat` di JSON). Contoh di Berhitung Cepat: 12,5% = sepotong pizza dari 8 potong, dan 125 × 8 = 1.000.
 
 ---
 
@@ -154,7 +157,7 @@ Sebagai peserta, saya ingin simulasi 110 soal dalam 100 menit, agar sama persis 
 **US-4.1 ✅ Bank soal di file JSON, terpisah dari kode**
 Sebagai *pengelola soal*, saya ingin semua soal dan pembahasan tersimpan di `latihan-tiu/data/bank-soal.json`, agar bisa ditambah atau diperbaiki tanpa menyentuh kode aplikasi.
 - Isi JSON: `kelompok`, `topik` (dengan kata kunci video `cari`, dan opsional `simulasi: false` untuk topik yang tidak ikut simulasi), dan `soal`.
-- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`), `contoh` dan `variasi` (`{ teks, opsi, jawab, langkah }`), `ingat` dan `cepat` (array teks), dan `skd` (`{ frekuensi: sering|cukup|jarang|dasar, ringkas, istilah: [{ kata, arti, contoh }], hafalan: [{ judul, isi[] }], bentuk[], tips[] }`).
+- Field soal: `id`, `topik`, `level`, `judul`, `teks`, `opsi`, `jawab` (indeks, 0 = A), `ringkasan`, serta opsional `konsep`, `langkah` (array), `jebakan`, `tips`, `cari`, `video` (`[{ judul, url }]`), `contoh` dan `variasi` (`{ teks, opsi, jawab, langkah }`), `ingat` dan `cepat` (array teks), `tabel` (`[{ judul, kolom[], baris[][], catatan[] }]`), `kuisTabel` (bentuk sama dengan `variasi`), `generator` (`"persen"`), dan `skd` (`{ frekuensi: sering|cukup|jarang|dasar, ringkas, istilah: [{ kata, arti, contoh }], hafalan: [{ judul, isi[] }], bentuk[], tips[] }`).
 - `scripts/validasi-soal.js` mengecek semua field di atas sebelum deploy.
 - Gambar figural ditulis sebagai kode: `[[arrow 45]]`, `[[poly 5]]`, `[[poly 4 penuh]]`, `[[dots 7]]`, `[[corner 2 penuh]]`, `[[kotak]]`, `[[seq arrow 0|arrow 45]]`, `[[pair poly 3|poly 3 penuh|poly 4]]`. Kode yang salah tampil sebagai tanda merah "[gambar? ...]".
 - Aplikasi dan roadmap harus dibuka lewat server lokal, karena browser memblokir pembacaan JSON dari `file://`. Jika dibuka dengan klik dua kali, muncul pesan penjelasan.
@@ -166,7 +169,7 @@ Sebagai *peserta mengulang*, saya ingin setiap pembahasan punya bagian yang kons
 
 **US-4.2 ⬜ Bank soal minimal 200 soal**
 Sebagai peserta, saya ingin bank soal yang besar, agar simulasi tidak mengulang soal yang sama.
-- Target: minimal 20 soal per topik. Saat ini 128 soal utama (8–14 per topik), ditambah 660 "soal lain" di topik Deret, Perkalian Dasar, dan Perkalian Cepat.
+- Target: minimal 20 soal per topik. Saat ini 128 soal utama (8–14 per topik), ditambah 920 "soal lain" di topik Deret, Perkalian Dasar, Perkalian Cepat, dan Berhitung Cepat.
 
 **US-4.4 ✅ Referensi video trik di pembahasan**
 Sebagai peserta yang lebih mudah paham lewat video, saya ingin tautan ke video trik di TikTok, YouTube, dan Instagram dari halaman pembahasan, agar bisa melihat cara lain menjelaskan konsep yang sama.
