@@ -94,7 +94,9 @@ Sebagai *peserta pemula*, saya ingin mengerjakan banyak soal dengan pola yang sa
 - Grid nomor berwarna hijau (benar), merah (salah), dan bergaris (posisi saat ini).
 - Tombol "Cek jawaban", "← Sebelumnya", dan "Berikutnya →" ada di satu baris di atas soal, supaya bisa pindah soal tanpa scroll ke bawah. Tidak ada tulisan "Soal X dari 20" karena posisi sudah terlihat dari kotak nomor yang bergaris di grid; baris itu hanya menampilkan ✓ Benar atau ✗ Salah setelah dicek.
 - Skor tampil di atas ("3 benar dari 4 dijawab"), dan "Ulangi semua" meminta konfirmasi klik kedua.
-- Saat ini tersedia di topik Deret, Perkalian Dasar, Perkalian Cepat, dan Berhitung Cepat (46 soal, 920 soal lain). Soal lain Berhitung Cepat dibuat dengan `scripts/buat-soal-lain-berhitung.js`: kuncinya dihitung ulang otomatis, posisi kunci tersebar rata di A–E (4 per huruf), dan semua opsi bernilai positif jika jawabannya positif.
+- Saat ini tersedia di topik Deret, Perkalian Dasar, Perkalian Cepat, Berhitung Cepat, Analogi Kata, dan Serial Gambar (68 soal, 1.353 soal lain). Soal lain Berhitung Cepat dibuat dengan `scripts/buat-soal-lain-berhitung.js`: kuncinya dihitung ulang otomatis, posisi kunci tersebar rata di A–E (4 per huruf), dan semua opsi bernilai positif jika jawabannya positif.
+- Soal lain Analogi Kata (12 × 20) mengikuti pola kisi-kisi SKD: hubungan kata sama dengan soal induk, tiga bentuk soal (`A : B = ... : ...`, `A : B = C : ...`, `... : B = C : ...`), pengecoh berupa hubungan lain (sifat, bahan, tempat, urutan terbalik), dan posisi kunci rata di A–E. Karena soal kata tidak bisa dihitung kode, kuncinya diuji dengan cara lain: soal dikerjakan ulang tanpa melihat kunci (hasilnya 240/240 cocok), lalu soal yang dinilai ambigu diperbaiki.
+- Soal lain Serial Gambar (193 soal: 20 per soal, fs-9 hanya 13 karena titik maksimal 9 dan sisi 3–10) dibuat kode dengan `scripts/buat-soal-lain-serial-gambar.js`, dengan aturan yang sama dengan soal induk (putaran panah, jumlah sisi/titik, posisi titik di sudut, isian berselang). Kuncinya dicek oleh `scripts/cek-serial-gambar.js`, yang ditulis terpisah dari generator: ia hanya membaca gambar yang tampil, mencoba beberapa model pola (selisih tetap, selisih berselang, selisih bertambah, rasio, jumlah dua suku sebelumnya), dan gagal jika model-model yang cocok memberi jawaban berbeda atau jika jawaban tidak tepat satu di opsi. Cek ini ikut dijalankan `validasi-soal.js` sebelum deploy.
 
 **US-2.9 ✅ Info peluang muncul di SKD (tab ★ Info SKD)**
 Sebagai *peserta sibuk*, saya ingin tahu seberapa sering pola sebuah soal keluar di SKD, agar bisa memprioritaskan pola yang paling sering.
@@ -169,7 +171,7 @@ Sebagai *peserta mengulang*, saya ingin setiap pembahasan punya bagian yang kons
 
 **US-4.2 ⬜ Bank soal minimal 200 soal**
 Sebagai peserta, saya ingin bank soal yang besar, agar simulasi tidak mengulang soal yang sama.
-- Target: minimal 20 soal per topik. Saat ini 128 soal utama (8–14 per topik), ditambah 920 "soal lain" di topik Deret, Perkalian Dasar, Perkalian Cepat, dan Berhitung Cepat.
+- Target: minimal 20 soal per topik. Saat ini 128 soal utama (8–14 per topik), ditambah 1.353 "soal lain" di topik Deret, Perkalian Dasar, Perkalian Cepat, Berhitung Cepat, Analogi Kata, dan Serial Gambar.
 
 **US-4.4 ✅ Referensi video trik di pembahasan**
 Sebagai peserta yang lebih mudah paham lewat video, saya ingin tautan ke video trik di TikTok, YouTube, dan Instagram dari halaman pembahasan, agar bisa melihat cara lain menjelaskan konsep yang sama.

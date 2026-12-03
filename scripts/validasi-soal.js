@@ -101,6 +101,9 @@ for (const s of data.soal || []) {
   }
 }
 
+// Kunci Serial Gambar dihitung ulang secara independen dari kode gambar (lihat cek-serial-gambar.js).
+errors.push(...require(path.join(__dirname, "cek-serial-gambar.js")).cekSerialGambar(data));
+
 const per = {};
 for (const s of data.soal || []) per[s.topik] = (per[s.topik] || 0) + 1;
 
